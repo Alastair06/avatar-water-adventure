@@ -1,0 +1,4 @@
+.DS_Store
+content/source/
+*.log
+tests/*.png

@@ -1,0 +1,167 @@
+{
+  "episodeId": "ep04",
+  "episodeNum": 4,
+  "volume": 1,
+  "element": "water",
+  "titleZh": "京岛勇士",
+  "titleEn": "The Warriors of Kyoshi",
+  "wordIds": [
+    "ep04_01",
+    "ep04_02",
+    "ep04_03",
+    "ep04_04",
+    "ep04_05",
+    "ep04_06",
+    "ep04_07",
+    "ep04_08"
+  ],
+  "voiceLineIds": [
+    "vl_04_01",
+    "vl_04_02"
+  ],
+  "gameplay": {
+    "primaryEngine": "duel",
+    "stageTitle": "京岛铁扇与巨鳗救火",
+    "enemyName": "祖寇犀牛骑兵",
+    "rewardPartner": "suki",
+    "rewardTitle": "京岛友情徽章"
+  },
+  "scenes": [
+    {
+      "sceneNum": 1,
+      "nightGroup": 1,
+      "titleZh": "第一幕 · 骑象鼻锦鲤与惊遇大海怪",
+      "titleEn": "Scene 1 · Surfing the Elephant Koi and the Sea Monster",
+      "paragraphs": [
+        {
+          "en": "Gliding high over the sparkling Earth Kingdom coast, Aang spotted a green, peaceful island ringed by gentle waves and leaned excitedly over Appa's head. \"Kyoshi Island! Katara, Sokka, we HAVE to stop! They have [[w:ep04_08|giant]] elephant koi fish in that bay, and I've always wanted to ride one!\" Katara shook her head. \"Aang, Zuko is right behind us—we should keep flying north!\" Yet before she could finish her sentence, Aang grinned, grabbed his clothes off, and dove straight into the ocean!",
+          "zh": "飞过波光粼粼的土强国海岸线时，安昂一眼望见一座绿意盎然、浪花轻拍的宁静小岛，立刻兴奋地趴到阿帕脑袋上：“京岛！卡塔拉、索卡，咱们一定要下去玩一会儿！那片海湾里有[[w:ep04_08|巨大的]]象鼻锦鲤，我一直梦想着骑一条冲浪呢！”卡塔拉连连摇头：“安昂，祖寇还在后面紧追不舍呢，我们得赶紧往北飞！”可话音未落，安昂已经咧嘴一笑，扑通一声扎进了大海！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "SPLASH! Seconds later, Aang popped up surfing across the waves on the back of a massive, whiskered fish as big as a boat! \"Look at me! Look at me!\" Aang cheered, waving wildly at Katara on the beach. Suddenly, a huge dark shadow slid beneath the waves. \"Aang! Get out of the water!\" Sokka yelled, pointing at the foaming sea. Out burst the Unagi—a gigantic, roaring sea serpent with glowing whiskers! Aang paddled madly back onto the sandy beach just as the monster's giant tail slammed into the surf!",
+          "zh": "“哗啦！”几秒钟后，安昂竟然稳稳踩在一条和小船差不多大的长须大锦鲤背上，在浪花里帅气冲浪！“快看我！快看我！”安昂冲着沙滩上的卡塔拉兴奋地挥手。突然，海面下掠过一道庞大阴森的黑影。“安昂！快上岸！”索卡指着翻涌的浪花大喊。话音刚落，一只巨型海怪“巨鳗”甩着发光的长须破水咆哮而出！安昂拼了命游回沙滩，惊险躲过了海怪砸下的巨尾！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 2,
+      "nightGroup": 1,
+      "titleZh": "第二幕 · 从天而降的绿甲女勇士",
+      "titleEn": "Scene 2 · Ambushed by the Kyoshi Warriors",
+      "paragraphs": [
+        {
+          "en": "Before the soaked trio could even catch their breath, swift shadows leaped silently down from the green trees! CRACK! WHOOSH! In less than five seconds, Aang, Katara, and Sokka were tied up tight and blindfolded! \"Hey! Who are you?!\" Sokka yelled, struggling against the ropes. \"Let us go! We're not Fire Nation spies!\"",
+          "zh": "淋得湿漉漉的三人还没喘匀气，几道身穿绿甲的敏捷身影就从树梢悄无声息地飞身而下！刷刷几下，不到五秒钟，安昂、卡塔拉和索卡就被五花大绑、蒙上了眼睛！“喂！你们是什么人？！”索卡拼命挣扎，“快放开我们！我们可不是火烈国间谍！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "When their blindfolds were pulled off in the village square, Sokka blinked in total shock. Standing in front of them were young women wearing green samurai armor, golden headdresses, and striking white-and-red face paint! Their sharp, fearless leader stepped forward. \"We are the Kyoshi Warriors,\" she announced firmly. \"And my name is Suki.\" Sokka's jaw dropped. \"Wait a minute—there's no way a bunch of girls took us down!\"",
+          "zh": "在村子广场上被摘下眼罩时，索卡惊讶得目瞪口呆。站在他们面前的，竟然是一群身穿绿色铠甲、头戴金饰、画着精致红白战妆的少女！领头的女孩目光锐利、英姿飒爽，向前迈出一步：“我们是京岛勇士，我叫素琪。”索卡下巴都快掉地上了：“等等——咱们怎么可能被一群女生给抓住了？！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Just as the village leader ordered them thrown to the Unagi, Aang shouted, \"Wait! I know Avatar Kyoshi—she was me!\" Nobody believed a twelve-year-old boy could be the legendary Avatar—until Aang grinned, zoomed up into the air, and spun three shiny marbles rapidly between his palms with airbending! The entire village gasped, then burst into wild cheers. They threw a huge feast in honor of the returning Avatar!",
+          "zh": "就在村长下令把这三个“可疑分子”喂巨鳗时，安昂急忙大喊：“等等！我认识京岛神通——她就是上一辈子的我！”起初没人相信一个十二岁男孩会是传说中的神通，直到安昂咧嘴一笑，轻轻一跃浮在半空，用御气术让三颗亮晶晶的小弹珠在掌心飞速旋转！全村人先是倒吸一口凉气，随即爆发出震耳欲聋的欢呼，立刻摆起了盛大的宴席欢迎神通归来！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 3,
+      "nightGroup": 1,
+      "titleZh": "第三幕 · 爱出风头的安昂与索卡的谦虚一课",
+      "titleEn": "Scene 3 · Showing Off and a Humble Lesson",
+      "paragraphs": [
+        {
+          "en": "Suddenly treated like the most famous hero on the island, Aang loved every second of the attention. Wherever he went, giggling kids followed him around asking for tricks—and Aang happily began to [[w:ep04_03|show off]], racing on his spinning air scooter and juggling stones in midair. Katara frowned and pulled him aside. \"Aang, don't let all this cheering make you too [[w:ep04_02|proud]],\" she warned gently. \"Remember, if word gets out that you're here, Zuko will track us right to this island!\"",
+          "zh": "一夜之间成了全岛最耀眼的大明星，安昂陶醉极了。不管走到哪儿，身后都跟着一群咯咯直笑的小迷弟小迷妹求他表演绝活——安昂也乐得四处[[w:ep04_03|炫耀]]，一会儿踩着旋转气球兜风，一会儿在半空表演石头杂技。卡塔拉皱起眉头，悄悄把他拉到一旁：“安昂，可别被大家的掌声捧得太[[w:ep04_02|骄傲]]啦。别忘了，要是你在这儿的消息传出去，祖寇很快就会顺藤摸瓜找上门的！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Meanwhile, Sokka couldn't stand getting beaten by girls. Marching proudly into the Kyoshi training hall, he boasted loudly, \"I happen to be the finest [[w:ep04_01|warrior]] in the Southern Water Tribe! Let's see what you've really got!\" Suki didn't get angry—she simply smiled, snapped open two gleaming metal [[w:ep04_07|fan]]s, and beckoned Sokka forward. Sokka charged with a yell—and in three smooth, graceful moves, Suki used Sokka's own momentum to flip him straight into the wooden wall! THUD! Then she flipped him again, right into a pile of boots!",
+          "zh": "与此同时，被女生打败的索卡心里老大不服气。他昂首阔步走进京岛勇士的练功房，大言不惭地吹嘘：“我可是南水族部落最出色的[[w:ep04_01|勇士]]！让我见识见识你们到底有几斤几两！”素琪丝毫不生气，只是微微一笑，“刷”地展开两把亮闪闪的金属[[w:ep04_07|铁扇]]，朝索卡勾了勾手指。索卡大喊着猛冲过去——只见素琪借力打力，三招行云流水的转身动作，轻轻松松就把索卡甩到了木墙上！“咚！”接着又一翻，把他摔进了一堆靴子里！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Rubbing his bruised back, Sokka finally realized how silly he had been. Later that afternoon, he swallowed his pride and walked quietly back into the dojo to [[w:ep04_06|apologize]]. \"[[v:vl_04_01|I was wrong. I'm sorry]],\" Sokka said sincerely, bowing low. \"You're amazing fighters. Would you... please train me?\" Suki smiled warmly—Sokka had finally earned her [[w:ep04_04|respect]]. \"I'd be glad to,\" she grinned. \"There's just one rule: you have to wear the full Kyoshi uniform!\" Moments later, Sokka stood proudly in green armored robes and white face paint, learning how to redirect an opponent's strength with iron fans.",
+          "zh": "揉着摔疼的后背，索卡终于意识到自己刚才有多愚蠢。那天下午，他放下大男子主义的架子，默默走回练功房诚恳地[[w:ep04_06|道歉]]。“[[v:vl_04_01|我错了，对不起。]]”索卡深深鞠了一躬，“你们真的很厉害……你能教教我吗？”素琪露出欣慰的笑容——这一次，索卡真正赢得了她的[[w:ep04_04|尊重]]。“很乐意教你，”她俏皮地眨眨眼，“不过有个规矩：你必须穿全套京岛勇士的战服！”不一会儿，索卡便一本正经地穿上了绿战袍、画上白战妆，认真跟素琪练起了以柔克刚的铁扇功夫。",
+          "voiceLineRefs": [
+            "vl_04_01"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNum": 4,
+      "nightGroup": 2,
+      "titleZh": "第四幕 · 战火突袭宁静的小岛",
+      "titleEn": "Scene 4 · Flames Reach the Peaceful Island",
+      "paragraphs": [
+        {
+          "en": "Katara's warning came true far sooner than anyone expected. Traders passing by the coast carried news of the Avatar's tricks straight to Prince Zuko! Before sunrise, the dark Fire Nation warship dropped anchor in the bay. Armored soldiers riding giant horned Komodo rhinos stormed down the quiet village street, hurling blazing fireballs onto the thatched wooden roofs!",
+          "zh": "卡塔拉的担忧比所有人预想的来得都要快。路过海岸的商船把神通在京岛表演绝活的消息传到了祖寇耳朵里！天还没亮，漆黑的火烈国战舰就在海湾抛下了锚。全副武装的士兵骑着长角的巨型科莫多犀牛，气势汹汹冲进宁静的村庄主街，一团团烈焰直扑木屋屋顶！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "\"Sound the alarm!\" Suki shouted, leading her Kyoshi Warriors straight into the smoky street to [[w:ep04_05|defend]] their homes. With flashing metal fans, they deflected spears and leaped gracefully over charging rhinos. Right beside Suki jumped Sokka—still wearing his full green Kyoshi armor and face paint! Blocking a fire soldier's strike with a slick fan maneuver Suki had just taught him, Sokka grinned and shouted, \"[[v:vl_04_02|I'm a [[w:ep04_01|warrior]], too!]]\"",
+          "zh": "“拉响警报！”素琪一声令下，率领京岛勇士冲进浓烟滚滚的街道，奋力[[w:ep04_05|保卫]]家园。她们挥舞寒光闪闪的铁扇格挡长矛，身轻如燕地跃过冲锋的巨犀。在素琪身旁并肩作战的，正是依然穿着全套绿色京岛战甲的索卡！他用刚学会的铁扇招式干净利落地挡开一名敌兵的攻击，得意地大喊：“[[v:vl_04_02|我也是一名[[w:ep04_01|勇士]]！]]”",
+          "voiceLineRefs": [
+            "vl_04_02"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNum": 5,
+      "nightGroup": 2,
+      "titleZh": "第五幕 · 勇担责任，借巨鳗扑灭大火",
+      "titleEn": "Scene 5 · Aang's Brave Choice and the Unagi Rescue",
+      "paragraphs": [
+        {
+          "en": "In the middle of the burning square, Aang clashed with Prince Zuko—dodging jets of orange flame with dazzling leaps and blasting Zuko backward through a wooden wall. Yet as Aang looked around at the frightened families and blazing houses, his heart sank. \"Look what I brought here,\" Aang whispered miserably. \"If I leave now, Zuko will chase me and stop attacking the village!\"",
+          "zh": "着火的广场中央，安昂正与祖寇激烈交锋——他凌空翻跃躲开一道道橙红火柱，反手用铁扇借风将祖寇震穿了一堵木墙。可当安昂环顾四周，看见惊慌失措的村民和熊熊燃烧的房屋时，他的心一下子沉了下去。“都是我把战火引来的，”安昂自责地低语，“只要我离开，祖寇就会来追我，不会再伤害村子了！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Katara and Sokka climbed onto Appa, and Aang leaped up to join them—but as Appa rose over the rooftops, Aang couldn't bear to leave the whole village burning! \"Wait! I can't just fly away—their homes are still on fire!\" Without hesitating, Aang dove straight off Appa's back and plunged into the bay where the giant Unagi was surfacing!",
+          "zh": "卡塔拉和索卡爬上阿帕，安昂也纵身跃了上去——可当阿帕飞过屋顶时，安昂怎么也狠不下心丢下着火的村子不管！“等等！我不能就这么飞走，他们的房子还在着火呢！”他毫不犹豫地从阿帕背上一跃而下，径直扎进了巨鳗刚刚浮出水面的海湾！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Holding tightly onto the roaring sea serpent's giant whiskers, Aang tugged hard to steer the furious monster straight toward the shore! The Unagi opened its massive jaws and blasted a colossal, pressurized waterfall across the entire island! WHOOSH! Tons of cool ocean water drenched every burning roof in seconds, putting out every single flame—and washing a sputtering, furious Prince Zuko straight back down the street!",
+          "zh": "安昂紧紧拽住咆哮大海怪粗壮的长须，使出浑身解数把暴怒的巨鳗调转方向对准岸边！巨鳗张开血盆大口，喷出一道排山倒海的巨型高压水柱横扫整座小岛！“哗啦——！”成吨冰凉的海水瞬间浇透每一座着火的屋顶，把所有火焰扑灭得干干净净——顺带还把怒气冲冲的祖寇王子冲得满街打滚！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 6,
+      "nightGroup": 2,
+      "titleZh": "第六幕 · 告别京岛，带着成长继续前行",
+      "titleEn": "Scene 6 · Farewell to New Friends",
+      "paragraphs": [
+        {
+          "en": "As white steam rose gently from the saved village, the cheering islanders gathered at the shore to wave goodbye. Suki walked over to Sokka with a bright smile. \"You actually turned out to be a pretty good Kyoshi Warrior,\" she teased—and gave him a quick friendly kiss on the cheek, turning Sokka's face as red as a Fire Nation banner!",
+          "zh": "获救的村庄腾起缕缕白烟，欢呼的村民们聚在海边送别。素琪微笑着走到索卡面前打趣道：“没想到你当京岛勇士还挺像模像样的嘛！”说完飞快在他脸颊上轻轻亲了一下，羞得索卡整张脸瞬间红得像火烈国的旗帜！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Up on Appa's saddle, Aang looked quietly down at the peaceful island. \"I'm sorry I acted so silly and got everyone in danger,\" he told Katara softly. Katara smiled and hugged him. \"It's okay, Aang. You came back and saved the whole village—that's what a real hero does.\" Aang had learned a priceless lesson: being the Avatar wasn't about showing off for applause; it was about courage, humility, and protecting others. With Appa roaring softly into the golden sunset, Team Avatar soared off toward their next grand adventure.",
+          "zh": "坐在阿帕的鞍座上，安昂静静俯瞰着重归宁静的小岛。“对不起，我之前太爱出风头了，差点害了大家。”他轻声对卡塔拉说。卡塔拉温柔地抱了抱他：“没关系的，安昂。你没有逃跑，而是回来救了整个村子——那才是真正英雄会做的事。”这一天，安昂收获了无比珍贵的成长：当降世神通不是为了博取掌声和炫耀，而是为了勇气、谦逊与守护他人。伴着阿帕在金色夕阳下的低吼，神通小队振翅高飞，奔向下一场未知的大冒险。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "布米王 · King Bumi  奥玛舒的百岁怪老头国王爱出刁钻谜语、爱吃水晶糖的疯狂老顽童，其实是一位深藏不露的绝世御土大师，也是安昂百年前的老铁！哈鲁 · Haru  勇敢的年轻御土师为了救被困矿井的老人暴露了御土术，被抓进海上铁甲监狱，在卡塔拉鼓励下带头反抗！",
+          "zh": "神通罗库 · Avatar Roku  上一世降世神通白胡子飘飘的火烈国老神通，在冬至日落时现身圣殿，告诉安昂彗星即将降临的惊天秘密。倒霉卷心菜大叔 & 海盗  全剧最搞笑的“路人天团”推着小车总被撞翻的卷心菜商贩，还有肩膀站着坏脾气鹦鹉、偷走御水卷轴的乌龙海盗！",
+          "voiceLineRefs": []
+        }
+      ]
+    }
+  ],
+  "parentChats": [
+    "索卡一开始看不起女勇士，最后为什么主动低头道歉，还大大方方穿上京岛战服跟素琪学铁扇功夫？",
+    "安昂这次因为爱出风头惹来了大麻烦，最后他是用什么脑洞大开的办法一口气扑灭全村大火的？"
+  ]
+}

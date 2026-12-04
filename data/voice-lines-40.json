@@ -1,0 +1,362 @@
+[
+  {
+    "voiceLineId": "vl_01_01",
+    "episodeNum": 1,
+    "sceneNum": 3,
+    "speaker": "Katara",
+    "textEn": "He's alive! We have to help!",
+    "textZh": "他还活着！我们得帮他！",
+    "actingTip": "惊呼又焦急，重读 alive 冲上前帮忙的语气"
+  },
+  {
+    "voiceLineId": "vl_01_02",
+    "episodeNum": 1,
+    "sceneNum": 3,
+    "speaker": "Aang",
+    "textEn": "Will you go penguin sledding with me?",
+    "textZh": "你愿意陪我去骑企鹅滑雪吗？",
+    "actingTip": "刚醒来一脸憨笑、满眼期待、语调欢快上扬"
+  },
+  {
+    "voiceLineId": "vl_02_01",
+    "episodeNum": 2,
+    "sceneNum": 4,
+    "speaker": "Katara",
+    "textEn": "Yip yip!",
+    "textZh": "驾！（Yip yip!）",
+    "actingTip": "抓紧缰绳冲着阿帕清脆响亮地呼喊"
+  },
+  {
+    "voiceLineId": "vl_02_02",
+    "episodeNum": 2,
+    "sceneNum": 6,
+    "speaker": "Zuko",
+    "textEn": "I will never give up!",
+    "textZh": "我绝不放弃！",
+    "actingTip": "站在雪堆埋住的甲板上咬牙切齿、不甘屈服"
+  },
+  {
+    "voiceLineId": "vl_03_01",
+    "episodeNum": 3,
+    "sceneNum": 5,
+    "speaker": "Katara",
+    "textEn": "You're not alone. We're your family now.",
+    "textZh": "你并不孤单，我们现在就是你的家人。",
+    "actingTip": "顶着狂风又无比温柔坚定，语速放缓充满关爱"
+  },
+  {
+    "voiceLineId": "vl_03_02",
+    "episodeNum": 3,
+    "sceneNum": 5,
+    "speaker": "Aang",
+    "textEn": "Let's go, Momo!",
+    "textZh": "走吧，莫莫！",
+    "actingTip": "擦干眼泪露出微笑，充满朝气地呼唤新伙伴"
+  },
+  {
+    "voiceLineId": "vl_04_01",
+    "episodeNum": 4,
+    "sceneNum": 3,
+    "speaker": "Sokka",
+    "textEn": "I was wrong. I'm sorry",
+    "textZh": "我错了，对不起。",
+    "actingTip": "放下大男子架子，鞠躬诚恳道歉的认真语气"
+  },
+  {
+    "voiceLineId": "vl_04_02",
+    "episodeNum": 4,
+    "sceneNum": 4,
+    "speaker": "Sokka",
+    "textEn": "I'm a warrior, too!",
+    "textZh": "我也是一名勇士！",
+    "actingTip": "穿着绿战甲用铁扇挡住敌人后得意大喊"
+  },
+  {
+    "voiceLineId": "vl_05_01",
+    "episodeNum": 5,
+    "sceneNum": 2,
+    "speaker": "Merchant",
+    "textEn": "My cabbages!",
+    "textZh": "我的卷心菜啊！",
+    "actingTip": "跪地抱头撕心裂肺惨叫，越夸张越搞笑"
+  },
+  {
+    "voiceLineId": "vl_05_02",
+    "episodeNum": 5,
+    "sceneNum": 5,
+    "speaker": "Bumi",
+    "textEn": "You've got to open your brain to the possibilities, Aang!",
+    "textZh": "你得打开脑洞，看到更多可能性呀，安昂！",
+    "actingTip": "百岁老顽童边大笑边启发安昂的古怪口吻"
+  },
+  {
+    "voiceLineId": "vl_06_01",
+    "episodeNum": 6,
+    "sceneNum": 2,
+    "speaker": "Soldier",
+    "textEn": "Earthbending is forbidden!",
+    "textZh": "御土术是被禁止的！",
+    "actingTip": "装出凶狠严厉的士兵口吻，重读 forbidden"
+  },
+  {
+    "voiceLineId": "vl_06_02",
+    "episodeNum": 6,
+    "sceneNum": 6,
+    "speaker": "Katara",
+    "textEn": "Your fate is in your own hands!",
+    "textZh": "你的命运掌握在自己手里！",
+    "actingTip": "站在黑煤堆高处振臂高呼、热血鼓舞众人"
+  },
+  {
+    "voiceLineId": "vl_07_01",
+    "episodeNum": 7,
+    "sceneNum": 1,
+    "speaker": "Katara",
+    "textEn": "When a forest burns down, it will grow back.",
+    "textZh": "当一片森林烧毁后，它还会重新长出来的。",
+    "actingTip": "捧着小橡果轻轻安慰，温柔又充满希望"
+  },
+  {
+    "voiceLineId": "vl_07_02",
+    "episodeNum": 7,
+    "sceneNum": 2,
+    "speaker": "Elder",
+    "textEn": "The Avatar is the bridge between our world and the Spirit World.",
+    "textZh": "神通是人界与灵界之间的桥梁。",
+    "actingTip": "老村长神秘又敬畏地压低声音叮嘱"
+  },
+  {
+    "voiceLineId": "vl_08_01",
+    "episodeNum": 8,
+    "sceneNum": 5,
+    "speaker": "Roku",
+    "textEn": "You must master all four elements before the comet arrives!",
+    "textZh": "你必须在彗星到达前掌握全部四种元素！",
+    "actingTip": "金色圣殿里沧桑浑厚的神通警示之声"
+  },
+  {
+    "voiceLineId": "vl_08_02",
+    "episodeNum": 8,
+    "sceneNum": 5,
+    "speaker": "Aang",
+    "textEn": "I am ready.",
+    "textZh": "我准备好了。",
+    "actingTip": "深吸一口气后挺直脊梁，平静却无比坚定"
+  },
+  {
+    "voiceLineId": "vl_09_01",
+    "episodeNum": 9,
+    "sceneNum": 1,
+    "speaker": "Katara",
+    "textEn": "You're a natural!",
+    "textZh": "你真是个有天赋的人！",
+    "actingTip": "嘴上惊叹赞美，心里带一点点羡慕和惊讶"
+  },
+  {
+    "voiceLineId": "vl_09_02",
+    "episodeNum": 9,
+    "sceneNum": 2,
+    "speaker": "Pirate",
+    "textEn": "That's not stealing, that's high-risk trading!",
+    "textZh": "那不叫偷，那叫高风险交易！",
+    "actingTip": "缺牙海盗狡黠眨眼、油腔滑调强词夺理"
+  },
+  {
+    "voiceLineId": "vl_10_01",
+    "episodeNum": 10,
+    "sceneNum": 2,
+    "speaker": "Sokka",
+    "textEn": "I'm going to follow my instincts,",
+    "textZh": "我得相信我的直觉，",
+    "actingTip": "警惕起疑时悄悄自言自语的侦探口吻"
+  },
+  {
+    "voiceLineId": "vl_10_02",
+    "episodeNum": 10,
+    "sceneNum": 4,
+    "speaker": "Katara",
+    "textEn": "We have to warn the village!",
+    "textZh": "我们必须去警告村庄！",
+    "actingTip": "认清阴谋后又急又气，果断大声号召行动"
+  },
+  {
+    "voiceLineId": "vl_11_01",
+    "episodeNum": 11,
+    "sceneNum": 2,
+    "speaker": "Guide",
+    "textEn": "No food in the canyon!",
+    "textZh": "大峡谷里绝对不准带食物！",
+    "actingTip": "竖起粗壮手指严肃宣布保命铁律"
+  },
+  {
+    "voiceLineId": "vl_11_02",
+    "episodeNum": 11,
+    "sceneNum": 6,
+    "speaker": "Elder",
+    "textEn": "Let's put the past behind us.",
+    "textZh": "让我们放下过去吧。",
+    "actingTip": "两位百年宿敌终于释怀大笑、主动握手"
+  },
+  {
+    "voiceLineId": "vl_12_01",
+    "episodeNum": 12,
+    "sceneNum": 2,
+    "speaker": "Aang",
+    "textEn": "I never wanted to be the Avatar!",
+    "textZh": "我从来没想当降世神通！",
+    "actingTip": "雨夜山洞里委屈内疚地喊出压抑百年的心声"
+  },
+  {
+    "voiceLineId": "vl_12_02",
+    "episodeNum": 12,
+    "sceneNum": 5,
+    "speaker": "Katara",
+    "textEn": "Stop blaming yourself. The world needs you now.",
+    "textZh": "别再责怪自己了，世界现在需要你。",
+    "actingTip": "握紧安昂双手，用温暖而坚定的声音唤醒他"
+  },
+  {
+    "voiceLineId": "vl_13_01",
+    "episodeNum": 13,
+    "sceneNum": 1,
+    "speaker": "Herbalist",
+    "textEn": "Suck on these frogs, it'll cure you!",
+    "textZh": "含着这些冻青蛙，能治好你们！",
+    "actingTip": "古怪老奶奶傻笑着讲出搞笑治病偏方"
+  },
+  {
+    "voiceLineId": "vl_13_02",
+    "episodeNum": 13,
+    "sceneNum": 6,
+    "speaker": "Aang",
+    "textEn": "Do you think we could have been friends?",
+    "textZh": "你觉得，如果没有这场战争，我们本来能成为朋友吗？",
+    "actingTip": "日出林间轻声又真诚地发出一记灵魂提问"
+  },
+  {
+    "voiceLineId": "vl_14_01",
+    "episodeNum": 14,
+    "sceneNum": 2,
+    "speaker": "Villager",
+    "textEn": "Can your science explain why it rains?",
+    "textZh": "你的科学能解释为什么会下雨吗？",
+    "actingTip": "淡定抬头瞅天，一本正经地把索卡问懵"
+  },
+  {
+    "voiceLineId": "vl_14_02",
+    "episodeNum": 14,
+    "sceneNum": 6,
+    "speaker": "Aunt Wu",
+    "textEn": "you can shape your own destiny.",
+    "textZh": "你可以自己塑造命运。",
+    "actingTip": "充满智慧的长者微笑，缓慢而意味深长"
+  },
+  {
+    "voiceLineId": "vl_15_01",
+    "episodeNum": 15,
+    "sceneNum": 6,
+    "speaker": "Aang",
+    "textEn": "I was afraid you'd leave me.",
+    "textZh": "我害怕你们会离开我。",
+    "actingTip": "低下头声音微微发颤，坦白最怕孤单的心情"
+  },
+  {
+    "voiceLineId": "vl_15_02",
+    "episodeNum": 15,
+    "sceneNum": 6,
+    "speaker": "Sokka",
+    "textEn": "I trust you.",
+    "textZh": "我信任你。",
+    "actingTip": "拍住安昂肩膀重重点头，沉稳可靠"
+  },
+  {
+    "voiceLineId": "vl_16_01",
+    "episodeNum": 16,
+    "sceneNum": 2,
+    "speaker": "Jeong Jeong",
+    "textEn": "Without control, fire will destroy everything!",
+    "textZh": "如果不加控制，火会毁灭一切！",
+    "actingTip": "严厉的御火宗师肃穆警醒，重读 destroy"
+  },
+  {
+    "voiceLineId": "vl_16_02",
+    "episodeNum": 16,
+    "sceneNum": 4,
+    "speaker": "Jeong Jeong",
+    "textEn": "You have healing abilities!",
+    "textZh": "你有治愈能力！",
+    "actingTip": "见证溪水发出圣洁蓝光时惊喜赞叹"
+  },
+  {
+    "voiceLineId": "vl_17_01",
+    "episodeNum": 17,
+    "sceneNum": 3,
+    "speaker": "Aang",
+    "textEn": "Let's take to the skies!",
+    "textZh": "让我们冲上云霄！",
+    "actingTip": "抄起滑翔翼和提奥准备起飞时的爽朗欢呼"
+  },
+  {
+    "voiceLineId": "vl_17_02",
+    "episodeNum": 17,
+    "sceneNum": 6,
+    "speaker": "Aang",
+    "textEn": "It's not the same, it's alive!",
+    "textZh": "虽然变了样，但这里重新充满生机！",
+    "actingTip": "仰望飞翔的孩子豁然开朗、由衷喜悦地笑"
+  },
+  {
+    "voiceLineId": "vl_18_01",
+    "episodeNum": 18,
+    "sceneNum": 2,
+    "speaker": "Katara",
+    "textEn": "I don't care if you're a master, that's unfair!",
+    "textZh": "不管你是不是大师，这都太不公平了！",
+    "actingTip": "毫不退缩大声反抗偏见，字字铿锵"
+  },
+  {
+    "voiceLineId": "vl_18_02",
+    "episodeNum": 18,
+    "sceneNum": 3,
+    "speaker": "Katara",
+    "textEn": "You can't knock me down!",
+    "textZh": "你打不倒我！",
+    "actingTip": "每次摔倒立刻爬起，充满爆发力的不屈喊声"
+  },
+  {
+    "voiceLineId": "vl_19_01",
+    "episodeNum": 19,
+    "sceneNum": 3,
+    "speaker": "Yue",
+    "textEn": "The moon is the first waterbender.",
+    "textZh": "月亮是第一位御水师。",
+    "actingTip": "月公主在灵泉绿洲里轻声讲述古老传说"
+  },
+  {
+    "voiceLineId": "vl_19_02",
+    "episodeNum": 19,
+    "sceneNum": 3,
+    "speaker": "Aang",
+    "textEn": "Push and pull, life and death, good and evil.",
+    "textZh": "推与拉，生与死，善与恶。",
+    "actingTip": "凝视太极双鱼敬畏而空灵地轻声诵念"
+  },
+  {
+    "voiceLineId": "vl_20_01",
+    "episodeNum": 20,
+    "sceneNum": 1,
+    "speaker": "Roku",
+    "textEn": "Show no emotion at all!",
+    "textZh": "绝对不能露出任何情绪！",
+    "actingTip": "面对盗脸灵科前无比紧张郑重的叮嘱"
+  },
+  {
+    "voiceLineId": "vl_20_02",
+    "episodeNum": 20,
+    "sceneNum": 5,
+    "speaker": "Yue",
+    "textEn": "She gave me life; maybe I can give it back.",
+    "textZh": "月亮灵给了我生命，或许我能把生命还给它。",
+    "actingTip": "银发微光、温柔又无比勇敢地轻声告别"
+  }
+]

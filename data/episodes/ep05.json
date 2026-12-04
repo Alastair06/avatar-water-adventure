@@ -1,0 +1,147 @@
+{
+  "episodeId": "ep05",
+  "episodeNum": 5,
+  "volume": 2,
+  "element": "earth",
+  "titleZh": "奥玛舒之王",
+  "titleEn": "The King of Omashu",
+  "wordIds": [
+    "ep05_01",
+    "ep05_02",
+    "ep05_03",
+    "ep05_04",
+    "ep05_05",
+    "ep05_06",
+    "ep05_07",
+    "ep05_08"
+  ],
+  "voiceLineIds": [
+    "vl_05_01",
+    "vl_05_02"
+  ],
+  "gameplay": {
+    "primaryEngine": "runner",
+    "stageTitle": "奥玛舒滑道与布米谜题",
+    "enemyName": "奥玛舒之王布米",
+    "rewardPartner": "iroh_teahouse",
+    "rewardTitle": "艾洛茶馆开张"
+  },
+  "scenes": [
+    {
+      "sceneNum": 1,
+      "nightGroup": 1,
+      "titleZh": "第一幕 · 建在高山上的石头奇城",
+      "titleEn": "Scene 1 · The City of Stone Slides",
+      "paragraphs": [
+        {
+          "en": "High in the jagged mountains of the Earth Kingdom rose a breathtaking city made entirely of towering stone walls and winding chutes: Omashu! Aang bounced excitedly on Appa's saddle, pointing at the steep stone tracks zig-zagging down every mountainside. \"That's the Omashu mail [[w:ep05_01|delivery]] system!\" Aang cheered. \"Earthbenders push heavy stone carts up the hill, and gravity zooms them down at lightning speed! A hundred years ago, my friend Bumi and I used to ride them like roller coasters!\"",
+          "zh": "在土强国险峻的群山之巅，矗立着一座令人叹为观止的巨型石城——奥玛舒！安昂在阿帕的鞍座上兴奋得直蹦，指着盘旋在山腰间密密麻麻的石头滑道大喊：“那就是奥玛舒的快递[[w:ep05_01|运送]]系统！御土师把大石箱推上山顶，再借着重力呼啸着滑下来！一百年前，我和好朋友布米老爱偷偷钻进箱子里当过山车坐！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "To sneak past the strict city guards, Aang glued a fluffy white tuft of Appa's fur onto his chin as a fake beard and shuffled forward leaning on his staff. \"Hello, young man! I am Bonzu Pippinpaddleopsicopolis the Third!\" he squeaked in a wobbly grandpa voice. Sokka rolled his eyes, while the guard shrugged and waved them inside—right past a grumpy merchant pushing a wooden cart piled sky-high with bright green [[w:ep05_08|cabbage]]s!",
+          "zh": "为了混过严格的城门守卫，安昂揪了一撮阿帕的白毛粘在下巴上当假胡子，拄着木杖颤巍巍地往前挪。“你好呀小伙子，我是邦祖·皮平帕德尔奥普西科普利斯三世！”他捏着嗓子学老爷爷说话。索卡翻了个白眼，守卫却耸耸肩放他们进了城——擦肩而过的，正好是一位推着满车鲜绿[[w:ep05_08|卷心菜]]的苦瓜脸小贩！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 2,
+      "nightGroup": 1,
+      "titleZh": "第二幕 · 疯狂快递滑道与飞上天的卷心菜",
+      "titleEn": "Scene 2 · Wild Ride and Flying Cabbages!",
+      "paragraphs": [
+        {
+          "en": "Aang couldn't resist for even five minutes. Leading Katara and Sokka to the highest chute in the city, he pulled them into an empty stone mail box and gave it a tiny nudge of airbending. WHOOSH! They rocketed straight down the steep track! Sokka screamed at the top of his lungs while Katara laughed and gripped the sides as they zoomed around sharp curves, leaped over tiled rooftops, and dodged startled citizens!",
+          "zh": "安昂连五分钟都忍不了。他拉着卡塔拉和索卡爬上城里最高的一条滑道，钻进一只空石箱，悄悄用御气术推了一把。“呼——！”石箱瞬间像火箭一样顺着陡坡俯冲下去！索卡扯着嗓子一路尖叫，卡塔拉紧紧抓着箱沿大笑不止，三人呼啸着冲过急转弯、飞跃屋顶，惊得路人纷纷跳开！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Guards spotted the runaway riders and tried to block the chute with stone walls—only for Aang to launch their cart soaring into the air like a cannonball! CRASH! BOOM! Their stone box smashed straight into the very same merchant's vegetable cart below, sending dozens of leafy green heads exploding into the sky! Dropping to his knees in total despair, the merchant clutched his head and wailed: \"[[v:vl_05_01|My [[w:ep05_08|cabbage]]s!]]\"",
+          "zh": "巡逻士兵发现有人捣乱，急忙用御土术升起石墙拦截——结果安昂借风一跃，让石箱像炮弹一样飞上了半空！“哐当！哗啦！”石箱不偏不倚，正好砸中楼下那位倒霉商贩的菜车，几十颗圆滚滚的绿菜叶瞬间炸得满天飞！小贩绝望地跪倒在地，双手抱头发出撕心裂肺的惨叫：“[[v:vl_05_01|我的[[w:ep05_08|卷心菜]]啊！]]”",
+          "voiceLineRefs": [
+            "vl_05_01"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNum": 3,
+      "nightGroup": 1,
+      "titleZh": "第三幕 · 怪老头国王的奇葩宴会",
+      "titleEn": "Scene 3 · Banquet with the Mad King",
+      "paragraphs": [
+        {
+          "en": "Earthbender guards swiftly arrested the trio and marched them straight into the royal throne room. Sitting atop a tall stone chair was a tiny, wild-haired, hunched old king with mismatched eyes and a mischievous cackle. Instead of throwing them in jail, the eccentric king gasped dramatically: \"Throw them... a FEAST!\"",
+          "zh": "御土士兵迅速抓住了三人组，把他们押进了金碧辉煌的王宫大殿。高高的石座上，坐着一位头发蓬乱、驼着背、眼神古灵精怪的瘦小老国王，嘴里还发出奇怪的咯咯笑声。出人意料的是，怪老头国王没有把他们关进大牢，反而夸张地一挥手：“给他们摆一场……大宴会！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "At the banquet table, the King tossed a drumstick straight at Aang—who instinctively whipped up a puff of airbending to catch it! The King's grin stretched ear to ear. \"Aha! You're an Airbender—which means you're the Avatar!\" Before they could run, guards locked Katara and Sokka's hands inside creeping green rings made of jennamite—a magical growing [[w:ep05_07|crystal]]! \"If you want your friends freed before the crystal swallows them whole,\" the King cackled, \"you must pass three deadly [[w:ep05_02|challenge]]s tomorrow morning!\"",
+          "zh": "宴会桌上，老国王突然把一只鸡腿朝安昂猛丢过来——安昂下意识用御气术接住了！老国王瞬间咧嘴大笑：“哈！你是御气师——那你就是降世神通！”三人还没反应过来，士兵就给卡塔拉和索卡戴上了奇特的绿戒指——那竟然是会不断疯狂生长的魔法[[w:ep05_07|水晶]]！老国王怪笑着宣布：“想在水晶把你朋友彻底包住之前救出他们？明早你必须通过我设下的三大[[w:ep05_02|挑战]]！”",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 4,
+      "nightGroup": 2,
+      "titleZh": "第四幕 · 瀑布取钥匙与“温柔小宠物”",
+      "titleEn": "Scene 4 · The Waterfall Key and Finding Flopsie",
+      "paragraphs": [
+        {
+          "en": "At dawn, the first test began inside a deep rocky cavern. Hanging high above a roaring waterfall dangled the shiny metal key to Aang's lunchbox. Aang tried flying straight up with airbending, only to get slammed back down by falling rocks! Pausing to think, Aang came up with a [[w:ep05_04|clever]] trick: he broke a sharp icicle-shaped stone chain from the ceiling, lassoed the heavy metal ring, and snapped the key neatly right into his palm!",
+          "zh": "天刚蒙蒙亮，第一道考验在深邃的岩洞里开始了。滚滚瀑布的高处，挂着一把闪闪发亮的金属钥匙。安昂试着御风直飞上去，却被滚落的飞石一次次砸回来！他停下来动了动脑筋，想出一个超级[[w:ep05_04|聪明]]的妙招：他借力震断洞顶一块尖石，顺着瀑布水流巧妙套住铁环，咔哒一声就把钥匙稳稳接进了手心！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Next, the King led Aang into a muddy arena. \"Bring me my sweet little pet, Flopsie!\" Aang spotted a tiny, adorable white goat-bunny hopping peacefully across the grass and dashed toward it—until a gigantic, roaring, horned gorilla-goat burst out from behind a boulder and chased Aang around the yard! Aang scrambled over rocks for his life before realizing the tiny bunny wasn't Flopsie—the giant roaring monster WAS! Laughing, Aang scratched the giant beast behind its ears, and Flopsie rolled over like a happy puppy! The King clapped wildly: \"You're a [[w:ep05_05|genius]]—almost as smart as me!\"",
+          "zh": "紧接着，老国王把安昂带进一座泥泞的竞技场：“把我的乖巧小宠物弗洛普西抱过来！”安昂一眼看见草地上蹦跶着一只毛茸茸的小白兔山羊，乐呵呵地冲了过去——谁知巨石后突然冲出一头长着大角、怒吼连连的巨型猩猩山羊，追得安昂满院子狂奔！安昂上蹿下跳躲了半天，才恍然大悟：原来小兔子根本不是宠物，这头巨无霸才是弗洛普西！安昂笑着挠了挠巨兽的耳朵后面，大家伙立刻像小狗一样打滚撒娇！老国王拍手叫好：“真是个[[w:ep05_05|天才]]——简直快赶上我聪明啦！”",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 5,
+      "nightGroup": 2,
+      "titleZh": "第五幕 · 对战深藏不露的百岁老顽童",
+      "titleEn": "Scene 5 · Duel Against the Mad King",
+      "paragraphs": [
+        {
+          "en": "For the third and final test, the King pointed at two towering, muscle-bound champions standing beside his throne. \"Pick your opponent!\" Aang squinted thoughtfully, then pointed straight at the hunched, bony old King himself! Everyone gasped—until the King ripped off his royal robe, revealing giant rippling muscles underneath! With a playful roar, the hundred-year-old King stomped the stone floor and launched massive boulders flying through the air like pebbles!",
+          "zh": "到了最后一道终极考验，老国王指着宝座旁两名身材魁梧、肌肉虬结的壮汉卫士：“挑一个对手单挑吧！”安昂眯着眼琢磨了一会儿，手指一转，竟然指向了驼背干瘦的老国王本人！全场一片倒吸冷气声——下一秒，老国王哗啦扯掉宽大的王袍，露出下面一身惊人的腱子肉！这位百岁老顽童大笑一声猛踏地面，竟然把房子般巨大的岩石当小石子一样甩向半空！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Aang zipped across the arena like lightning, dodging falling stalactites and surfing on swirling gusts of wind. The King laughed as he dropped giant slabs of stone to block every attack. \"[[v:vl_05_02|You've got to open your brain to the [[w:ep05_06|possibilities]], Aang!]]\" the King shouted mid-battle. Hearing that familiar, quirky way of thinking, Aang suddenly stopped running—instead of dodging the King's giant incoming boulder, Aang spun a tiny cyclone underneath it and bounced the massive rock straight back over the King's head! Both fighters froze—wooden staff pointing at stone fist—and burst out laughing.",
+          "zh": "安昂像一道闪电般在场中疾驰，灵活躲过坠落的钟乳石，踩着旋风腾挪闪避。老国王一边大笑，一边升起巨大的石板封住安昂的去路，还在激战中大喊：“[[v:vl_05_02|你得打开脑洞，看到更多[[w:ep05_06|可能性]]呀，安昂！]]”听见这句似曾相识的古怪口吻，安昂灵光一闪，突然不再一味逃跑——面对呼啸而来的巨石，他迎面卷起一股精巧的小旋风，借力把巨石原封不动弹回老国王头顶！两人同时定格——木杖对石拳，随即哈哈大笑起来。",
+          "voiceLineRefs": [
+            "vl_05_02"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNum": 6,
+      "nightGroup": 2,
+      "titleZh": "第六幕 · 终极谜语与跨越百年的拥抱",
+      "titleEn": "Scene 6 · The Final Riddle and an Old Friend",
+      "paragraphs": [
+        {
+          "en": "\"One last [[w:ep05_03|riddle]] before I free your friends!\" the King teased, holding up a finger. \"What is my name?\" Katara and Sokka looked completely stumped, as the green crystal had already crept all the way up to their chins. Aang closed his eyes and thought back across a hundred years: who loved riding delivery chutes, speaking in silly riddles, and thinking outside the box? His eyes flew open with pure joy! \"Bumi! You're my best friend Bumi!\"",
+          "zh": "“放了你朋友之前，再答最后一道[[w:ep05_03|谜语]]！”老国王调皮地竖起一根手指，“我叫什么名字？”卡塔拉和索卡彻底懵了，此时绿水晶已经顺着脖子爬到他们下巴了。安昂闭上眼睛，回忆跨越了整整一百年：谁最爱坐快递滑道、最爱出刁钻谜语、脑洞永远大得没边？他猛地睁开双眼，喜出望外地喊道：“布米！你就是我最好的朋友布米！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "The old King cackled happily and wrapped Aang in a giant bear hug—then snapped off a piece of the creeping crystal from Sokka's collar and CRUNCHED it right into his mouth! \"Surprise! It's rock candy!\" Sokka stared in shock, took a hesitant lick, and muttered, \"Hey... it actually tastes pretty good!\" Before Team Avatar flew off, King Bumi grew gently serious for just a moment. \"Aang, mastering the elements won't be easy, and you will need friends who help you think in new ways. Now go—and let's ride those chutes one more time before you leave!\"",
+          "zh": "老国王乐得哈哈大笑，给了安昂一个大大的熊抱——接着顺手从索卡衣领上掰下一块绿水晶，“咔嚓”塞进嘴里大嚼起来！“惊喜吧！这是冰糖水晶！”索卡目瞪口呆，试探着舔了一口，小声嘀咕：“咦……还真挺甜的！”临别前，布米王难得认真了一秒：“安昂，掌握四大元素绝非易事，你一定要学会跳出框框思考。好了，出发前——咱们再去飙最后一次快递滑道吧！”",
+          "voiceLineRefs": []
+        }
+      ]
+    }
+  ],
+  "parentChats": [
+    "布米王为什么要装成坏人给安昂设下三个奇怪的挑战？他其实想教给安昂什么秘诀？",
+    "如果你到了奥玛舒，你敢不敢坐进石头箱子里，从山顶一路飙到山脚？"
+  ]
+}

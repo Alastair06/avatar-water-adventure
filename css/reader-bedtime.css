@@ -1,0 +1,215 @@
+/* 睡前双语故事书阅读器（护眼低蓝光羊皮暖纸 / 深夜暖炭） */
+.bedtime-reader {
+  --paper-bg: #FBF5E6;
+  --paper-card: #FFFDF7;
+  --paper-text: #2C241E;
+  --paper-sub: #5E4E40;
+  --paper-border: #E6D7BC;
+  background: var(--paper-bg);
+  color: var(--paper-text);
+  min-height: 100vh;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.bedtime-reader[data-reader-theme="dark_charcoal"] {
+  --paper-bg: #1E1B18;
+  --paper-card: #28231E;
+  --paper-text: #EAE0D0;
+  --paper-sub: #B7A896;
+  --paper-border: #3A322A;
+  --hl-blue-bg: #1E3A5F;
+  --hl-blue-text: #93C5FD;
+  --hl-orange-bg: #4A2511;
+  --hl-orange-text: #FDBA74;
+  --hl-voice-text: #FCA5A5;
+}
+
+.reader-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 18px;
+  background: var(--paper-card);
+  border-bottom: 2px solid var(--paper-border);
+}
+
+.reader-container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 20px 18px 80px;
+}
+
+.scene-header-card {
+  background: var(--paper-card);
+  border: 2px solid var(--paper-border);
+  border-radius: 16px;
+  padding: 16px 20px;
+  margin-bottom: 18px;
+}
+
+.scene-title-zh {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin: 0 0 4px;
+}
+
+.scene-title-en {
+  font-size: 1rem;
+  color: var(--paper-sub);
+  margin: 0;
+}
+
+.story-para-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--paper-border);
+  border-radius: 14px;
+  padding: 16px 20px;
+  margin-bottom: 14px;
+  line-height: 1.85;
+  font-size: 1.12rem;
+}
+
+.story-para-en {
+  margin: 0 0 10px;
+  font-family: "Georgia", "Palatino", serif;
+}
+
+.story-para-zh {
+  margin: 0;
+  color: var(--paper-sub);
+  font-size: 1rem;
+  padding-top: 8px;
+  border-top: 1px dashed var(--paper-border);
+}
+
+.story-para-zh.hidden-zh {
+  display: none;
+}
+
+.zh-peek-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+  padding: 6px 14px;
+  min-height: 40px;
+  border-radius: 999px;
+  border: 1px solid var(--paper-border);
+  background: transparent;
+  color: var(--paper-sub);
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.voice-inline-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.chat-box-card {
+  background: linear-gradient(135deg, rgba(212, 161, 71, 0.14), rgba(30, 120, 180, 0.08));
+  border: 2px solid var(--paper-border);
+  border-radius: 18px;
+  padding: 20px;
+  margin-top: 24px;
+}
+
+.star-rating-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 14px 0;
+}
+
+.star-btn {
+  width: 48px;
+  height: 48px;
+  font-size: 1.8rem;
+  border-radius: 12px;
+  border: 1.5px solid var(--paper-border);
+  background: var(--paper-card);
+  cursor: pointer;
+}
+
+.star-btn.lit {
+  background: #FEF3C7;
+  border-color: #F59E0B;
+}
+
+.reader-nav-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+
+/* 白天已驯服御术词金星图鉴条 */
+.tamed-words-strip {
+  background: var(--paper-card);
+  border: 1.5px solid var(--paper-border);
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+}
+
+.tamed-strip-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+.tamed-pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tamed-word-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 36px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1.5px solid var(--paper-border);
+  background: transparent;
+  color: var(--paper-sub);
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.12s ease, border-color 0.15s ease;
+}
+
+.tamed-word-pill:active {
+  transform: scale(0.96);
+}
+
+.tamed-word-pill.lit {
+  background: rgba(245, 158, 11, 0.16);
+  border-color: #F59E0B;
+  color: var(--paper-text);
+}
+
+.tamed-star {
+  display: inline-block;
+  margin-left: 2px;
+  font-size: 0.8em;
+  vertical-align: super;
+}
+
+.hl-tamed {
+  box-shadow: 0 0 0 1.5px rgba(245, 158, 11, 0.45);
+}

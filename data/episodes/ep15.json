@@ -1,0 +1,147 @@
+{
+  "episodeId": "ep15",
+  "episodeNum": 15,
+  "volume": 3,
+  "element": "fire",
+  "titleZh": "水族的巴托",
+  "titleEn": "Bato of the Water Tribe",
+  "wordIds": [
+    "ep15_01",
+    "ep15_02",
+    "ep15_03",
+    "ep15_04",
+    "ep15_05",
+    "ep15_06",
+    "ep15_07",
+    "ep15_08"
+  ],
+  "voiceLineIds": [
+    "vl_15_01",
+    "vl_15_02"
+  ],
+  "gameplay": {
+    "primaryEngine": "duel",
+    "stageTitle": "修道院香水大混战",
+    "enemyName": "琼与穿山甲兽奈拉",
+    "rewardPartner": null,
+    "rewardTitle": "失而复得项链"
+  },
+  "scenes": [
+    {
+      "sceneNum": 1,
+      "nightGroup": 1,
+      "titleZh": "第一幕 · 海滩上的家乡帆船与久别重逢",
+      "titleEn": "Scene 1 · A Familiar Boat on the Beach",
+      "paragraphs": [
+        {
+          "en": "Walking along a breezy sandy beach, Sokka suddenly stopped dead in his tracks and gasped! Beached near the dunes sat a battered wooden sailboat with blue-and-white tribal carvings on the bow. \"That's our dad's boat!\" Sokka yelled, sprinting across the sand with Katara right behind him! Following fresh footprints up the hill, they arrived at a warm seaside abbey—where a tall, booming, bear-like Water Tribe warrior stepped out and swept both siblings into a giant hug!",
+          "zh": "走在海风习习的沙滩上，索卡突然猛地刹住脚步，惊呼出声！沙丘旁停着一艘饱经风霜的木制帆船，船头雕着蓝白相间的水族图腾。“那是爸爸的船！”索卡大喊着飞奔过去，卡塔拉紧随其后！顺着新鲜脚印爬上山坡，他们来到一座温暖的海边修道院——一名身材高大、笑声爽朗的水族勇士大步迎出来，一把将兄妹俩揽进了宽厚的怀抱！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "\"Bato!\" Katara and Sokka cheered in pure joy! Bato was their father Hakoda's best friend and fellow warrior, staying at the friendly abbey to heal from an old battle wound. Inside Bato's cozy room—decorated with Water Tribe pelts and steaming bowls of sea-prune stew—Bato, Sokka, and Katara laughed for hours sharing memories of home, fishing trips, and brave stories about their dad. Sitting quietly in the corner, however, poor Aang didn't understand a single inside joke—and began to feel painfully [[w:ep15_05|left out]].",
+          "zh": "“巴托叔叔！”卡塔拉和索卡喜出望外地欢呼！巴托是他们爸爸哈科达最铁的战友，因为战伤暂时留在这座友善的修道院养伤。走进巴托挂满水族毛皮、飘着海梅炖菜香气的房间，巴托和兄妹俩聊得热火朝天，分享着家乡趣事、出海捕鱼和爸爸的英勇故事。可独自坐在角落里的安昂完全插不上话，心里渐渐涌起一阵酸楚的[[w:ep15_05|被冷落]]感。",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 2,
+      "nightGroup": 1,
+      "titleZh": "第二幕 · 一张让安昂心慌的神秘地图",
+      "titleEn": "Scene 2 · The Secret Map Aang Decided to Hide",
+      "paragraphs": [
+        {
+          "en": "The next morning, Bato shared thrilling news: a messenger was bringing a secret map showing exactly where Sokka and Katara's father's fleet was docked—which meant they might soon [[w:ep15_07|reunite]] with their dad! Hearing Katara and Sokka whisper excitedly about sailing off to meet their father, Aang's heart sank like a stone. Without Katara and Sokka, he would be completely alone in the world all over again!",
+          "zh": "第二天一早，巴托带来了一个天大的好消息：信使很快就会送来一张秘密地图，上面标着爸爸哈科达舰队的准确停泊位置——兄妹俩很快就能跟日思夜想的爸爸[[w:ep15_07|重逢]]了！听着卡塔拉和索卡兴奋地商量着去见爸爸，安昂的心像石头一样沉到了谷底：要是卡塔拉和索卡走了，自己在这个世界上就又变成孤零零一个人了！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Down by the beach, Aang bumped into the tired messenger first—and accepted the rolled-up map. Staring at the parchment with trembling fingers, Aang made a terrible mistake: instead of handing it over, he crumpled the map and chose to [[w:ep15_01|hide]] it deep inside his shirt! That afternoon, when Sokka went through the proud Water Tribe coming-of-age sailing ceremony called Ice Dodging—steering Bato's boat heroically through jagged sea rocks with Katara and Aang helping—Aang's heart felt heavier with every cheer.",
+          "zh": "在海滩边，安昂先一步碰上了风尘仆仆的信使，接过了那卷秘密地图。捧着羊皮纸，安昂手指微微发抖，犯下了一个大错：他没有把地图交给伙伴，反而慌慌张张把它[[w:ep15_01|藏起]]在了怀里！那天下午，索卡在巴托指导下完成了庄严的水族成人礼“破冰航行”——带着卡塔拉和安昂在险峻礁石间乘风破浪，赢得了象征智慧的印记。可大伙儿笑得越开心，安昂怀里揣着那张地图就越沉重。",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 3,
+      "nightGroup": 1,
+      "titleZh": "第三幕 · 超级赏金猎人与嗅觉逆天的穿山甲兽",
+      "titleEn": "Scene 3 · June and the Super-Sniffing Shirshu",
+      "paragraphs": [
+        {
+          "en": "Meanwhile, Prince Zuko had a secret weapon of his own: Katara's lost Water Tribe necklace! Hiring a sharp, leather-clad bounty hunter named June, Zuko asked her to help [[w:ep15_03|track]] down the Avatar. June whistled—and out lumbered Nyla, a massive, blind, six-legged wolf-like creature called a shirshu with a nose sharp enough to smell a single mouse a continent away!",
+          "zh": "另一边，祖寇王子亮出了压箱底的秘密武器——卡塔拉遗失的水族项链！他雇来了一位干练泼辣的女赏金猎人“琼”，请她帮忙[[w:ep15_03|追踪]]神通的下落。琼吹响一声口哨，一头盲眼却威风凛凛的巨型穿山甲兽“奈拉”大步走来——它的鼻子灵到离谱，隔着半个大陆都能闻出一只小老鼠的踪迹！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Holding Katara's necklace up to Nyla's twitching nose, the giant beast locked instantly onto Katara's [[w:ep15_04|scent]]! Bounding over hills and cliffs at lightning speed, Nyla could even whip out a super-long pink tongue packed with harmless venom that could instantly [[w:ep15_08|paralyze]] anyone it touched—turning tough guards into stiff statues for hours! Following the trail straight across the Earth Kingdom, Zuko and June thundered directly toward Bato's seaside abbey!",
+          "zh": "让奈拉凑近闻了闻卡塔拉的项链，巨兽瞬间牢牢锁定了卡塔拉的[[w:ep15_04|气味]]！奈拉翻山越岭快如闪电，更可怕的是它能甩出一条超长的粉红长舌，谁被舔中就会瞬间全身[[w:ep15_08|麻痹]]，像木头人一样好几个小时动弹不得！顺着气味一路狂飙，祖寇和琼风驰电掣般直扑巴托所在的修道院！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 4,
+      "nightGroup": 2,
+      "titleZh": "第四幕 · 谎言戳破，伙伴间的信任危机",
+      "titleEn": "Scene 4 · Truth Revealed and Broken Trust",
+      "paragraphs": [
+        {
+          "en": "Back at the abbey, guilt finally overwhelmed Aang. Pulling the crumpled map out of his shirt, he confessed everything to Sokka and Katara. Sokka stared in stunned fury! \"You hid our dad's map?! After everything we've been through, I thought we could [[w:ep15_02|trust]] you!\" Grabbing his pack, angry Sokka insisted on leaving immediately to find his father, and hurt Katara sadly followed her brother down the road, leaving Aang sitting alone on the abbey steps.",
+          "zh": "回到修道院，内疚终于彻底击垮了安昂。他从怀里掏出揉皱的地图，向索卡和卡塔拉坦白了一切。索卡震惊又愤怒：“你竟然藏起了爸爸的地图？！咱们一起经历了这么多，我以为我们完全可以[[w:ep15_02|信任]]你！”气冲冲的索卡抓起行囊执意立刻动身去找爸爸，伤心的卡塔拉也默默跟着哥哥离开，只留下安昂孤零零坐在石阶上。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Before Sokka and Katara had walked even half a mile, a terrifying roar echoed down the trail—June's giant shirshu had caught up! Sokka and Katara fought bravely, only for Nyla's flashing tongue to tag them both and [[w:ep15_08|paralyze]] them completely! Tying the helpless siblings to a cart, Zuko smirked: \"Now let's see how long it takes the Avatar to come running!\"",
+          "zh": "兄妹俩还没走出半英里，山路上突然传来一声震天咆哮——琼的巨型穿山甲兽追上来了！索卡和卡塔拉奋力抵抗，却还是被奈拉闪电般的长舌扫中，瞬间全身[[w:ep15_08|麻痹]]动弹不得！祖寇把动弹不得的兄妹俩绑上马车，冷冷一笑：“现在看看那个神通要多久才会乖乖送上门！”",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 5,
+      "nightGroup": 2,
+      "titleZh": "第五幕 · 修道院香水大混战！",
+      "titleEn": "Scene 5 · The Great Perfume Battle at the Abbey",
+      "paragraphs": [
+        {
+          "en": "Back at the abbey, Aang spotted Zuko marching straight through the gate with paralyzed Katara and Sokka—and Zuko even tossed Katara's necklace back onto the ground as bait! Without hesitating for a second, Aang leaped down from the bell tower on his glider, fighting Zuko across the high wooden rooftops while Appa charged straight in to clash head-to-head with the giant shirshu!",
+          "zh": "修道院里，安昂一眼看见祖寇押着动弹不得的卡塔拉和索卡大摇大摆闯进大门——祖寇甚至把卡塔拉的项链扔在地上当诱饵！安昂毫不犹豫从钟楼展开滑翔翼俯冲而下，与祖寇在修道院高高的屋顶上激烈交锋，而忠诚的阿帕也怒吼着冲上去，与巨型穿山甲兽展开了一场重量级对决！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Even though Appa was huge and strong, Nyla's blinding speed and paralyzing tongue were too dangerous—until Sokka's numbness finally wore off and his genius brain clicked! Spotting the abbey nuns' gigantic vats of super-strong rose and lilac perfume, Sokka yelled: \"Katara! Splash the perfume!\" Working together, Katara blasted a tidal wave of sweet-smelling perfume straight onto the shirshu, while Aang whipped up a whirlwind! Overwhelmed by a million blinding smells at once, poor Nyla lost track of every [[w:ep15_04|scent]], sneezed wildly, and accidentally whipped its own paralyzing tongue right onto June and Prince Zuko, freezing them solid on the floor!",
+          "zh": "尽管阿帕力大无穷，奈拉的敏捷身手和麻痹长舌还是防不胜防——就在这时，索卡身上的麻痹终于消退，聪明的小脑瓜瞬间灵光一闪！看见修道院修女们酿造的几大缸浓烈花香香水，索卡放声大喊：“卡塔拉！泼香水！”兄妹俩与安昂默契配合：卡塔拉掀起漫天香水巨浪浇了穿山甲兽一身，安昂趁机卷起旋风！瞬间被一百万种刺鼻香气熏得晕头转向的奈拉彻底迷失了[[w:ep15_04|气味]]，狂打喷嚏乱甩长舌，竟然误把琼和祖寇王子全舔中，双双僵直倒在了地板上！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 6,
+      "nightGroup": 2,
+      "titleZh": "第六幕 · 坦诚相拥，找回最珍贵的信任",
+      "titleEn": "Scene 6 · \"I Was Afraid You'd Leave Me\"",
+      "paragraphs": [
+        {
+          "en": "Once the battle ended and Bato smiled proudly at their teamwork, Aang walked slowly over to Katara and Sokka, hanging his head softly. \"I'm really sorry I hid the map,\" Aang said honestly, his voice trembling just a little. \"[[v:vl_15_01|I was [[w:ep15_06|afraid]] you'd leave me.]] You two are the only family I have left.\"",
+          "zh": "战斗落幕，巴托看着齐心协力的三个孩子欣慰地笑了。安昂慢慢走到卡塔拉和索卡面前，轻声低下了头：“真的对不起，我不该把地图藏起来。”他的声音微微发颤，“[[v:vl_15_01|我[[w:ep15_06|害怕]]你们会离开我。]]你们俩是我在这世上仅剩的家人了。”",
+          "voiceLineRefs": [
+            "vl_15_01"
+          ]
+        },
+        {
+          "en": "Sokka's anger melted instantly into a warm smile. Putting a hand firmly on Aang's shoulder, Sokka said, \"Aang, you're our family too. Dad would want us to help you save the world first—we're NOT leaving you! [[v:vl_15_02|I [[w:ep15_02|trust]] you.]]\" Katara hugged Aang tight—and Aang grinned, pulling one last surprise from his pocket: her precious mother's necklace, which he had grabbed back right from under Zuko's nose! Waving goodbye to Bato, Team Avatar flew north again, their friendship stronger than ever before.",
+          "zh": "索卡心里的火气瞬间烟消云散，化作一个温暖的笑容。他重重拍了拍安昂的肩膀：“安昂，你也是我们的家人呀。爸爸一定希望我们先陪你去拯救世界——我们绝不会丢下你！[[v:vl_15_02|我[[w:ep15_02|信任]]你。]]”卡塔拉紧紧抱住了安昂——而安昂调皮一笑，从兜里变魔术似的掏出了最后一份惊喜：卡塔拉妈妈留下的蓝色项链，原来刚才混战中安昂趁机替她抢回来了！告别巴托叔叔，神通小队再次振翅向北，三人的友谊比从前更加牢不可破。",
+          "voiceLineRefs": [
+            "vl_15_02"
+          ]
+        }
+      ]
+    }
+  ],
+  "parentChats": [
+    "安昂因为害怕朋友离开而藏起了地图，犯了错之后，他是怎么重新赢回索卡和卡塔拉信任的？",
+    "穿山甲兽奈拉的鼻子那么厉害，索卡和卡塔拉是用什么超搞笑的“克星”打败它的？"
+  ]
+}

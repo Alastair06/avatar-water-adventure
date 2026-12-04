@@ -1,0 +1,353 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  color: var(--text-main);
+  background: linear-gradient(160deg, var(--el-deep) 0%, var(--el-primary) 55%, var(--el-accent) 100%);
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.hidden {
+  display: none !important;
+}
+
+button {
+  font-family: inherit;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  min-width: 48px;
+  padding: 10px 18px;
+  border-radius: 14px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.12s ease, filter 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-primary {
+  background: var(--el-primary);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(15, 53, 84, 0.28);
+}
+
+.btn-accent {
+  background: linear-gradient(135deg, #F59E0B, #D97706);
+  color: #fff;
+}
+
+.btn-soft {
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--el-deep);
+  border: 1.5px solid var(--border-soft);
+}
+
+.btn-sm {
+  min-height: 40px;
+  padding: 6px 12px;
+  font-size: 0.9rem;
+  border-radius: 10px;
+}
+
+/* 顶部状态栏 */
+.app-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 18px;
+  background: rgba(15, 53, 84, 0.86);
+  backdrop-filter: blur(10px);
+  color: #fff;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.16);
+}
+
+.badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+/* 飞天大地图主容器 */
+.world-shell {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.map-stage {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 22px;
+  padding: 18px;
+  box-shadow: var(--shadow-card);
+  margin-bottom: 16px;
+}
+
+.volume-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.vol-tab {
+  min-height: 52px;
+  border-radius: 14px;
+  border: 2px solid transparent;
+  background: #F1F5F9;
+  color: #334155;
+  font-weight: 800;
+  cursor: pointer;
+  padding: 8px 10px;
+  text-align: center;
+}
+
+.vol-tab.active {
+  background: var(--el-primary);
+  color: #fff;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.14);
+}
+
+.episode-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.ep-node-card {
+  border-radius: 16px;
+  border: 2px solid var(--border-soft);
+  background: #fff;
+  padding: 14px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: transform 0.14s ease, border-color 0.14s ease;
+}
+
+.ep-node-card:hover {
+  transform: translateY(-2px);
+}
+
+.ep-node-card.selected {
+  border-color: var(--el-primary);
+  box-shadow: 0 0 0 3px rgba(30, 120, 180, 0.2);
+}
+
+.ep-node-card.locked {
+  opacity: 0.6;
+  background: #F8FAFC;
+}
+
+.selected-ep-panel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  background: var(--el-surface);
+  border: 2px solid var(--border-soft);
+  border-radius: 18px;
+  padding: 16px 20px;
+  margin-top: 16px;
+}
+
+/* 白昼玩法剧场容器 */
+.play-shell {
+  max-width: 980px;
+  margin: 16px auto;
+  padding: 0 14px 40px;
+}
+
+.play-card {
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 22px;
+  padding: 18px;
+  box-shadow: var(--shadow-card);
+}
+
+.canvas-wrap {
+  position: relative;
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #0F2942;
+  margin-bottom: 14px;
+}
+
+#game-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  max-height: 440px;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  cursor: pointer;
+}
+
+.hunt-options-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.word-choice-btn {
+  min-height: 60px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 2px solid #CBD5E1;
+  background: #fff;
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: #1E293B;
+  cursor: pointer;
+}
+
+.word-choice-btn.star {
+  border-color: #93C5FD;
+  background: #EFF6FF;
+  color: #1D4ED8;
+}
+
+.word-choice-btn.diamond {
+  border-color: #FDBA74;
+  background: #FFF7ED;
+  color: #C2410C;
+}
+
+.word-choice-btn.shake {
+  animation: gentleShake 0.35s ease;
+  opacity: 0.65;
+}
+
+@keyframes gentleShake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  75% { transform: translateX(6px); }
+}
+
+.phonics-tray {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin: 12px 0;
+}
+
+.phonics-tile {
+  min-width: 56px;
+  min-height: 50px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 2px solid var(--el-primary);
+  background: #fff;
+  font-size: 1.15rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.phonics-tile.used {
+  opacity: 0.32;
+  pointer-events: none;
+}
+
+.spell-input-box {
+  width: 100%;
+  max-width: 420px;
+  min-height: 54px;
+  padding: 10px 16px;
+  border-radius: 14px;
+  border: 2px solid var(--el-primary);
+  font-size: 1.3rem;
+  font-weight: 800;
+  text-align: center;
+}
+
+/* 弹窗 & 护眼小憩 */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: rgba(15, 23, 42, 0.72);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.modal-card {
+  width: 100%;
+  max-width: 620px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #fff;
+  color: #1E293B;
+  border-radius: 22px;
+  padding: 22px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+/* 悬浮词义小气泡 */
+.word-popover {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 45;
+  width: min(92vw, 440px);
+  background: #FFFDF7;
+  color: #1C2833;
+  border: 2px solid var(--el-primary);
+  border-radius: 18px;
+  padding: 14px 18px;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.28);
+}
+
+/* 移动与 iPad 响应式优化 */
+@media (max-width: 720px) {
+  .volume-tabs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .app-topbar {
+    padding: 10px 12px;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff !important;
+  }
+}

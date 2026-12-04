@@ -1,0 +1,152 @@
+{
+  "episodeId": "ep10",
+  "episodeNum": 10,
+  "volume": 2,
+  "element": "earth",
+  "titleZh": "杰特",
+  "titleEn": "Jet",
+  "wordIds": [
+    "ep10_01",
+    "ep10_02",
+    "ep10_03",
+    "ep10_04",
+    "ep10_05",
+    "ep10_06",
+    "ep10_07",
+    "ep10_08"
+  ],
+  "voiceLineIds": [
+    "vl_10_01",
+    "vl_10_02"
+  ],
+  "gameplay": {
+    "primaryEngine": "puzzle",
+    "stageTitle": "树屋侦察与水坝救民",
+    "enemyName": "杰特与自由斗士",
+    "rewardPartner": null,
+    "rewardTitle": "索卡直觉勋章"
+  },
+  "scenes": [
+    {
+      "sceneNum": 1,
+      "nightGroup": 1,
+      "titleZh": "第一幕 · 从树梢降落的“自由斗士”",
+      "titleEn": "Scene 1 · Heroes in the Treetops",
+      "paragraphs": [
+        {
+          "en": "Walking through a towering green forest to give Appa a rest, Team Avatar suddenly walked straight into a Fire Nation patrol! Before Aang could even draw his staff, whistling arrows rained from the branches and a cool, confident teenager dropped smoothly out of the canopy holding two curved hook swords! With dazzling acrobatics, he and his band of kids—called the Freedom Fighters—quickly chased the soldiers away!",
+          "zh": "为了让阿帕休息，神通小队步行穿过一片参天绿林，却意外撞上了一支火烈国巡逻队！安昂还没来得及抽出木杖，树梢间就飞下嗖嗖利箭，一名帅气自信的少年手持双钩剑轻巧跃下！伴着眼花缭乱的身手，他和一群自称“自由斗士”的少年同伴三下五除二就把火烈国士兵打得落荒而逃！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "The charismatic leader introduced himself as Jet, chewing casually on a piece of wheat straw. \"We fight for [[w:ep10_01|freedom]] and protect this forest from the Fire Nation!\" he grinned, inviting Team Avatar up to their incredible secret hideout: a giant network of treehouses connected by rope bridges high in the treetops! Katara and Aang were completely amazed—only Sokka narrowed his eyes, feeling strangely uneasy about how reckless Jet seemed.",
+          "zh": "这位魅力十足的少年领袖嘴里叼着一根麦秆，自我介绍叫杰特：“我们为了[[w:ep10_01|自由]]而战，守护这片森林不受火烈国欺负！”他热情邀请神通小队参观他们的秘密基地——一座建在参天大树顶上、用索桥相连的梦幻树屋城！卡塔拉和安昂看得目瞪口呆，唯有索卡微微眯起眼睛，隐约觉得杰特的行事有些鲁莽古怪。",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 2,
+      "nightGroup": 1,
+      "titleZh": "第二幕 · 索卡敏锐的怀疑与直觉",
+      "titleEn": "Scene 2 · Sokka's Sharp Instincts",
+      "paragraphs": [
+        {
+          "en": "The next morning, Jet invited Sokka to tag along on a scouting mission through the woods. Soon, an unarmed, frail old Fire Nation traveler came walking peacefully down the dirt path. To Sokka's shock, Jet leaped straight out of the bushes and prepared to attack the helpless old man! \"Stop!\" Sokka yelled, jumping in between them. \"He's just an old man—he's not even a soldier!\"",
+          "zh": "第二天一早，杰特带索卡一起去林间巡逻。不一会儿，一位手无寸铁、步履蹒跚的火烈国老爷爷平静地走过土路。令索卡大吃一惊的是，杰特竟然直接从草丛里跳出来，举起双钩剑就要袭击手无寸铁的老人！“住手！”索卡大喊一声挡在中间，“他只是个普通老人，根本不是士兵！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Jet angrily brushed Sokka aside and looted the old man's pack before letting him run off. Walking back to the treehouse, Sokka grew deeply [[w:ep10_02|suspicious]]. Back at camp, he tried to warn Katara and Aang, but Jet smoothly spun a lie, claiming the old man was a dangerous assassin with a hidden knife! Katara believed Jet and sighed at her brother. Yet Sokka refused to ignore the warning bells ringing in his head. \"[[v:vl_10_01|I'm going to [[w:ep10_05|follow my instincts]],]]\" Sokka muttered to himself. \"Something about Jet just isn't right.\"",
+          "zh": "杰特恼火地推开索卡，抢走老人的行囊才放他逃走。回树屋的路上，索卡越来越[[w:ep10_02|起疑心]]。回到营地，他急忙把经过告诉卡塔拉和安昂，可杰特却三言两语编造谎言，说那老人是藏着毒刀的危险刺客！卡塔拉信了杰特的话，反倒埋怨起哥哥。可索卡绝不肯忽视心里的警报：“[[v:vl_10_01|我得相信我的[[w:ep10_05|直觉]]，]]”索卡暗自嘀咕，“杰特肯定藏着什么坏主意！”",
+          "voiceLineRefs": [
+            "vl_10_01"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNum": 3,
+      "nightGroup": 1,
+      "titleZh": "第三幕 · 水坝上的惊天阴谋",
+      "titleEn": "Scene 3 · The Terrible Plan at the Dam",
+      "paragraphs": [
+        {
+          "en": "While Jet sweetly asked Aang and Katara to help \"fill the reservoir\" using waterbending so the forest wouldn't catch fire, Sokka quietly sneaked after Jet through the misty woods. Peeking behind a rocky ledge, Sokka gasped in horror: Jet and his crew were packing huge barrels of blasting jelly right against the massive wooden [[w:ep10_08|dam]] overlooking a quiet Earth Kingdom town down in the valley!",
+          "zh": "就在杰特巧言令色，哄骗安昂和卡塔拉去帮他用御水术“蓄水防山火”时，索卡悄悄穿过雾气弥漫的树林跟上了杰特。躲在岩壁后偷看时，索卡吓得倒吸一口凉气：杰特和手下正往一座巨大木制[[w:ep10_08|水坝]]底下堆满成桶的炸药——而水坝正下方，是一座住着无数百姓的宁静土强国小镇！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "\"Wait until the water fills up—then we blow the dam and wipe out the entire Fire Nation garrison!\" Jet boasted. Sokka's heart hammered: if the dam broke, a massive [[w:ep10_03|flood]] would wash away the whole [[w:ep10_07|village]]—soldiers AND hundreds of [[w:ep10_04|innocent]] men, women, and children! Just then, a twig snapped under Sokka's boot! Jet's fighters leaped from the shadows and caught Sokka in a [[w:ep10_06|trap]], tying him tightly to a tree deep in the woods so he couldn't warn anyone!",
+          "zh": "“等水库灌满，咱们就炸毁水坝，把镇里的火烈国驻军一锅端！”杰特得意洋洋地宣布。索卡的心狂跳起来：一旦水坝崩塌，滔天[[w:ep10_03|洪水]]会瞬间吞没整座[[w:ep10_07|村庄]]——不仅冲走士兵，更会淹死几百名[[w:ep10_04|无辜的]]老人和孩子！就在这时，索卡靴底踩断了一根枯枝！杰特的手下立刻从暗处扑出，把索卡关进了[[w:ep10_06|陷阱]]，将他五花大绑在森林深处的大树上，不准他去报信！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 4,
+      "nightGroup": 2,
+      "titleZh": "第四幕 · 真相大白，森林追逐战",
+      "titleEn": "Scene 4 · Katara Discovers the Truth",
+      "paragraphs": [
+        {
+          "en": "Down by the sparkling geysers, Katara and Aang had finished filling the reservoir—and suddenly noticed Sokka was nowhere to be found! Growing worried, Katara questioned Jet, whose smooth smile suddenly turned icy cold. \"Your brother had a little... change of plans,\" Jet admitted, revealing his plan to destroy the valley town below. \"It's the only way to free this forest!\"",
+          "zh": "山泉边，卡塔拉和安昂刚刚帮着灌满了水库，突然发现索卡不见了踪影！卡塔拉越想越不对劲，追问杰特，杰特脸上的温柔笑容瞬间变得冰冷。“你哥哥有点……不配合，”杰特终于摊牌，说出了炸毁水坝淹没山谷小镇的计划，“这是解放这片森林的唯一办法！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Katara's eyes widened in shock and fury. \"You used us! There are [[w:ep10_04|innocent]] families living down there! [[v:vl_10_02|We have to warn the [[w:ep10_07|village]]!]]\" Aang launched into the air on his glider to race toward the dam, while Jet leaped through the branches swinging his curved swords to stop him! High among the towering oak trunks, Aang darted and twisted with dazzling airbending—until Jet hooked Aang's glider and sent him tumbling down toward Katara!",
+          "zh": "卡塔拉震惊又愤怒：“你利用了我们！山下住的都是[[w:ep10_04|无辜的]]百姓！[[v:vl_10_02|我们必须去警告[[w:ep10_07|村庄]]！]]”安昂立刻展开滑翔翼冲向水坝，杰特却挥着双钩剑在树冠间飞跃拦截！在参天古木的高枝上，安昂灵活施展御气术左闪右避——可杰特一记钩剑钩住滑翔翼，把安昂逼落回地面！",
+          "voiceLineRefs": [
+            "vl_10_02"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNum": 5,
+      "nightGroup": 2,
+      "titleZh": "第五幕 · 冰封杰特与索卡智斗脱身",
+      "titleEn": "Scene 5 · Freezing Jet and Breaking Free",
+      "paragraphs": [
+        {
+          "en": "Katara stepped bravely in front of Aang, eyes blazing with determination. \"I trusted you, Jet!\" Swinging her hands through the rushing stream beside her, Katara unleashed a mighty wave of waterbending—WHAM! She swept Jet straight back against a giant tree trunk and instantly froze the water into solid ice, locking Jet completely in place! Yet just as they cheered, Jet smiled grimly and let out a piercing whistle toward the distant dam!",
+          "zh": "卡塔拉毫不畏惧地挡在安昂身前，眼中燃起熊熊怒火：“我曾经那么信任你，杰特！”她双手猛地扫过身旁的溪流，掀起一道澎湃的巨浪——“哗啦！”巨浪将杰特狠狠拍在粗壮的树干上，卡塔拉顺势一凝，瞬间把水流冻成坚冰，将杰特牢牢封在了树上！可两人还没来得及松口气，杰特却冷冷一笑，朝远处的水坝吹响了一记尖锐的口哨！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "BOOM! Far away on the ridge, Jet's lookout lit the blasting jelly—and the huge wooden [[w:ep10_08|dam]] exploded into splinters! A towering wall of foaming water thundered down the narrow valley straight toward the sleeping town! Katara's heart froze in terror: they were too far away to stop the [[w:ep10_03|flood]]!",
+          "zh": "“轰隆——！”远处山脊上，听见哨声的哨兵引爆了炸药，巨大的木制[[w:ep10_08|水坝]]瞬间炸得四分五裂！一道高耸的白浪洪峰轰鸣着冲下狭长的山谷，直扑毫无防备的小镇！卡塔拉的心瞬间凉了半截：他们离得太远，根本来不及拦住这场[[w:ep10_03|洪水]]！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 6,
+      "nightGroup": 2,
+      "titleZh": "第六幕 · 相信直觉，救下全村的大英雄",
+      "titleEn": "Scene 6 · The Hero Who Saved the Whole Town",
+      "paragraphs": [
+        {
+          "en": "Down in the valley, the roaring wall of water smashed through the empty wooden houses—EMPTY! Not a single person was left inside! Racing down the hillside on Appa, Katara and Aang stared in wonder—and then cheered at the top of their lungs! Standing safely on the high grassy hill stood the entire town—every man, woman, child, and dog—right beside a very proud, grinning Sokka!",
+          "zh": "山谷之中，咆哮的洪峰冲垮了街上的木屋——可屋子里竟然空无一人！全镇没有一个人受伤！骑着阿帕冲下山坡的卡塔拉和安昂先是惊呆了，紧接着放声欢呼起来！高高的绿色山坡上，全镇的男女老少连同小狗全都安然无恙地站在一起——而领头站在最前面、笑得合不拢嘴的，正是索卡！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "How had he done it? Sokka had tricked his own guards into loosening his ropes, escaped into the town, and urged everyone to evacuate—and when the suspicious villagers didn't believe a strange teenager, the very same Fire Nation old man Sokka had saved in the forest stepped forward and testified: \"Listen to this boy! He saved my life!\" Climbing onto Appa's saddle, Katara hugged her brother tight. \"I'm sorry I doubted you, Sokka. You're the real hero today.\" Sokka puffed out his chest with a huge grin. \"Hey, what can I say? Always [[w:ep10_05|follow your instincts]]!\"",
+          "zh": "他是怎么做到的？原来索卡靠机智骗过看守挣脱了绳索，一路狂奔冲进镇子喊大家撤离——起初村民们不信这个陌生少年，偏偏是昨天索卡在树林里救下的那位火烈国老爷爷站了出来，大声替他作证：“快听这孩子的话！他救过我的命！”爬上阿帕鞍座时，卡塔拉紧紧抱住了哥哥：“对不起，索卡，我不该怀疑你。今天你才是真正的大英雄！”索卡得意地挺起胸膛哈哈一笑：“嘿，我早就说过嘛——永远要相信你的[[w:ep10_05|直觉]]！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "蓝面恶灵 · The Blue Spirit  戴蓝面具的双刀蒙面大侠夜闯守卫森严的火烈国要塞，一招一式如行云流水救出安昂——面具底下竟然藏着最意想不到的人！吴婆婆 · Aunt Wu  云村大名鼎鼎的预言家全村人都靠她看云彩预测吉凶，唯有讲究“科学”的索卡不服气，直到沉睡的火山突然冒烟……",
+          "zh": "巴托 · Bato  水族部落的好叔叔索卡和卡塔拉爸爸最好的战友！他带来了父亲的密信，却不小心让安昂害怕自己会被朋友们丢下。郑郑大师 · Jeong Jeong  隐居深林的御火宗师第一个逃离火烈国军队的传奇逃兵。他教给安昂最难的一课：学会控制火焰前，先要学会自律与呼吸。",
+          "voiceLineRefs": []
+        }
+      ]
+    }
+  ],
+  "parentChats": [
+    "杰特明明也是在对抗火烈国，为什么安昂和索卡坚决要阻止他？好心就能用伤害无辜人的办法吗？",
+    "索卡前一天顺手救下的那位老爷爷，第二天竟然帮他救了整座小镇！读到这里你有什么感受？"
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "episodeId": "ep12",
+  "episodeNum": 12,
+  "volume": 3,
+  "element": "fire",
+  "titleZh": "暴风雨",
+  "titleEn": "The Storm",
+  "wordIds": [
+    "ep12_01",
+    "ep12_02",
+    "ep12_03",
+    "ep12_04",
+    "ep12_05",
+    "ep12_06",
+    "ep12_07",
+    "ep12_08"
+  ],
+  "voiceLineIds": [
+    "vl_12_01",
+    "vl_12_02"
+  ],
+  "gameplay": {
+    "primaryEngine": "breath",
+    "stageTitle": "暴风雨引雷与风眼护航",
+    "enemyName": "热带飓风与狂雷",
+    "rewardPartner": null,
+    "rewardTitle": "风雨同舟印记"
+  },
+  "scenes": [
+    {
+      "sceneNum": 1,
+      "nightGroup": 1,
+      "titleZh": "第一幕 · 乌云压顶与渔夫的指责",
+      "titleEn": "Scene 1 · Angry Clouds and a Harsh Accusation",
+      "paragraphs": [
+        {
+          "en": "Out of money and running low on food, Team Avatar stopped at a misty Earth Kingdom harbor town where Sokka quickly took a job helping a grumpy fisherman haul in his nets. Overhead, thick black clouds swirled ominously—a ferocious tropical [[w:ep12_01|storm]] was rolling in from the sea!",
+          "zh": "盘缠花光、干粮告急，神通小队停靠在一座雾气弥漫的土强国海港小镇，索卡连忙找了份帮暴脾气渔夫拉渔网的短工。头顶上，厚重的乌云正不祥地翻滚盘旋——一场猛烈的热带[[w:ep12_01|暴风雨]]正从海面席卷而来！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "When the fisherman's wife recognized Aang's arrow tattoos, the old fisherman spat bitterly on the dock. \"So YOU'RE the Avatar who vanished for a hundred years!\" he barked angrily. \"You turned your back on the world when we needed you most!\" The harsh words pierced straight into Aang's heart. Without saying a word, Aang leaped onto Appa and flew off into the darkening hills, while Katara hurried after him through the rising wind.",
+          "zh": "当渔夫的妻子认出安昂额头的箭头纹身时，老渔夫怒气冲冲地冲着安昂大声指责：“原来你就是那个消失了一百年的降世神通！全世界最需要你的时候，你却抛弃了大家！”尖刻的话语像利刺一样扎进安昂心头。安昂一言不发，跃上阿帕飞向阴沉的山丘，卡塔拉急忙迎着越刮越大的风追了上去。",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 2,
+      "nightGroup": 1,
+      "titleZh": "第二幕 · 山洞里的秘密：为什么安昂逃跑了",
+      "titleEn": "Scene 2 · Aang's Secret in the Cave",
+      "paragraphs": [
+        {
+          "en": "Rain poured in sheets as Katara found Aang sitting curled up inside a dry mountain cave, staring silently into a flickering campfire. Gently sitting beside him, Katara asked why the fisherman's words had hurt so badly. Aang lowered his head, tears shimmering in his eyes. \"Because... he's right,\" Aang whispered. \"I didn't disappear by accident. I chose to [[w:ep12_04|run away]].\"",
+          "zh": "大雨倾盆而下，卡塔拉在一处干燥的山洞里找到了安昂，他正蜷缩在跳动的篝火旁沉默不语。卡塔拉轻柔地坐到他身旁，问他为什么渔夫的话让他如此难受。安昂低下头，眼眶泛红，轻声吐露了埋藏心底的秘密：“因为……他说得对。我不是意外消失的，是我自己选择[[w:ep12_04|逃跑]]的。”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Aang told Katara what happened a hundred years ago at the Southern Air Temple: normally, a boy isn't told he is the Avatar until age sixteen—but sensing war approaching, the head monks told Aang when he was only twelve! Suddenly, his friends stopped letting him play games because it \"wasn't fair,\" and the strict monks planned to send him away from his beloved teacher, Monk Gyatso. \"[[v:vl_12_01|I never wanted to be the Avatar!]]\" Aang cried, overwhelmed by how [[w:ep12_03|guilty]] he felt. \"I flew away on Appa in the middle of a hurricane, fell into the ocean, and froze in that iceberg for a hundred years—and because of me, the Fire Nation won!\"",
+          "zh": "安昂向卡塔拉讲起一百年前在南气和寺发生的事：按规矩，神通直到十六岁才会被告知身份，可长老们察觉战争将至，在安昂才十二岁时就提前告诉了他！一夜之间，小伙伴们觉得“不公平”不再带他玩游戏，严厉的长老还打算把他从最敬爱的嘉措大师身边送走。“[[v:vl_12_01|我从来没想当降世神通！]]”安昂痛苦地喊出声，满心都是沉甸甸的[[w:ep12_03|内疚]]，“我在飓风夜骑着阿帕逃走，掉进海里冻在冰山里一百年——都怪我，火烈国才赢了！”",
+          "voiceLineRefs": [
+            "vl_12_01"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNum": 3,
+      "nightGroup": 1,
+      "titleZh": "第三幕 · 狂风巨浪中的火烈国战舰",
+      "titleEn": "Scene 3 · Lightning Over Zuko's Ship",
+      "paragraphs": [
+        {
+          "en": "Out in the exact same raging sea, Prince Zuko's iron ship pitched wildly through mountain-high waves! Lightning cracked across the black clouds. Spotting a clue of the Avatar's path, Zuko barked orders to steer straight INTO the hurricane! Exhausted and terrified, a brave lieutenant stepped forward to protest on behalf of the ship's [[w:ep12_06|crew]]: \"Prince Zuko, we'll all sink! Don't you care about our [[w:ep12_05|safety]]?!\"",
+          "zh": "在同一片怒涛翻涌的大海上，祖寇王子的钢铁战舰正在山一样高的巨浪中剧烈摇晃！闪电撕裂漆黑的天空。祖寇发现了一丝神通的踪迹，竟下令船头径直驶进飓风中心！精疲力竭又心惊胆战的副官替全船[[w:ep12_06|船员]]挺身而出：“祖寇王子，船会沉的！难道你一点都不关心大家的[[w:ep12_05|安全]]吗？！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Furious, Zuko nearly attacked the officer before Uncle Iroh stepped calmly between them and sent Zuko below deck to cool off. Watching the rain lash the portholes, the upset lieutenant muttered to Iroh that Zuko was heartless and spoiled. Uncle Iroh's gentle eyes turned deeply sorrowful. \"My nephew is complicated,\" Iroh said softly. \"You do not know how he got that [[w:ep12_02|scar]] on his face.\"",
+          "zh": "暴怒的祖寇险些动手，艾洛伯伯立刻镇定地上前拦住，先让祖寇回舱冷静。看着暴雨拍打舷窗，委屈的副官忍不住向伯伯抱怨祖寇冷酷无情、骄横跋扈。艾洛伯伯温和的目光顿时变得深沉而悲伤：“我的侄子心里藏着太多苦衷，你们并不知道他脸上那道[[w:ep12_02|伤疤]]是怎么来的。”",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 4,
+      "nightGroup": 2,
+      "titleZh": "第四幕 · 揭秘：祖寇左眼伤疤的真相",
+      "titleEn": "Scene 4 · The True Story of Prince Zuko's Scar",
+      "paragraphs": [
+        {
+          "en": "Gathering the quiet [[w:ep12_06|crew]] below deck, Uncle Iroh told them the truth for the very first time. Three years ago, thirteen-year-old Prince Zuko had begged to attend a royal war meeting. When a cruel Fire Nation general proposed sending a brand-new division of loyal young soldiers into a hopeless trap just as bait, kind-hearted young Zuko couldn't stay silent—he spoke out boldly to protect those soldiers!",
+          "zh": "艾洛伯伯把沉默的[[w:ep12_06|船员]]们聚在舱内，头一次讲出了尘封的真相。三年前，年仅十三岁的祖寇恳求旁听一场宫廷军事会议。会上，一名冷酷的将军竟提议派一整支年轻的新兵去当诱饵送死，善良的少年祖寇实在听不下去，当场拍案而起，勇敢地替那些无辜士兵鸣不平！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Because he spoke out of turn in the war room, Zuko was forced into an Agni Kai duel—expecting to fight the old general. Instead, stepping into the fire ring was his own father, Fire Lord Ozai! Young Zuko dropped to his knees in tears and refused to fight his own dad. Calling his son's compassion \"weakness,\" the cruel Fire Lord burned Zuko's face—leaving that permanent [[w:ep12_02|scar]]—and chose to [[w:ep12_08|banish]] him from home forever until he could find the vanished Avatar! Listening in stunned silence, the sailors finally understood their young prince's heavy pain.",
+          "zh": "因为在军议厅顶撞了上司，祖寇被迫接受烈火决斗——他以为对手是那个老将军，谁知踏入决斗场的竟是他的亲生父亲、傲赛火烈王！年幼的祖寇含泪跪地，坚决不肯对父亲动手。残酷的火烈王却把儿子的仁慈斥为“懦弱”，亲手灼伤了他的左脸，留下永不褪色的[[w:ep12_02|伤疤]]，并将他永远[[w:ep12_08|放逐]]出家园，除非他抓到早已失踪的降世神通！船员们听得鸦雀无声，终于真正读懂了这位年轻王子背负的沉重伤痛。",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 5,
+      "nightGroup": 2,
+      "titleZh": "第五幕 · 飓风惊魂，生死一线大营救",
+      "titleEn": "Scene 5 · Rescuing Friends in the Hurricane",
+      "paragraphs": [
+        {
+          "en": "Back in the mountain cave, Katara gently wiped Aang's tears and held both of his hands. \"Aang, if you hadn't run away, the Fire Nation would have caught you a hundred years ago, and there would be no Avatar left today!\" she said warmly. \"[[v:vl_12_02|Stop blaming yourself. The world needs you now.]]\" Hearing her words, the heavy cloud of guilt lifted from Aang's shoulders—he stopped letting [[w:ep12_07|blame]] trap him in the past! Just then, the worried fisherman's wife ran up to the cave: Sokka and the fisherman were still trapped out in the roaring ocean!",
+          "zh": "山洞里，卡塔拉轻轻擦去安昂的眼泪，握紧他的双手：“安昂，如果你当年没有逃走，火烈国一百年前就会抓走你，今天世上就再也没有降世神通了！”她目光温暖而坚定，“[[v:vl_12_02|别再责怪自己了，世界现在需要你。]]”听完这番话，压在安昂心头百年的阴云豁然散开——他不再让无休止的[[w:ep12_07|责怪]]困住自己！就在这时，焦急的渔夫妻子冲到洞口求助：索卡和老渔夫还被困在狂暴的大海里！",
+          "voiceLineRefs": [
+            "vl_12_02"
+          ]
+        },
+        {
+          "en": "Without hesitating for a second, Aang and Katara leaped onto Appa and dove straight into the howling [[w:ep12_01|storm]]! Spotting the fisherman's tiny boat splintering against jagged rocks, Aang swooped down and pulled Sokka and the fisherman onto Appa's saddle—just as a colossal tidal wave swallowed them whole! Underwater, Aang's eyes glowed bright white as he triggered the Avatar State, forming a gigantic protective bubble of spinning air that rocketed them safely back above the churning waves!",
+          "zh": "没有丝毫犹豫，安昂和卡塔拉立刻骑上阿帕扎进呼啸的[[w:ep12_01|暴风雨]]！一眼看见渔夫的小木船正撞向锋利的礁石，安昂飞身俯冲，一把将索卡和老渔夫拉上阿帕的背——就在这时，一道擎天巨浪迎面把他们彻底吞没！海底深处，安昂双眼绽放白光启动神通状态，撑起一颗巨大的旋转空气护盾，带着大家破浪冲出海面！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 6,
+      "nightGroup": 2,
+      "titleZh": "第六幕 · 风雨同舟：选择守护伙伴的少年们",
+      "titleEn": "Scene 6 · Choosing Crew Over Capture",
+      "paragraphs": [
+        {
+          "en": "Meanwhile, a bolt of blinding lightning struck straight toward Prince Zuko's iron ship—only for Uncle Iroh to leap forward, catch the electricity with his fingertips, and redirect the lightning harmlessly into the sea! Moments later, a giant wave snapped the rudder and nearly swept the ship's helmsman overboard! Without thinking twice, Prince Zuko grabbed a rope, dove across the slippery deck, and pulled his terrified crewman back to [[w:ep12_05|safety]]!",
+          "zh": "同一片海面上，一道刺眼的闪电直劈祖寇的战舰——艾洛伯伯纵身跃起，指尖精妙地引流，将雷电安全导进大海！片刻后，一个巨浪折断了船舵，眼看就要把掌舵水手卷入海底！祖寇想都没想，抓起绳索扑过湿滑的甲板，拼尽全力把吓坏的船员拉回了[[w:ep12_05|安全]]之处！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Just as Zuko stood panting beside his grateful crew, Appa soared right overhead through the parting clouds! The lieutenant pointed up: \"Prince Zuko—the Avatar! Should we follow him?!\" Looking at his bruised, exhausted sailors, Zuko quietly shook his head. \"No,\" he said softly. \"The [[w:ep12_05|safety]] of the [[w:ep12_06|crew]] comes first. Take us out of the storm.\" High above the clearing sky, Aang and Zuko locked eyes for one quiet second before flying their separate ways—both boys having learned that being a true leader means putting the people you care about first.",
+          "zh": "祖寇刚气喘吁吁地救起满怀感激的水手，阿帕恰好从散开的乌云上方掠过！副官指着天空大喊：“祖寇王子——是神通！我们追吗？！”祖寇环顾着浑身湿透、精疲力竭的船员们，静静地摇了摇头：“不，[[w:ep12_06|船员]]的[[w:ep12_05|安全]]排在第一位。立刻驶离风暴区。”雨过天晴的高空上，安昂和祖寇隔空对视了静静的一秒，随即奔向各自的方向——两位少年都在这场暴风雨里懂得了：真正的强者，永远把守护身边的人放在第一位。",
+          "voiceLineRefs": []
+        }
+      ]
+    }
+  ],
+  "parentChats": [
+    "原来祖寇脸上的伤疤，是因为他十三岁时替无辜士兵打抱不平留下的！知道真相后，你对祖寇的看法变了吗？",
+    "暴风雨最后，祖寇宁愿放走安昂也要先保护船员的安全，而安昂也放下了内疚救了批评过自己的老渔夫，你最佩服谁？"
+  ]
+}

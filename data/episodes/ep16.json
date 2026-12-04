@@ -1,0 +1,152 @@
+{
+  "episodeId": "ep16",
+  "episodeNum": 16,
+  "volume": 3,
+  "element": "fire",
+  "titleZh": "逃兵",
+  "titleEn": "The Deserter",
+  "wordIds": [
+    "ep16_01",
+    "ep16_02",
+    "ep16_03",
+    "ep16_04",
+    "ep16_05",
+    "ep16_06",
+    "ep16_07",
+    "ep16_08"
+  ],
+  "voiceLineIds": [
+    "vl_16_01",
+    "vl_16_02"
+  ],
+  "gameplay": {
+    "primaryEngine": "breath",
+    "stageTitle": "呼吸稳心与零攻制胜",
+    "enemyName": "暴躁赵上将四舰",
+    "rewardPartner": null,
+    "rewardTitle": "蓝光治愈术"
+  },
+  "scenes": [
+    {
+      "sceneNum": 1,
+      "nightGroup": 1,
+      "titleZh": "第一幕 · 潜入热闹非凡的火烈国庆典",
+      "titleEn": "Scene 1 · A Dazzling Fire Festival in Disguise",
+      "paragraphs": [
+        {
+          "en": "Needing supplies while flying near a Fire Nation border town, Team Avatar spotted bright paper lanterns and booming drums—a Fire Days Festival! Slipping on red hooded cloaks and wooden festival masks to disguise themselves, Aang, Katara, and Sokka wandered happily through the lively booths, eating flaming-hot fire flakes and watching dazzling fireworks paint the night sky.",
+          "zh": "飞经一座火烈国边境小镇补充物资时，神通小队被满街的红纸灯笼和喧天锣鼓吸引了——这里正举办盛大的“火焰节”！三人披上红斗篷、戴上木头庆典面具乔装混进人群，一边吃着辣得直喷火的辣椒脆片，一边兴高采烈地看漫天绚烂的烟花。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "In the center of the crowd, a flashy firebending magician conjured a roaring dragon made of bright orange flames—which suddenly swooped straight toward Katara! Reacting on pure reflex, Aang leaped forward and blasted the fiery dragon away with a mighty burst of airbending! Instantly, Fire Nation soldiers spotted the Airbender—only for a rugged, quick-footed stranger named Chey to grab their sleeves and lead them safely down a dark alley! \"Come with me!\" Chey whispered excitedly. \"I know a real Firebending master who can teach the Avatar!\"",
+          "zh": "人群中央，一名花哨的御火魔术师变出一条张牙舞爪的烈焰巨龙——火龙竟然猛地扑向卡塔拉！安昂本能反应飞身挡在前面，一掌御气术把火龙吹得烟消云散！火烈国士兵瞬间认出了御气师——千钧一发之际，一名身手敏捷的陌生人“切伊”一把拉住三人拐进漆黑小巷：“快跟我走！我认识一位真正的御火大师，一定能教神通学御火术！”",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 2,
+      "nightGroup": 1,
+      "titleZh": "第二幕 · 隐居深林的传奇“逃兵”大师",
+      "titleEn": "Scene 2 · Meeting Jeong Jeong the Deserter",
+      "paragraphs": [
+        {
+          "en": "Deep inside a hidden riverside forest camp sat an intense, white-haired old man meditating in silence: Master Jeong Jeong. Years ago, Jeong Jeong had been a brilliant Fire Nation admiral—until he grew sick of the war's cruelty and became the very first [[w:ep16_08|deserter]] to walk away from the Fire Nation army and live in peace!",
+          "zh": "河畔密林深处的隐秘营地里，一位白发苍苍、神情肃穆的老者正闭目打坐——他就是郑郑大师。多年前，郑郑曾是火烈国赫赫有名的海军上将，直到他厌倦了残酷的战争，成为史上第一位毅然离开军队、隐居山林的传奇[[w:ep16_08|逃兵]]！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "At first, Jeong Jeong flatly refused to teach Aang! \"You haven't even mastered water or earth yet!\" the old master barked sternly. \"Water is cool and soothing; earth is steady and strong. But fire is ALIVE! [[v:vl_16_01|Without [[w:ep16_07|control]], fire will [[w:ep16_06|destroy]] everything!]]\" Only when the glowing spirit of Avatar Roku himself appeared in a burst of golden light inside the tent—reminding Jeong Jeong that time was short—did the strict master finally agree to take Aang on as his student.",
+          "zh": "起初，郑郑斩钉截铁地拒绝收安昂为徒！“你连水和土都还没精通呢！”老大师严厉地喝道，“水柔和清凉，土沉稳厚重，可火是活生生的野兽！[[v:vl_16_01|如果不加[[w:ep16_07|控制]]，火会[[w:ep16_06|毁灭]]一切！]]”直到帐篷里金光一闪，前世神通罗库的灵体亲自现身叮嘱时间紧迫，这位严厉的大师才终于点头答应指导安昂。",
+          "voiceLineRefs": [
+            "vl_16_01"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNum": 3,
+      "nightGroup": 1,
+      "titleZh": "第三幕 · 枯燥的呼吸课与急躁的小徒弟",
+      "titleEn": "Scene 3 · Breathing Exercises and an Impatient Student",
+      "paragraphs": [
+        {
+          "en": "Aang bounced up and down expecting to shoot awesome fireballs right away! Instead, Jeong Jeong made him squat in a low stance by the river for hours—just breathing slowly in and out! \"Concentrate!\" Jeong Jeong warned. \"A true Firebender needs iron [[w:ep16_01|discipline]] and total mastery of his [[w:ep16_02|breath]] before he ever lights a single spark!\"",
+          "zh": "安昂兴冲冲地以为马上就能帅气发射大火球了！谁知郑郑大师却让他扎着马步在河边蹲了好几个小时——除了一呼一吸，什么也不准干！“集中注意力！”郑郑严肃教导，“在点燃第一粒火星之前，真正的御火师必须先学会铁一般的[[w:ep16_01|自律]]，彻底掌控自己的[[w:ep16_02|呼吸]]！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Next, Jeong Jeong handed Aang a single dry green leaf with a tiny glowing ember resting in the center. \"Keep the spark from burning the edges of the leaf!\" Hours crawled by, and Aang grew wildly [[w:ep16_03|impatient]]. He wanted REAL fire! Taking a big breath without waiting for Jeong Jeong's permission, Aang puffed his chest, spun his hands—and WHOOSH! A bright ring of roaring orange fire actually burst out of his fingertips!",
+          "zh": "接着，郑郑递给安昂一片干绿树叶，叶心点着一粒小小的火星：“用你的呼吸稳住它，别让火苗烧到叶边！”时间一分一秒爬过，安昂越来越[[w:ep16_03|急躁]]——他想玩真正的火焰！趁大师转身离开，安昂按捺不住好奇心，深吸一口气挥舞双手——“呼——！”一圈明亮耀眼的橙红火焰竟然真的从他指尖喷涌而出！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 4,
+      "nightGroup": 2,
+      "titleZh": "第四幕 · 失控的火苗与惊人的治愈奇迹",
+      "titleEn": "Scene 4 · A Terrible Accident and a Miraculous Gift",
+      "paragraphs": [
+        {
+          "en": "Thrilled that he had finally made real fire, Aang laughed and twirled the swirling flames faster and faster—just to show off for Katara and Sokka! \"Aang, be careful!\" Katara warned. Suddenly, the wild flame leaped right out of Aang's [[w:ep16_07|control]]—and accidentally splashed straight across Katara's hands! Katara cried out in pain as red scorch marks blistered her palms!",
+          "zh": "终于变出真正的火焰，安昂开心坏了，忍不住越甩越快，想在卡塔拉和索卡面前炫耀一下！“安昂，小心！”卡塔拉刚喊出声，狂野的火苗突然彻底脱离了安昂的[[w:ep16_07|控制]]，猛地蹿出去扫过了卡塔拉的双手！卡塔拉痛得叫出声，掌心瞬间被[[w:ep16_04|烧伤]]红肿起来！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Horrified, Aang froze in tears as Sokka angrily pushed him away and Jeong Jeong sighed with deep sadness. Running down to the cool stream, Katara plunged her stinging hands into the refreshing water—and gasped! A gentle, shimmering blue glow enveloped her fingers, and in seconds, every painful [[w:ep16_04|burn]] completely vanished without a single trace! Master Jeong Jeong hurried down the bank in awe: \"[[v:vl_16_02|You have healing abilities!]] Only the rarest waterbenders in the world can [[w:ep16_05|heal]] wounds with water!\" Yet back at camp, heartbroken Aang whispered to himself: \"I hurt my best friend. I'm never going to firebend again.\"",
+          "zh": "安昂吓傻了，眼泪夺眶而出，愤怒的索卡一把推开他，郑郑大师也痛心地连连叹息。卡塔拉跑去冰凉的溪边，把火辣辣的双手浸进清澈的溪水里——突然惊呆了！一团柔和圣洁的蓝光缠绕上她的手指，几秒钟后，掌心所有疼痛的[[w:ep16_04|烧伤]]竟奇迹般完全消失，连一道红印都没留！郑郑大师快步赶来，惊叹不已：“[[v:vl_16_02|你有治愈能力！]]全世界只有最罕见的御水师才能用水[[w:ep16_05|治愈]]伤痛！”可营地里，心碎的安昂却默默低头起誓：“我伤了最好的朋友……我再也不碰御火术了。”",
+          "voiceLineRefs": [
+            "vl_16_02"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNum": 5,
+      "nightGroup": 2,
+      "titleZh": "第五幕 · 昔日徒弟赵将军杀到河岸",
+      "titleEn": "Scene 5 · Admiral Zhao Strikes the Forest Camp",
+      "paragraphs": [
+        {
+          "en": "Before Aang could even forgive himself, roaring boat engines shattered the quiet forest! Four iron river warships charged up the stream—led by none other than Admiral Zhao, who turned out to be Master Jeong Jeong's arrogant former student who had NEVER learned patience or [[w:ep16_01|discipline]]! \"Hand over the Avatar, old man!\" Zhao sneered, blasting huge waves of reckless fire into the trees.",
+          "zh": "安昂还没来得及原谅自己，震耳欲聋的引擎声突然打破了密林的宁静！四艘铁甲炮艇顺河杀到——领头的竟然正是赵上将！原来傲慢的赵上将早年正是郑郑大师的徒弟，却从未学会耐心与[[w:ep16_01|自律]]！“把神通交出来，老头！”赵上将冷笑着朝树林狂轰乱炸。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Stepping calmly forward, Master Jeong Jeong raised both hands—and conjured a breathtaking thirty-foot-tall wall of blazing fire straight across the river, pushing the warships backward before vanishing cleanly into a swirling pillar of smoke so his followers could escape! Left facing furious Admiral Zhao on the wooden river barges, Aang remembered Jeong Jeong's exact lesson—not about shooting fire, but about self-control!",
+          "zh": "郑郑大师神色沉稳地迈步向前，双掌高举——竟在宽阔的河面上筑起一道十米高的雄伟火墙，将敌舰生生逼退，随后自己化作一道旋风烟柱带着手下安全撤离！独自在木船上直面暴怒的赵上将，安昂脑海里突然清晰地响起了郑郑大师的教诲——不是如何发射烈焰，而是关于“自控”的真谛！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 6,
+      "nightGroup": 2,
+      "titleZh": "第六幕 · 以静制动：让暴躁的敌人自食恶果",
+      "titleEn": "Scene 6 · Winning Without Throwing a Single Flame",
+      "paragraphs": [
+        {
+          "en": "Hopping lightly from wooden boat to wooden boat, Aang didn't throw a single punch or a single spark of fire! Instead, he stayed completely calm, controlled his [[w:ep16_02|breath]], and cheerfully teased hot-headed Admiral Zhao! \"Whoa, missed again! Careful, Zhao—you're getting pretty angry!\" Furious and totally out of [[w:ep16_07|control]], Zhao blasted gigantic, reckless walls of flame in every direction!",
+          "zh": "安昂轻盈地在一艘艘木船间来回跳跃，既没出拳，也没放一星半点火焰！他保持绝对冷静，稳住[[w:ep16_02|呼吸]]，反而笑嘻嘻地逗着暴脾气的赵上将：“哎呀，又打偏啦！小心点哦，赵将军，你好像越来越急啦！”气急败坏、彻底失去[[w:ep16_07|控制]]的赵上将红了眼，不管不顾地朝四面八方狂喷烈焰！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "WHOOSH! CRACKLE! Within two minutes, Zhao's own wild flames had set ALL FOUR of his own Fire Nation boats completely on fire! As Zhao stood gaping helplessly on the sinking dock while his ships went up in flames, Aang zoomed safely back to the riverbank where Katara hurried over and gently healed Aang's own scorched fingertips with glowing blue water! \"Thank you, Katara,\" Aang smiled softly. He might not be ready to bend fire today—but he would never forget the wisdom of patience, breath, and self-control.",
+          "zh": "“呼啦——噼里啪啦！”不到两分钟，赵上将自己失控的狂暴大火竟然把四艘火烈国战船全烧成了大火球！趁着赵上将站在码头上目瞪口呆地看着自家战舰烧沉，安昂轻巧飞回河岸，卡塔拉立刻迎上前，用发着柔和蓝光的溪水轻轻[[w:ep16_05|治愈]]了安昂指尖的小烫伤！“谢谢你，卡塔拉。”安昂温和地笑了。也许今天他还不是练御火术的时候，但他永远不会忘记这一课的智慧：耐心、呼吸与自控。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "提奥与机械师 · Teo & The Mechanist  北气和寺的发明家父子虽不是御气师，却发明了滑翔椅和超级热气球！他们让寂静的古老神庙重新焕发了生机。帕库大师 · Master Pakku  固执的北极御水宗师北极最厉害的御水大师，一开始死守老规矩不教女生打架，最终被卡塔拉的勇敢和一条旧项链打动！",
+          "zh": "月公主 · Princess Yue  拥有月亮之灵的北极公主一头如月光般银白的秀发，温柔又勇敢。在最危急的关头，她做出了照亮整个夜空的伟大选择。推与拉 · Tui and La  月亮之灵与海洋之灵化作一黑一白两条锦鲤鱼在灵泉绿洲里转圈游动，维持着世间潮汐与万物的永恒平衡。",
+          "voiceLineRefs": []
+        }
+      ]
+    }
+  ],
+  "parentChats": [
+    "为什么郑郑大师说“水柔和、土沉稳，但火如果不加控制就会毁灭一切”？安昂是怎么亲身体会到这一点的？",
+    "面对凶巴巴的赵上将，安昂一招火都没放，为什么反而赢了？这给了我们什么启发？"
+  ]
+}

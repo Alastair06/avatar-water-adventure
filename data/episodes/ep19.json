@@ -1,0 +1,146 @@
+{
+  "episodeId": "ep19",
+  "episodeNum": 19,
+  "volume": 4,
+  "element": "air",
+  "titleZh": "北极围城战上",
+  "titleEn": "The Siege of the North, Part 1",
+  "wordIds": [
+    "ep19_01",
+    "ep19_02",
+    "ep19_03",
+    "ep19_04",
+    "ep19_05",
+    "ep19_06",
+    "ep19_07",
+    "ep19_08"
+  ],
+  "voiceLineIds": [
+    "vl_19_01",
+    "vl_19_02"
+  ],
+  "gameplay": {
+    "primaryEngine": "duel",
+    "stageTitle": "满月灵泉守卫与日出危机",
+    "enemyName": "潜入灵泉的祖寇",
+    "rewardPartner": null,
+    "rewardTitle": "推与拉双鱼徽章"
+  },
+  "scenes": [
+    {
+      "sceneNum": 1,
+      "nightGroup": 1,
+      "titleZh": "第一幕 · 遮天蔽日的百艘火烈国舰队",
+      "titleEn": "Scene 1 · A Wall of Fire Ships on the Horizon",
+      "paragraphs": [
+        {
+          "en": "Gray soot snowed down across the shining blue towers of the Northern Water Tribe as warning horns echoed across the icy canals! Looking out from the highest frozen wall, Aang, Katara, and Sokka felt their stomachs drop: stretching across the dark Arctic [[w:ep19_05|ocean]] from horizon to horizon sailed Admiral Zhao's colossal Fire Nation [[w:ep19_07|fleet]]—over a hundred smoke-belching iron warships ready to launch a massive [[w:ep19_06|siege]]!",
+          "zh": "灰黑的煤雪飘落进北极水族晶莹的冰塔之间，低沉的警报号角响彻每一条冰河运河！站在最高冰墙上极目远眺，安昂、卡塔拉和索卡的心瞬间揪紧：漆黑的北极[[w:ep19_05|海洋]]上，赵上将庞大的火烈国[[w:ep19_07|舰队]]从天际线这头排到那头——上百艘冒着黑烟的钢铁巨舰来势汹汹，一场史无前例的[[w:ep19_06|围城战]]即将打响！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Chief Arnook stepped forward in ceremonial armor, painting white war markings on his bravest young volunteers—including Sokka, who stepped up without a second thought to protect the city and Princess Yue! \"Remember our greatest advantage!\" Master Pakku reminded the waterbenders, pointing up at the twilight sky. \"Tonight is the [[w:ep19_01|full moon]]! Under the moon, every waterbender's power grows ten times stronger!\"",
+          "zh": "阿努克酋长身披战甲走上前，为最勇敢的年轻战士画上白色战纹——索卡毫不犹豫挺身而出，誓要守护冰城和月公主！“记住我们最大的优势！”帕库大师指着渐暗的暮色天空鼓舞全体御水师，“今晚是[[w:ep19_01|满月]]！在满月照耀下，每一位御水师的力量都会暴涨十倍！”",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 2,
+      "nightGroup": 1,
+      "titleZh": "第二幕 · 漫天火石袭城，安昂孤身迎战舰队",
+      "titleEn": "Scene 2 · Flaming Boulders and Aang's Exhausting Flight",
+      "paragraphs": [
+        {
+          "en": "BOOM! BOOM! BOOM! Catapults aboard the iron [[w:ep19_07|fleet]] hurled dozens of blazing fire boulders arcing across the gray sky straight toward the sparkling ice city! Northern waterbenders leaped onto the frozen battlements, conjuring towering walls of swirling ice to smash the fireballs midair—while Aang soared straight out over the freezing waves on Appa!",
+          "zh": "“轰！轰！轰！”铁甲[[w:ep19_07|舰队]]上的投石机发射出几十颗烈焰滚滚的巨型火石，划破灰暗长空直扑蓝冰之城！北极御水师们跃上冰墙，联手掀起高耸冰盾凌空击碎火球——而安昂骑着阿帕冲出城墙，直扑冰海上的敌军舰队！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Zooming low across the icy water, Aang unleashed awesome combinations of airbending and his brand-new waterbending—sending swirling tidal waves crashing across enemy decks and flipping steel catapults overboard! Yet for every warship Aang disabled, ten more iron ships steamed steadily forward! By the time sunset turned the snow bright orange, Aang and Appa returned to the palace utterly exhausted. \"There are too many ships!\" Aang panted softly. \"I can't stop them all by myself!\"",
+          "zh": "贴着海面疾驰，安昂将御气术与新学的御水术完美结合——掀起滔天海浪拍打敌舰甲板、掀翻钢铁投石机！然而每瘫痪一艘战舰，就有十艘铁甲舰继续逼近！等到日落将白雪染成橘红，安昂和阿帕精疲力竭地飞回冰宫。“战舰实在太多了！”安昂气喘吁吁地低声说，“单靠我一个人，根本拦不住他们！”",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 3,
+      "nightGroup": 1,
+      "titleZh": "第三幕 · 冰雪深处的秘密绿洲与太极双鱼",
+      "titleEn": "Scene 3 · The Secret Oasis and the Moon and Ocean Spirits",
+      "paragraphs": [
+        {
+          "en": "Watching Aang's exhaustion, gentle Princess Yue suddenly remembered the most sacred secret in the whole North Pole! Guiding Aang, Katara, and Sokka through a hidden snowy archway behind the palace, she led them into an astonishing paradise: the Spirit [[w:ep19_08|oasis]]! Surrounded by towering icy cliffs, lush green grass bloomed miraculously around a crystal-clear warm pond where two graceful koi fish—one pure white with a black spot, one jet black with a white spot—swam endlessly in a gentle circle!",
+          "zh": "见安昂如此疲惫，温柔的月公主突然想起北极最神圣的秘密！她带着安昂、卡塔拉和索卡穿过冰宫后方一道隐秘的雪拱门，步入了一处令人惊叹的世外桃源——灵泉[[w:ep19_08|绿洲]]！四周明明是冰雪峭壁，这里却奇迹般地绿草如茵，清澈温暖的池水中央，一黑一白两条优雅的锦鲤鱼正首尾相衔、永不停歇地转圈游动！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "\"Long ago, our ancestors watched the moon move the ocean tides,\" Princess Yue explained softly. \"[[v:vl_19_01|The moon is the first waterbender.]]\" Looking down at the circling fish, Aang felt a wave of ancient peace wash over him. \"Tui and La,\" Aang whispered in awe. \"[[v:vl_19_02|[[w:ep19_02|Push and pull]], life and death, good and evil.]] They are the Moon and Ocean Spirits!\" Princess Yue also shared a touching secret: when she was born terribly ill, her father placed her into this sacred pond—and the Moon Spirit blessed her with life, turning her dark hair shimmering white forever!",
+          "zh": "“很久以前，我们的祖先看着月亮牵动大海的潮汐，”月公主轻声讲述，“[[v:vl_19_01|月亮是第一位御水师。]]”低头凝视着转圈游动的双鱼，安昂感到一股古老而宁静的力量涌上心头。“推与拉，”安昂敬畏地低语，“[[v:vl_19_02|[[w:ep19_02|推与拉]]，生与死，善与恶。]]它们就是月亮之灵和海洋之灵！”月公主还说出了自己感人的身世：她刚出生时曾奄奄一息，是父亲把她抱进这汪灵泉，月亮之灵赐予了她生命，从此她的黑发便变成了皎洁如月的银白色！",
+          "voiceLineRefs": [
+            "vl_19_01",
+            "vl_19_02"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNum": 4,
+      "nightGroup": 2,
+      "titleZh": "第四幕 · 灵泉打坐，重返灵界寻求救援",
+      "titleEn": "Scene 4 · Aang Meditates Into the Spirit World",
+      "paragraphs": [
+        {
+          "en": "Realizing that only the mighty Moon and Ocean Spirits might hold the power to stop Admiral Zhao's massive armada, Aang sat cross-legged on the soft grass right beside the shimmering pond and closed his eyes to [[w:ep19_04|meditate]]. \"Guard my body while I'm gone, Katara!\" Aang whispered. As the bright silver [[w:ep19_01|full moon]] climbed high over the icy cliffs, Aang's tattoos glowed faintly—and his spirit floated peacefully away into the Spirit World!",
+          "zh": "明白唯有强大的月亮与海洋之灵或许才拥有击退百舰的力量，安昂立刻盘腿坐在灵泉旁的绿草地上，闭目[[w:ep19_04|冥想]]。“我离开期间，帮我守好身体，卡塔拉！”安昂轻声叮嘱。当皎洁的银色[[w:ep19_01|满月]]升上冰崖上空，安昂额头的箭头微微亮起——他的灵魂轻轻飘出体外，再次进入了神秘的灵界！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Meanwhile, out on the dark freezing sea, Admiral Zhao was quietly sharing a chilling, wicked plan with Uncle Iroh aboard the flagship! Years earlier, Zhao had discovered a hidden underground library in the desert—and learned that the Moon and Ocean Spirits had given up their immortal form to live inside the Northern Water Tribe as two tiny, helpless fish! \"Tomorrow night,\" Zhao whispered with a sinister smile, \"I will march into that oasis and destroy the Moon Spirit—ending waterbending forever!\" Hearing that horrifying threat, Uncle Iroh's cheerful face turned dead serious.",
+          "zh": "与此同时，漆黑冰冷的海面上，旗舰里的赵上将正得意洋洋地向艾洛伯伯炫耀一个毛骨悚然的毒计！多年前，赵上将在沙漠深处发现了一座神秘地下图书馆，得知月亮与海洋之灵为了守护世间，早已放弃神躯，化身两条小小的锦鲤鱼住在北水族！“明晚，”赵上将阴冷一笑，“我就杀进灵泉绿洲，消灭月亮之灵——让御水术从此在世上彻底绝迹！”听完这个疯狂的阴谋，艾洛伯伯向来温和的脸色瞬间无比凝重。",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 5,
+      "nightGroup": 2,
+      "titleZh": "第五幕 · 祖寇潜行冰底，闯入灵泉绿洲",
+      "titleEn": "Scene 5 · Zuko's Freezing Swim Under the Ice",
+      "paragraphs": [
+        {
+          "en": "While Zhao paused his ships overnight to wait for dawn—afraid of fighting waterbenders under the full moon—Prince Zuko refused to wait! Sneaking off the flagship in a tiny boat, Zuko paddled to the towering frozen cliff behind the city, took a giant fiery breath to keep warm, and plunged straight down into an underwater ice tunnel—fighting past fierce turtle-seals until he emerged shivering inside the hidden ice caves of the Northern Water Tribe!",
+          "zh": "忌惮满月下御水师威力大增，赵上将下令舰队按兵不动等到天亮——可祖寇王子绝不肯干等！他偷偷划着小艇绕到冰城后方高耸的冰崖，深吸一口火息御寒，一头扎进冰冷刺骨的水下冰洞，搏斗穿过凶猛的海豹龟群，浑身发抖地钻进了北极城隐秘的冰洞深处！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Following the quiet canals straight into the lush green Spirit [[w:ep19_08|oasis]], soaking-wet Prince Zuko stepped out of the bushes right in front of Katara—and Aang's motionless meditating body! \"You're not getting past me!\" Katara shouted, instantly summoning shimmering ribbons of water boosted by the bright [[w:ep19_01|full moon]]! With breathtaking speed, Katara blasted Zuko backward, slammed him against a snowy bank, and froze him solid in a block of ice!",
+          "zh": "顺着静谧的水道一路摸进绿草如茵的灵泉[[w:ep19_08|绿洲]]，浑身湿透的祖寇拨开灌木，正好撞上守在安昂肉身身旁的卡塔拉！“你休想从我身边过去！”卡塔拉厉声大喝，借着头顶皎洁[[w:ep19_01|满月]]的加持瞬间唤起闪亮水带！她招式凌厉如行云流水，一举把祖寇震退摔上雪坡，眨眼间将他冻成了一块大冰雕！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 6,
+      "nightGroup": 2,
+      "titleZh": "第六幕 · 日出逆转：安昂被劫入北极暴风雪",
+      "titleEn": "Scene 6 · Sunrise Shift and a Desperate Kidnapping",
+      "paragraphs": [
+        {
+          "en": "Just as Katara breathed a sigh of relief, the first golden rays of sunrise crept over the Arctic horizon! The moment the moon set and the sun rose, the balance of power flipped instantly: Firebenders grew stronger while Waterbenders grew weaker! Using his fiery breath, Zuko melted straight out of Katara's ice block, unleashed a fierce wave of flames that knocked Katara unconscious into the snow, and hoisted Aang's still-meditating body straight onto his shoulder to [[w:ep19_03|kidnap]] the helpless Avatar!",
+          "zh": "卡塔拉刚长舒一口气，第一缕金色晨光便悄悄爬上了北极地平线！月亮西沉、旭日东升的那一刹那，力量的天平瞬间逆转：御火师威力暴涨，御水师则迅速减弱！祖寇运起火息瞬间融化冰块，反手挥出一道烈焰击晕了卡塔拉，一把扛起仍在灵界冥想的安昂，趁乱[[w:ep19_03|绑架]]了毫无防备的降世神通！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "When Sokka and Princess Yue rushed into the oasis minutes later, they found bruised Katara waking up in tears—and Aang completely gone! Out across the howling white blizzard beyond the city walls, Prince Zuko trudged stubbornly into the freezing storm carrying the unconscious Avatar—while back at the harbor, Admiral Zhao's cannons roared back to life and began smashing straight through the Northern Water Tribe's outer ice wall! The darkest hour of the siege had arrived.",
+          "zh": "几分钟后，索卡和月公主匆忙赶进绿洲，只见满脸泪痕的卡塔拉刚刚苏醒——安昂却已不见踪影！冰城外漫天狂啸的暴风雪中，祖寇王子正扛着昏迷的神通顶风艰难前行；而港口处，赵上将的百舰火炮再次轰鸣，一举轰开了北水族的外层冰墙！围城战最危急的黑暗时刻，降临了。",
+          "voiceLineRefs": []
+        }
+      ]
+    }
+  ],
+  "parentChats": [
+    "灵泉绿洲里的一黑一白两条锦鲤鱼（推与拉），为什么能让北极冰雪里长出绿草？",
+    "月亮升起时卡塔拉轻松冰封了祖寇，太阳一出来祖寇就反败为胜——这说明水元素和火元素各自靠什么获得力量？"
+  ]
+}

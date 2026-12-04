@@ -1,0 +1,90 @@
+:root {
+  /* 水之章默认主色调 */
+  --el-primary: #1E78B4;
+  --el-accent: #7FD8F8;
+  --el-deep: #0F3554;
+  --el-surface: #F0F9FF;
+  --el-card-bg: rgba(255, 255, 255, 0.94);
+
+  /* 通用界面变量 */
+  --text-main: #1C2833;
+  --text-muted: #566573;
+  --border-soft: rgba(30, 120, 180, 0.22);
+  --shadow-card: 0 10px 28px rgba(15, 53, 84, 0.14);
+
+  /* 书游统一三大语义高亮色 (亮底) */
+  --hl-blue-bg: #DBEAFE;
+  --hl-blue-text: #1D4ED8;
+  --hl-orange-bg: #FFEDD5;
+  --hl-orange-text: #C2410C;
+  --hl-voice-text: #991B1B;
+  --hl-voice-bar: #DC2626;
+}
+
+[data-element="water"] {
+  --el-primary: #1E78B4;
+  --el-accent: #7FD8F8;
+  --el-deep: #0F3554;
+  --el-surface: #ECF7FE;
+}
+
+[data-element="earth"] {
+  --el-primary: #2E8B57;
+  --el-accent: #D4A147;
+  --el-deep: #3D2F24;
+  --el-surface: #F4F9F2;
+}
+
+[data-element="fire"] {
+  --el-primary: #C93B2B;
+  --el-accent: #F59E0B;
+  --el-deep: #4A1511;
+  --el-surface: #FFF5F2;
+}
+
+[data-element="air"] {
+  --el-primary: #E67E22;
+  --el-accent: #E2E8F0;
+  --el-deep: #2B3A4A;
+  --el-surface: #F7F9FC;
+}
+
+/* 语义高亮统一样式 */
+.hl-word {
+  display: inline;
+  padding: 1px 6px;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.hl-word:hover,
+.hl-word:focus-visible {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  outline: none;
+}
+
+.hl-star {
+  background: var(--hl-blue-bg);
+  color: var(--hl-blue-text);
+  border-bottom: 2px dashed rgba(29, 78, 216, 0.45);
+}
+
+.hl-diamond {
+  background: var(--hl-orange-bg);
+  color: var(--hl-orange-text);
+  border-bottom: 2px dotted rgba(194, 65, 12, 0.55);
+}
+
+.hl-voice {
+  color: var(--hl-voice-text);
+  font-weight: 800;
+  border-left: 3px solid var(--hl-voice-bar);
+  padding-left: 6px;
+  cursor: pointer;
+  border-radius: 2px;
+  background: rgba(220, 38, 38, 0.06);
+}

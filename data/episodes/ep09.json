@@ -1,0 +1,147 @@
+{
+  "episodeId": "ep09",
+  "episodeNum": 9,
+  "volume": 2,
+  "element": "earth",
+  "titleZh": "御水卷轴",
+  "titleEn": "The Waterbending Scroll",
+  "wordIds": [
+    "ep09_01",
+    "ep09_02",
+    "ep09_03",
+    "ep09_04",
+    "ep09_05",
+    "ep09_06",
+    "ep09_07",
+    "ep09_08"
+  ],
+  "voiceLineIds": [
+    "vl_09_01",
+    "vl_09_02"
+  ],
+  "gameplay": {
+    "primaryEngine": "duel",
+    "stageTitle": "海盗混战与水鞭飞瀑",
+    "enemyName": "乌龙海盗 & 祖寇",
+    "rewardPartner": null,
+    "rewardTitle": "御水鞭觉醒"
+  },
+  "scenes": [
+    {
+      "sceneNum": 1,
+      "nightGroup": 1,
+      "titleZh": "第一幕 · 徒弟比师父学得还快！",
+      "titleEn": "Scene 1 · Aang Learns Too Fast!",
+      "paragraphs": [
+        {
+          "en": "By a sparkling waterfall in the Earth Kingdom, Katara happily stepped into her brand-new role: Aang's very first waterbending teacher! \"Now watch closely, Aang,\" Katara said proudly, dipping her fingers into the stream and smoothly lifting a small ripple of water. \"It's all about feeling the flow—push and pull. It took me months to get this right, so don't feel bad if you can't do it today!\"",
+          "zh": "在土强国一处水花飞溅的瀑布旁，卡塔拉兴高采烈地当起了安昂的第一任御水老师！“看仔细咯，安昂，”卡塔拉自豪地把手指探进溪水，优雅地撩起一道小水波，“关键在于感受水流的推与拉。我练了好几个月才掌握，你今天学不会可千万别灰心哦！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Aang stepped cheerfully into the stream, mirrored her hand motion once—and WHOOSH! A gigantic gleaming wave shot ten feet into the air, splashing Sokka's fishing rod clean out of his hands! Katara's jaw dropped. \"Whoa! [[v:vl_09_01|You're a [[w:ep09_05|natural]]!]]\" she blurted out—though deep inside, a tiny prickly spark of being [[w:ep09_02|jealous]] began to tickle her heart. When Aang effortlessly pulled off her trickiest move on his very first try, Katara grew even more [[w:ep09_03|frustrated]], snapping impatiently at him before marching off to cool down.",
+          "zh": "安昂兴冲冲地踩进溪水，照着卡塔拉的手势比划了一遍——“哗啦！”一道三米多高的巨浪腾空而起，顺带把索卡手里的鱼竿冲得老远！卡塔拉惊得合不拢嘴，脱口而出：“哇！[[v:vl_09_01|你真是个有天赋的人！]]”可嘴上夸着，她心里却悄悄冒出一丝酸溜溜的[[w:ep09_02|嫉妒]]。当安昂第一次尝试就轻松做到她苦练最久的招式时，卡塔拉越来越[[w:ep09_03|挫败]]，忍不住冲他发了顿小脾气，气呼呼地走开了。",
+          "voiceLineRefs": [
+            "vl_09_01"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNum": 2,
+      "nightGroup": 1,
+      "titleZh": "第二幕 · 码头上的海盗杂货船",
+      "titleEn": "Scene 2 · The Mysterious Pirate Shop",
+      "paragraphs": [
+        {
+          "en": "To cheer everyone up, they flew to a lively riverside harbor town to buy supplies. While browsing a spooky wooden ship piled with strange treasures—glowing trinkets, ancient swords, and a loud green reptile-bird perched on the captain's shoulder—Katara gasped! Unrolled on a velvet table lay an ancient, priceless waterbending [[w:ep09_06|scroll]], illustrated with dozens of master-level water moves!",
+          "zh": "为了让大家重新开心起来，三人飞到一座热闹的河港小镇采购物资。逛到一艘堆满奇珍异宝的神秘木船时——船上摆着发光小玩意、古剑，船长肩膀上还蹲着一只呱呱乱叫的绿蜥蜴鹦鹉——卡塔拉突然惊呼出声！天鹅绒桌布上摊着一卷古老珍贵的御水[[w:ep09_06|卷轴]]，上面画满了几十种大师级的御水招式！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "\"Two hundred gold pieces!\" the toothy [[w:ep09_07|pirate]] captain barked when Katara asked the price. Sokka gasped—they barely had two copper coins! Looking closely at the tattered water-tribe ribbon on the scroll, Sokka frowned. \"Hey, you didn't buy this—you stole it from the Water Tribe!\" The pirate captain grinned slyly: \"[[v:vl_09_02|That's not stealing, that's high-risk trading!]]\" Disappointed, Aang and Sokka walked off the boat—never noticing Katara quietly lingering behind to [[w:ep09_01|steal]] the scroll right into her coat!",
+          "zh": "“两百枚金币！”卡塔拉一问价，满口缺牙的[[w:ep09_07|海盗]]船长狮子大开口。索卡倒吸一口凉气——他们全身上下连两枚铜币都凑不齐！仔细瞅了一眼卷轴上破损的水族丝带，索卡皱起眉头：“喂，这根本不是你买的——是你从水族抢来的吧！”海盗船长狡猾地咧嘴一笑：“[[v:vl_09_02|那不叫偷，那叫高风险交易！]]”安昂和索卡失望地走下船——却没注意卡塔拉悄悄落在后面，顺手把卷轴[[w:ep09_01|偷]]进了衣兜里！",
+          "voiceLineRefs": [
+            "vl_09_02"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNum": 3,
+      "nightGroup": 1,
+      "titleZh": "第三幕 · 海盗满街追捕与祖寇的交易",
+      "titleEn": "Scene 3 · Pirates on the Chase and a Secret Bargain",
+      "paragraphs": [
+        {
+          "en": "Minutes later, the pirate captain noticed his empty table and roared in fury! Dozens of pirates chased Team Avatar straight through the crowded market—toppling fruit stalls and sending the poor cabbage merchant wailing all over again! Zipping away on Appa, Katara sheepishly confessed she had taken the scroll. \"I just wanted to be a better waterbender!\" she admitted. Sokka shook his head, while Aang smiled kindly: \"At least we can practice the moves together!\"",
+          "zh": "几分钟后，海盗船长发现桌子空了，顿时勃然大怒！几十名海盗挥着刀在拥挤的集市里狂追神通小队，一路撞翻无数水果摊，顺带又把倒霉的卷心菜大叔害得欲哭无泪！骑上阿帕脱险后，卡塔拉不好意思地承认是自己拿走了卷轴：“我只是太想把御水术练好了！”索卡直摇头，安昂却宽容地笑了：“至少咱们可以一起照着秘籍练功啦！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Back at the harbor, however, Prince Zuko happened to walk right past the angry pirate captain—and overheard him ranting about a bald boy with an arrow on his head! Zuko's eyes flashed. Stepping forward, Zuko offered the captain a clever [[w:ep09_04|deal]]: \"Help me track down that boy, and I will give you back your precious scroll—plus extra gold!\" The greedy pirate captain shook Zuko's hand on the spot.",
+          "zh": "可回到港口，祖寇王子正好撞上了气急败坏的海盗船长，一耳朵听见他在大骂“头上画着箭头的光头小子”！祖寇眼中精光一闪，大步上前跟船长谈起了一笔[[w:ep09_04|交易]]：“帮我找到那个小子，我不仅把宝贝卷轴还给你，再额外付你金币！”贪财的海盗船长当场拍板成交。",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 4,
+      "nightGroup": 2,
+      "titleZh": "第四幕 · 深夜苦练“水鞭”绝技",
+      "titleEn": "Scene 4 · Mastering the Water Whip at Midnight",
+      "paragraphs": [
+        {
+          "en": "By the quiet riverbank that afternoon, Katara opened the scroll to the coolest technique of all: the Water [[w:ep09_08|whip]]! Swinging her arm smoothly, she tried to snap a gleaming ribbon of water—only to splash herself right in the face! Beside her, Aang tried once and instantly cracked a sparkling water whip across the pond! Feeling doubly [[w:ep09_03|frustrated]], Katara snapped, \"I don't need your help, Aang!\"—then instantly felt guilty for yelling at her friend.",
+          "zh": "那天下午在宁静的河岸边，卡塔拉翻开卷轴，选了最帅气的一招——御水[[w:ep09_08|鞭]]！她用力一甩手臂，想抽出一道闪亮的水流长鞭，结果却劈头盖脸浇了自己一脸水！一旁的安昂试了一次，竟然“啪”地在水面上抽出了一条漂亮的水鞭！加倍[[w:ep09_03|挫败]]的卡塔拉忍不住吼道：“我不需要你教，安昂！”——话一出口，她自己立刻后悔极了。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Unable to sleep, Katara snuck back down to the moonlit river alone, determined to get the water whip right before returning the scroll. Step by step, breathing calmly, she swung her arm in a smooth graceful arc—CRACK! A long, shimmering blue whip of water snapped cleanly through the night air! \"I did it!\" she beamed—just before heavy nets dropped out of the trees! Prince Zuko and the pirates had tracked her straight to the riverbank!",
+          "zh": "夜里翻来覆去睡不着，卡塔拉决定趁大家熟睡，一个人溜回月光下的河边，非把水鞭练成不可。她一步一步放慢动作，平稳呼吸，手臂划出一道流畅优美的弧线——“啪！”一条闪闪发光的蓝色水鞭清脆地划破夜空！“我成功了！”她喜笑颜开——话音未落，几张大网突然从树梢罩了下来！祖寇王子和海盗们已经顺着踪迹摸到了河边！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 5,
+      "nightGroup": 2,
+      "titleZh": "第五幕 · 瀑布前的海盗内讧",
+      "titleEn": "Scene 5 · Double-Cross by the Waterfall",
+      "paragraphs": [
+        {
+          "en": "Tying Katara to a tree, Zuko held up her lost mother's necklace—which he had found on the prison rig! \"Tell me where the Avatar is hiding, and I'll give this back!\" Katara glared defiantly and refused to say a word. Moments later, the pirates dragged out a tied-up Aang and Sokka, tossing them onto the grass. Zuko smirked and snatched the scroll—then ordered his guards to seize the Avatar without paying the pirates a single coin!",
+          "zh": "把卡塔拉绑在树上后，祖寇竟然掏出了卡塔拉在铁监狱遗失的妈妈的项链！“告诉我神通藏哪儿了，我就把项链还给你！”卡塔拉倔强地瞪着他，死活不肯吐露半个字。没过几分钟，海盗们就把五花大绑的安昂和索卡拖了出来，扔在草地上。祖寇冷笑着一把抢过卷轴，下令士兵带走神通，压根不打算付给海盗一分钱！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Wait a second—Sokka's quick brain was already spinning! Looking up at the furious pirate captain, Sokka called out loudly: \"Hey! Are you really going to let him keep the Avatar? Think how much the Fire Lord would pay YOU for capturing the Avatar yourself!\" The greedy captain's eyes went wide like saucers. \"Hey... he's right! Forget the scroll—grab the bald kid!\" In an instant, pirates and Fire Nation soldiers drew their swords and launched into a hilarious, chaotic brawl against EACH OTHER!",
+          "zh": "且慢——索卡灵活的小脑瓜已经飞速转了起来！他冲着气呼呼的海盗船长高声喊道：“喂！你就这么眼睁睁让他把神通带走？你想想，要是你自己把神通交给火烈王，能换多少箱黄金啊！”贪财船长的眼睛瞬间瞪得像铜铃：“咦……说得太有道理了！管什么卷轴——抢那个光头小子！”眨眼间，海盗和火烈国士兵拔刀相向，热火朝天地自己打成了一锅粥！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 6,
+      "nightGroup": 2,
+      "titleZh": "第六幕 · 水鞭大显神威，惊险飞跃瀑布",
+      "titleEn": "Scene 6 · Water Whip Rescue Over the Waterfall",
+      "paragraphs": [
+        {
+          "en": "As smoke bombs popped and fireballs flew everywhere, Aang sliced his ropes with a sharp burst of air and freed Sokka and Katara! Spotting the pirates' wooden boat bobbing at the river's edge, the trio leaped aboard and pushed off—just as Katara spotted the precious scroll still lying in the grass and Aang swooped down to grab it! \"Stealing our ship?!\" the pirate captain roared, chasing after them on Zuko's stolen skiff!",
+          "zh": "趁着烟雾弹四起、火球乱飞，安昂用一道利落的气刃割断绳索，救出了索卡和卡塔拉！眼尖的三人看见岸边停着海盗的木船，立刻跳上去推舟离岸——安昂还顺手俯冲下去捡回了草地上的御水卷轴！“敢偷我们的船？！”海盗船长气得跳脚，抢了祖寇的小艇在后面紧追不舍！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Suddenly, a thundering roar echoed ahead: they were heading straight over a gigantic waterfall! Turning to face the charging pirates, Katara planted her boots firmly on the wooden deck, swung her arm in a mighty arc, and unleashed her brand-new Water [[w:ep09_08|whip]]! CRACK! The gleaming ribbon of water knocked the pirates straight off balance while Aang and Katara combined their bending to launch their boat soaring into the air—landing right onto Appa's back as he swooped underneath to catch them! Safe above the clouds, Katara hugged Aang and apologized for being jealous and stealing. \"From now on,\" she smiled, \"no more stealing—and we'll learn every move on this scroll together!\"",
+          "zh": "前方突然传来震耳欲聋的水声：前面竟然是一道万丈大瀑布！面对紧追不舍的海盗，卡塔拉稳稳踩在甲板上，手臂划出一道漂亮的满月弧线，使出刚刚练成的绝技——御水[[w:ep09_08|鞭]]！“啪！”闪亮的水鞭把海盗们抽得人仰马翻！紧接着安昂和卡塔拉联手御术，把木船高高顶起——就在船只冲出瀑布的瞬间，阿帕及时俯冲到下方稳稳接住了三人！回到安全的云端，卡塔拉不好意思地抱住安昂，为自己的嫉妒和偷拿卷轴道了歉：“从今以后再也不偷东西了——咱们一起把卷轴上的招式全部练会！”",
+          "voiceLineRefs": []
+        }
+      ]
+    }
+  ],
+  "parentChats": [
+    "卡塔拉辛辛苦苦练了好久的水鞭，安昂看一遍就会了，如果你是卡塔拉，心里会有点嫉妒吗？后来她是怎么克服的？",
+    "海盗船长说“那不叫偷，那叫高风险交易”，索卡又用一句话让海盗和祖寇自己打起来，你觉得这一集谁最机智？"
+  ]
+}

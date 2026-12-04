@@ -1,0 +1,147 @@
+{
+  "episodeId": "ep17",
+  "episodeNum": 17,
+  "volume": 4,
+  "element": "air",
+  "titleZh": "北气和寺",
+  "titleEn": "The Northern Air Temple",
+  "wordIds": [
+    "ep17_01",
+    "ep17_02",
+    "ep17_03",
+    "ep17_04",
+    "ep17_05",
+    "ep17_06",
+    "ep17_07",
+    "ep17_08"
+  ],
+  "voiceLineIds": [
+    "vl_17_01",
+    "vl_17_02"
+  ],
+  "gameplay": {
+    "primaryEngine": "runner",
+    "stageTitle": "热气球空投臭鸡蛋弹",
+    "enemyName": "爬崖铁甲坦克队",
+    "rewardPartner": null,
+    "rewardTitle": "热气球发明家"
+  },
+  "scenes": [
+    {
+      "sceneNum": 1,
+      "nightGroup": 1,
+      "titleZh": "第一幕 · 听说北气和寺有人在天上飞！",
+      "titleEn": "Scene 1 · Rumors of People Flying in the Sky!",
+      "paragraphs": [
+        {
+          "en": "Sitting around a campfire in the chilly northern mountains, Team Avatar heard an amazing rumor from a passing traveler: people had been spotted soaring through the clouds around the Northern Air Temple! Aang jumped up with tears of joy sparkling in his eyes. \"Airbenders?! Maybe some of my people survived after all!\" Without waiting another second, they climbed onto Appa and raced straight toward the snowy mountain peaks!",
+          "zh": "在微寒的北方群山间围着篝火取暖时，神通小队从一位路人嘴里听到了一个振奋人心的消息：有人看见北气和寺的云端里有人在飞翔！安昂激动得一蹦三尺高，眼里闪着喜悦的泪花：“是御气师吗？！说不定我的族人真的还有幸存者！”他们一刻也没耽搁，骑上阿帕直奔白雪皑皑的群峰！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Sure enough, as they approached the soaring green-roofed towers, a boy zoomed past them on a bright flying [[w:ep17_07|glider]]! Aang's heart leaped—until he swooped closer and noticed the boy wasn't using airbending at all! The boy was Teo, a fearless, grinning teenager who used a wheelchair—and his clever father had built him a special flying chair with wings so he could ride the mountain wind currents just like a bird!",
+          "zh": "果然，刚一靠近高耸的绿瓦宝塔，一个少年就驾着鲜亮的[[w:ep17_07|滑翔翼]]从他们身旁呼啸掠过！安昂的心猛地一跳——可凑近一看才发现，少年根本没有使用御气术！这个咧嘴大笑、无畏翱翔的少年名叫提奥，虽然双腿坐着轮椅，可他手巧的爸爸专门为他打造了一架带翅膀的飞行轮椅，让他能像雄鹰一样御风而行！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 2,
+      "nightGroup": 1,
+      "titleZh": "第二幕 · 装满蒸汽管道的古老神庙",
+      "titleEn": "Scene 2 · Steam Pipes Inside an Ancient Temple",
+      "paragraphs": [
+        {
+          "en": "Landing in the courtyard, Aang stared in shock and dismay. The quiet, sacred temple of the Air Nomads had been completely transformed! Clanking metal steam pipes snaked over ancient paintings, noisy spinning gears turned on the balconies, and Earth Kingdom families bustled everywhere. Teo's father—known as the Mechanist—hurried out proudly wiping grease from his hands.",
+          "zh": "降落在庭院里，安昂震惊又难过地瞪大了眼睛。原本清幽庄严的气和寺竟然大变了样！哐当作响的金属蒸汽管道缠绕在古老壁画上，阳台上齿轮轰隆转动，到处都是忙碌的土强国百姓。提奥的爸爸——大家口中的“机械师”——正满脸自豪地擦着手上的机油迎了出来。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "\"Years ago, a terrible flood destroyed our homes,\" the Mechanist explained kindly. \"We became [[w:ep17_08|refugee]]s with nowhere to go until we found this empty mountain temple. We had to [[w:ep17_05|adapt]] to survive!\" While Sokka marveled at every mechanical gadget the Mechanist loved to [[w:ep17_01|invent]], Aang grew increasingly upset—feeling that these strangers had ruined the last home of the Air Nomads.",
+          "zh": "“多年前，一场大洪水冲毁了我们的家园，”机械师温和地解释，“我们成了无家可归的[[w:ep17_08|难民]]，直到发现了这座空荡荡的高山寺庙。为了活下去，我们不得不学会[[w:ep17_05|适应]]！”索卡对机械师[[w:ep17_01|发明]]的各种神奇机关赞不绝口，安昂却越看越难过，觉得这些陌生人破坏了气和牧民最后的家园。",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 3,
+      "nightGroup": 1,
+      "titleZh": "第三幕 · 圣殿背后的秘密武器工坊",
+      "titleEn": "Scene 3 · The Secret Workshop Behind the Air Door",
+      "paragraphs": [
+        {
+          "en": "Even though Aang felt grumpy at first, he couldn't stay mad for long once Teo invited him to fly! Grabbing his own [[w:ep17_07|glider]], Aang grinned: \"[[v:vl_17_01|Let's take to the skies!]]\" Together, the two boys dove through swirling clouds, looped over snowy cliffs, and raced past eagles! Aang realized that even without airbending, Teo carried the true, joyful spirit of the Air Nomads in his heart.",
+          "zh": "虽然安昂一开始满肚子委屈，可提奥一邀他比试飞行，他立刻把烦恼抛到了脑后！抄起自己的[[w:ep17_07|滑翔翼]]，安昂咧嘴一笑：“[[v:vl_17_01|让我们冲上云霄！]]”两个男孩一头扎进翻滚的云海，绕着雪崖翻跟头、和苍鹰赛跑！那一刻安昂突然明白：哪怕提奥不会御气术，他心里依然住着气和牧民自由快乐的灵魂。",
+          "voiceLineRefs": [
+            "vl_17_01"
+          ]
+        },
+        {
+          "en": "Back inside the temple, however, Aang discovered the one room the Mechanist had forbidden anyone to enter: the old Air Temple Sanctuary! Using airbending to unlock the spiral wind-doors, Aang, Katara, Sokka, and Teo stepped inside—and gasped in horror! Instead of peaceful monk statues, the sacred hall was packed floor-to-ceiling with deadly iron tanks, cannons, and war gear! Every single [[w:ep17_02|weapon]] bore the red emblem of the Fire Nation!",
+          "zh": "然而回到寺庙后，安昂发现了机械师严禁任何人靠近的禁地——古老的气和寺圣殿！安昂用御气术吹开旋风机关门，拉着卡塔拉、索卡和提奥走了进去——四人瞬间倒吸一口凉气！圣洁的大殿里不再是安详的石像，而是密密麻麻堆满了冰冷的铁甲坦克、大炮和战争装备！每一件[[w:ep17_02|武器]]上，竟然都印着火烈国的赤红徽章！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 4,
+      "nightGroup": 2,
+      "titleZh": "第四幕 · 父亲的无奈与“热气球”绝妙改造",
+      "titleEn": "Scene 4 · A Father's Hard Choice and a Brilliant Balloon",
+      "paragraphs": [
+        {
+          "en": "Teo stared at his father in heartbreak. \"Dad... you're building weapons for the Fire Nation?!\" The Mechanist hung his head, tears in his eyes. \"They found us a year ago and threatened to burn our temple down unless I built machines for them! I only did it to keep you and all our people safe!\" Aang stepped forward firmly. \"Not anymore. When the Fire Nation comes to collect their weapons today—we'll stand together and tell them NO!\"",
+          "zh": "提奥心碎地望着父亲：“爸爸……您竟然在帮火烈国造武器？！”机械师痛心地垂下头，眼眶发红：“一年前他们发现了我们，威胁说如果我不替他们造机器，就要烧毁整座寺庙！我这么做全是为了保护你和大家的安全啊！”安昂坚定地跨步上前：“从今天起不用再怕了！等火烈国人今天来收武器时，咱们齐心协力对他们说‘不’！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Soon, the Fire Nation War Minister arrived and marched off in fury when Aang refused to hand over the gear—vowing to return at dawn with an entire army! Preparing to defend the mountaintop, Sokka spotted a huge half-finished hot-air [[w:ep17_03|balloon]] sitting in the workshop. \"Wait—why didn't it fly?\" Sokka asked. \"Hot air makes it go up, but once it rises, we can't control how to bring it down!\" the Mechanist sighed. Sokka snapped his fingers! \"Put a lid on the top! Open the lid to let hot air out and drop down; close it to float up!\" Together, Sokka and the Mechanist finished history's very first steerable war [[w:ep17_03|balloon]]—and loaded it with buckets of stink bombs made from [[w:ep17_04|rotten]] eggs!",
+          "zh": "不久，火烈国军需大臣带队来收货，被安昂一口回绝后气急败坏地拂袖而去，扬言天亮就派大军踏平山顶！筹备防御时，索卡在工坊里一眼瞅见一只造到一半的大热气[[w:ep17_03|球]]。“咦，这个怎么飞不起来？”索卡问。机械师叹气：“热空气能让它升空，可飞上去就不知道怎么降落啊！”索卡猛地打了个响指：“在顶部加个活门盖子！打开盖子放走热气就下降，关上盖子就上升！”索卡和机械师连夜联手，造出了史上第一艘可控飞行的热气[[w:ep17_03|球]]——还在吊篮里装满了一桶桶用[[w:ep17_04|腐烂的]]臭鸡蛋做的超级臭气弹！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 5,
+      "nightGroup": 2,
+      "titleZh": "第五幕 · 云端热气球空战与翻山越岭的铁坦克",
+      "titleEn": "Scene 5 · Battle in the Clouds and Climbing Tanks",
+      "paragraphs": [
+        {
+          "en": "At sunrise, hundreds of Fire Nation soldiers marched up the steep mountain trails—led by brand-new, armored iron tanks equipped with grappling hooks that actually CLIMBED straight up the snowy cliffs! Taking to the air, Aang, Teo, and the gliders rained harmless slime bombs down on the troops, while Sokka and the Mechanist floated high overhead in their brand-new hot-air [[w:ep17_03|balloon]], dropping clouds of awful [[w:ep17_04|rotten]]-egg slime straight onto the enemy!",
+          "zh": "旭日东升，数百名火烈国精兵沿着险峻山道杀上山顶——打头阵的竟然是装有飞爪铁链、能直接顺着绝壁往上爬的新式铁甲坦克！安昂、提奥和滑翔翼小队迎风升空，从高空撒下黏糊糊的滑溜泥弹，而索卡和机械师驾驶着崭新的热气[[w:ep17_03|球]]盘旋在云端，接连抛下熏天臭地的[[w:ep17_04|腐烂]]臭鸡蛋弹，炸得敌军阵脚大乱！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Yet the Fire Nation tanks were too armored and kept rolling up toward the courtyard! Suddenly, Sokka caught a whiff of thick, smelly natural gas rising from the mountain cracks—the exact same rotten-egg smell the Mechanist had used to detect leaks in the temple! \"Wait a minute!\" Sokka shouted, pointing down at the advancing tanks. \"Gas explodes when it touches fire! Drop our furnace coal right into the gas crevice!\"",
+          "zh": "可火烈国铁甲坦克皮糙肉厚，依然步步紧逼冲向庭院！突然，索卡闻到山崖裂缝里冒出一股浓烈刺鼻的天然气味——正是机械师用来检测管道漏气的那种臭鸡蛋味！“等等！”索卡指着正在爬坡的敌军坦克大喊，“天然气遇到火就会大爆炸！把咱们热气球炉子里的炭火丢进裂缝里！”",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 6,
+      "nightGroup": 2,
+      "titleZh": "第六幕 · “虽然变了样，但这里重新充满生机！”",
+      "titleEn": "Scene 6 · \"It's Not the Same, It's Alive!\"",
+      "paragraphs": [
+        {
+          "en": "Dropping their blazing furnace straight down into the ravine—KABOOM! A massive, harmlessly-aimed blast erupted right across the rocky path, blowing every single Fire Nation tank rolling backward down the hillside in total defeat! Without its furnace, however, Sokka's balloon plummeted fast—only for Aang to swoop underneath on Appa and catch both Sokka and the Mechanist safely midair!",
+          "zh": "他们果断把熊熊燃烧的炉膛往山涧一丢——“轰隆——！”一声惊天巨响在山道上炸开，强劲气浪把所有火烈国坦克掀得骨碌碌滚下山坡，全军溃败！可没了热源的热气球也瞬间直线下坠——千钧一发之际，安昂驾着阿帕俯冲到下方，凌空稳稳接住了索卡和机械师！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Back in the cheering courtyard, Teo gently apologized to Aang for how much his people had changed the ancient Air Temple. Looking up at the laughing children soaring on gliders and the bustling families rebuilding together, Aang smiled warmly—remembering a hermit crab that finds an empty shell and makes it a brand-new home. \"Don't apologize, Teo,\" Aang beamed. \"[[v:vl_17_02|It's not the same, it's [[w:ep17_06|alive]]!]]\" With happy hearts—never realizing the Fire Nation War Minister had quietly recovered the crashed war balloon down in the valley—Team Avatar set off for the final leg of their journey: the North Pole!",
+          "zh": "回到欢声笑语的庭院里，提奥不好意思地向安昂道歉，觉得大家把古老的气和寺改得面目全非。安昂仰望天空，看着孩子们驾着滑翔翼自由翱翔、家家户户热火朝天地重建家园，温暖地笑了——就像一只寄居蟹找到空贝壳，赋予了它崭新的生命。“别道歉，提奥，”安昂由衷地笑道，“[[v:vl_17_02|虽然变了样，但这里重新充满[[w:ep17_06|生机]]！]]”带着满满的感动——完全没察觉山谷下火烈国大臣悄悄捡走了坠毁的热气球残骸——神通小队振翅启程，奔向第一季的终点站：北极水族！",
+          "voiceLineRefs": [
+            "vl_17_02"
+          ]
+        }
+      ]
+    }
+  ],
+  "parentChats": [
+    "一开始安昂看到古老的气和寺装满蒸汽管道很生气，最后为什么笑着说“这里重新充满生机”？",
+    "索卡给热气球顶上加了个“盖子”就解决了升降难题，你平时有没有冒出过什么神奇的小发明点子？"
+  ]
+}

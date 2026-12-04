@@ -1,0 +1,146 @@
+{
+  "episodeId": "ep08",
+  "episodeNum": 8,
+  "volume": 2,
+  "element": "earth",
+  "titleZh": "冬至下：神通罗库",
+  "titleEn": "Winter Solstice, Part 2: Avatar Roku",
+  "wordIds": [
+    "ep08_01",
+    "ep08_02",
+    "ep08_03",
+    "ep08_04",
+    "ep08_05",
+    "ep08_06",
+    "ep08_07",
+    "ep08_08"
+  ],
+  "voiceLineIds": [
+    "vl_08_01",
+    "vl_08_02"
+  ],
+  "gameplay": {
+    "primaryEngine": "puzzle",
+    "stageTitle": "五火骗门与罗库显威",
+    "enemyName": "赵将军火船封锁线",
+    "rewardPartner": null,
+    "rewardTitle": "彗星预警印记"
+  },
+  "scenes": [
+    {
+      "sceneNum": 1,
+      "nightGroup": 1,
+      "titleZh": "第一幕 · 冲破封锁线，与太阳赛跑",
+      "titleEn": "Scene 1 · Racing the Sun Across the Blockade",
+      "paragraphs": [
+        {
+          "en": "The Winter Solstice sun was already climbing across the sky, and Team Avatar had less than twelve hours to reach Crescent Island deep inside Fire Nation waters! \"Faster, Appa!\" Aang urged, staring nervously at the glowing sun. \"If we don't reach the [[w:ep08_03|temple]] before [[w:ep08_01|sunset]], I won't be able to talk to Avatar Roku!\"",
+          "zh": "冬至的太阳已经升上半空，神通小队只剩不到十二个小时，必须赶到位于火烈国腹地的月牙岛！“再快一点，阿帕！”安昂紧张地盯着天空的太阳，“如果赶不到[[w:ep08_01|日落]]前抵达[[w:ep08_03|神庙]]，我就没法跟罗库神通对话了！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Suddenly, black smoke rose across the horizon—a giant Fire Nation naval blockade of iron warships stretched across the sea, firing blazing boulders from flaming catapults! Sokka gulped. \"Uh, Aang? Maybe we should turn around?!\" \"No way—we're going through!\" Aang shouted. Weaving left and right through soaring fireballs like a fearless stunt pilot, Appa ducked past Commander Zhao's angry warships—with Prince Zuko's ship speeding right behind them, risking arrest just to chase the Avatar!",
+          "zh": "突然，海平线上黑烟滚滚——一整排火烈国铁甲战舰组成了严密的海上封锁线，投石机正朝天空狂射熊熊燃烧的火球！索卡咽了口唾沫：“呃，安昂？要不咱们掉头吧？！”“绝对不行——直接冲过去！”安昂大喊。阿帕宛如无畏的王牌飞行员，在漫天火球中左闪右躲，惊险冲破了赵将军的舰队——而祖寇王子竟冒着被赵将军逮捕的危险，全速开船紧追在他们身后！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 2,
+      "nightGroup": 1,
+      "titleZh": "第二幕 · 火山神庙里的秘密帮手",
+      "titleEn": "Scene 2 · Betrayal at the Fire Temple",
+      "paragraphs": [
+        {
+          "en": "Landing safely on the smoky black cliffs of Crescent Island, the trio raced up hundreds of steep stone steps toward the towering red Fire [[w:ep08_03|temple]]. Aang expected the Fire [[w:ep08_07|sage]]s—the ancient keepers of the temple—to welcome the Avatar with open arms. Instead, five hooded sages burst out shooting fierce blasts of orange flame! \"The Fire Sages no longer serve the Avatar!\" their leader barked. \"We serve the Fire Lord!\"",
+          "zh": "惊险降落在黑烟袅袅的月牙岛悬崖上，三人一口气跑上几百级陡峭石阶，直奔高耸的朱红火烈[[w:ep08_03|神庙]]。安昂原以为世代守护神庙的火之[[w:ep08_07|贤者]]会热烈欢迎降世神通，谁知五名戴着兜帽的贤者一冲出来就喷出凶猛的烈焰！“火之贤者不再效忠神通！”首领厉声大喝，“我们只听命于火烈王！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Trapped in a narrow hallway as fireballs rained down, a secret stone door suddenly slid open beside them—and a kind-eyed older sage named Shyu pulled them inside! \"Not all of us have forgotten our true duty,\" Shyu whispered urgently. \"I will help you reach the inner [[w:ep08_08|sanctuary]]! Come quickly—the sun is already dropping!\"",
+          "zh": "就在三人被火球逼入死胡同时，墙边一扇秘密石门突然悄无声息滑开——一位眼神慈祥的老贤者“书”一把将他们拉了进去！“并不是所有人都忘了真正的使命，”书老贤者急切地低声说，“我带你们去最深处的[[w:ep08_08|秘密圣殿]]！快走，太阳已经开始西斜了！”",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 3,
+      "nightGroup": 1,
+      "titleZh": "第三幕 · 需要五道火焰才能打开的机关门",
+      "titleEn": "Scene 3 · Five Fireballs to Open the Locked Door",
+      "paragraphs": [
+        {
+          "en": "Climbing up hidden tunnels to the very top of the temple, they stopped before two towering iron dragon doors guarding the [[w:ep08_08|sanctuary]]. Aang tried pushing them with airbending—they didn't budge a millimeter! Shyu sighed heavily. \"These doors can only be unlocked when five Firebenders strike the dragon locks with fire at the exact same moment—or by a fully realized Avatar.\"",
+          "zh": "沿着隐秘地道一路爬上神庙顶层，他们停在了守护[[w:ep08_08|秘密圣殿]]的巨型铁龙大门前。安昂使劲用御气术猛推——大门纹丝不动！书老贤者长叹一声：“这扇机关门必须由五名御火师在同一瞬间向龙形锁眼喷火才能打开——除非是已经精通全部元素的神通。”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Sokka grinned and pulled a bundle of shiny metal tubes from his pack. \"Don't worry—my trusty blasting jelly will blow the lock wide open!\" BOOM! Thick black smoke filled the corridor—and when it cleared, the steel door didn't even have a scratch! Worse yet, heavy footsteps echoed up the stairs: the other four Fire Sages—and Prince Zuko—were almost there!",
+          "zh": "索卡咧嘴一笑，从包里掏出一捆亮晶晶的火药管：“别慌——看我自制的爆破炸弹把锁炸开！”“砰！”浓黑的烟雾瞬间灌满走廊，可等烟散去，铁龙大门竟然连一道划痕都没有！更糟的是，楼梯下已经传来急促沉重的脚步声：其余四名火之贤者和祖寇王子就快追上来了！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 4,
+      "nightGroup": 2,
+      "titleZh": "第四幕 · 索卡的神级妙计与莫莫立大功",
+      "titleEn": "Scene 4 · Sokka's Genius Trick and Momo's Big Moment",
+      "paragraphs": [
+        {
+          "en": "\"Wait a minute!\" Sokka snapped his fingers, his eyes gleaming. \"We don't need five Firebenders—we just need to trick THEM into opening the door for us!\" Quickly hiding behind pillars, Katara and Sokka sent little Momo darting across the locked doorway while Sokka set off a tiny puff of fake smoke inside the keyhole. Thinking the Avatar had already slipped inside, the four angry Fire Sages lined up beside Shyu and shouted: \"Open it—NOW!\"",
+          "zh": "“等一下！”索卡猛地打了个响指，眼睛滴溜溜一转，“咱们不用自己找五名御火师——骗他们亲手替咱们开门不就行了吗！”三人迅速躲进石柱后面，让机灵的莫莫在门缝边一闪而过，索卡又在锁孔边放了一小股烟雾。赶上来的四名火之贤者以为神通已经钻进了圣殿，气急败坏地拉上书老贤者排成一排大喊：“快开门！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "WHOOSH! Five simultaneous jets of roaring fire blasted the dragon locks—and the heavy iron doors swung wide open! Before the shocked sages could react, Aang zoomed out from hiding on a lightning-fast air scooter, zipped right past Prince Zuko's outstretched fingers, and dove straight inside as the heavy sanctuary doors slammed shut behind him! Outside, Commander Zhao arrived with dozens of soldiers and tied up Katara, Sokka, Shyu, and even Prince Zuko, waiting to ambush Aang the second he stepped out!",
+          "zh": "“呼——！”五道炽热火柱同时击中龙形锁眼，沉重的铁门轰然敞开！趁着四名贤者目瞪口呆的瞬间，安昂踩着风驰电掣的空气滑板从藏身处冲出，贴着祖寇指尖呼啸而过，一头扎进圣殿，铁门随即在他身后“哐当”锁死！门外，赵将军带着大队士兵及时赶到，把卡塔拉、索卡、书老贤者甚至祖寇全都绑在了石柱上，就等安昂一出来立刻瓮中捉鳖！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 5,
+      "nightGroup": 2,
+      "titleZh": "第五幕 · 神通罗库的惊天警告",
+      "titleEn": "Scene 5 · Avatar Roku's Urgent Warning",
+      "paragraphs": [
+        {
+          "en": "Inside the hushed golden sanctuary, the very last ray of Winter Solstice [[w:ep08_01|sunset]] slanted through the high window and lit up the eyes of Avatar Roku's statue. Soft mist swirled across the floor—and standing warmly before Aang was the glowing white-bearded spirit of Avatar Roku himself! \"It is good to see you, Aang,\" Roku smiled kindly. \"I have something urgent to [[w:ep08_02|warn]] you about.\"",
+          "zh": "寂静庄严的金色圣殿内，冬至[[w:ep08_01|日落]]的最后一缕斜阳穿过高窗，正好照亮了罗库雕像的双眼。柔雾在地面袅袅升起——白须飘飘的罗库神通灵体满脸慈祥地出现在安昂面前！“真高兴见到你，安昂，”罗库温和地笑了，“我有一件万分紧急的大事要[[w:ep08_02|警告]]你。”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Roku waved his hand, showing visions of a blazing red star streaking across the heavens. \"A hundred years ago, Fire Lord Sozin used the power of a great [[w:ep08_06|comet]] to launch this war. Now, Sozin's Comet is returning at the end of this summer! When it [[w:ep08_04|arrive]]s, Firebenders will gain the power of a hundred suns—and Fire Lord Ozai will use it to finish conquering the world! [[v:vl_08_01|You must [[w:ep08_05|master]] all four elements before the [[w:ep08_06|comet]] [[w:ep08_04|arrive]]s!]]\" Aang stared in shock: how could he learn water, earth, and fire in less than a single year?! Taking a deep breath, Aang looked up with shining determination. \"[[v:vl_08_02|I am ready.]]\"",
+          "zh": "罗库轻轻一挥手，空中浮现出一颗拖着烈焰长尾的赤红巨星。“一百年前，火烈王索辛借助一颗巨大[[w:ep08_06|彗星]]的力量发动了这场战争。今年夏末，索辛彗星将再次回归！当它[[w:ep08_04|到达]]时，所有御火师都将获得相当于一百个太阳的恐怖力量，傲赛火烈王会借机彻底征服世界！[[v:vl_08_01|你必须在[[w:ep08_06|彗星]][[w:ep08_04|到达]]前[[w:ep08_05|掌握]]全部四种元素！]]”安昂震惊极了：不到一年时间，怎么可能学完水、土、火三种御术？！但他深深吸了口气，抬头露出了坚定的目光：“[[v:vl_08_02|我准备好了。]]”",
+          "voiceLineRefs": [
+            "vl_08_01",
+            "vl_08_02"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNum": 6,
+      "nightGroup": 2,
+      "titleZh": "第六幕 · 前世神通显威，冲出火海",
+      "titleEn": "Scene 6 · The Dragon's Roar and the Sinking Island",
+      "paragraphs": [
+        {
+          "en": "Outside the doors, Commander Zhao grinned wickedly as the sunset faded and ordered fifty firebenders to aim straight at the doorway. \"The second those doors open—unleash everything!\" Slowly, the iron doors groaned open—and out stepped not twelve-year-old Aang, but the blazing, unstoppable spirit of Avatar Roku himself, channeled right through Aang!",
+          "zh": "大门外，眼看夕阳西沉，赵将军露出得意的冷笑，下令五十名御火精兵齐齐对准圣殿门口：“大门一开，全力开火！”沉重的铁门缓缓吱呀开启——走出来的竟然不是十二岁的安昂，而是借安昂之身显灵、气势震天的神通罗库本人！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Fifty roaring streams of fire crashed straight into Roku—and vanished harmlessly as Roku swept one sleeve in a dazzling circle! With a single wave, Roku melted the chains freeing Katara, Sokka, and Shyu, while Zuko slipped away in the chaos. Raising his hands, Roku commanded the volcano beneath the temple to erupt in harmless magma streams, driving Zhao's terrified troops racing back to their boats! As the ancient temple crumbled into glowing lava, Aang blinked back into himself and leaped onto Appa just in time, soaring safely into the starlit sky. The race against Sozin's Comet had officially begun!",
+          "zh": "五十道烈焰洪流轰向罗库——只见老神通衣袖轻轻一挥，漫天大火瞬间化为乌有！他反手一扬，炙热气浪精准熔断铁链，救下了卡塔拉、索卡和书老贤者，祖寇也趁乱脱身。紧接着，罗库引动神庙底下的火山岩浆奔涌而出，吓得赵将军的军队抱头鼠窜逃回战船！古老的火神庙在火光中崩塌，安昂瞬间清醒过来，纵身跃上阿帕的后背，稳稳飞向繁星闪烁的夜空。与索辛彗星的终极倒计时，正式开始了！",
+          "voiceLineRefs": []
+        }
+      ]
+    }
+  ],
+  "parentChats": [
+    "索卡的炸弹没炸开铁门，后来他是怎么反过来利用敌人“帮自己开门”的？你觉得这个办法聪明吗？",
+    "安昂必须在夏天结束前学会水、土、火三种御术，换作是你，听到这么难的任务敢不敢喊出 \"I am ready.\"？"
+  ]
+}

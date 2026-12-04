@@ -1,0 +1,147 @@
+{
+  "episodeId": "ep18",
+  "episodeNum": 18,
+  "volume": 4,
+  "element": "air",
+  "titleZh": "御水大师",
+  "titleEn": "The Waterbending Master",
+  "wordIds": [
+    "ep18_01",
+    "ep18_02",
+    "ep18_03",
+    "ep18_04",
+    "ep18_05",
+    "ep18_06",
+    "ep18_07",
+    "ep18_08"
+  ],
+  "voiceLineIds": [
+    "vl_18_01",
+    "vl_18_02"
+  ],
+  "gameplay": {
+    "primaryEngine": "duel",
+    "stageTitle": "卡塔拉冰场单挑宗师",
+    "enemyName": "帕库御水宗师",
+    "rewardPartner": null,
+    "rewardTitle": "冰轮破规印记"
+  },
+  "scenes": [
+    {
+      "sceneNum": 1,
+      "nightGroup": 1,
+      "titleZh": "第一幕 · 冰雪筑成的梦幻北极城",
+      "titleEn": "Scene 1 · Welcome to the Sparkling City of Ice!",
+      "paragraphs": [
+        {
+          "en": "After months of flying across oceans, mountains, and forests, a breathtaking wonder finally rose out of the Arctic mist: the Northern Water Tribe! Unlike Katara and Sokka's tiny southern village of tents, this was a towering, glittering metropolis carved completely out of luminous blue ice, with crystal bridges, shimmering water canals, and graceful ice gondolas gliding along sparkling streets!",
+          "zh": "飞越数月山海后，一座美得令人窒息的奇迹之城终于从北极冰雾中浮现——北水族部落！与卡塔拉和索卡在南极那个小小的帐篷村截然不同，这里是一座通体由晶莹蓝冰雕琢而成的巍峨冰城，水晶长桥横跨水面，洁白的冰船在闪亮运河上优雅穿梭！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "At the grand welcoming feast inside the palace of Chief Arnook, Sokka's jaw practically dropped to the ice floor the moment he saw the Chief's daughter: sixteen-year-old [[w:ep18_07|princess]] Yue! She had gentle blue eyes and shimmering, snow-white hair that glowed softly like moonlight. Instantly smitten, Sokka tried every goofy joke to make her laugh—and was thrilled when sweet Princess Yue smiled warmly back at him.",
+          "zh": "在阿努克酋长宏伟的冰宫欢迎宴上，索卡一眼看见酋长的女儿——十六岁的月[[w:ep18_07|公主]]，下巴差点惊掉在冰地板上！她有着温柔的蓝眼睛，一头如雪似银、仿佛月光般微微发光的长发。索卡瞬间着了迷，绞尽脑汁讲各种呆萌笑话逗她开心，看到温柔的月公主冲他展颜微笑，索卡乐得找不着北。",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 2,
+      "nightGroup": 1,
+      "titleZh": "第二幕 · 固执的御水大师与不公平的老规矩",
+      "titleEn": "Scene 2 · Master Pakku and an Unfair Old Rule",
+      "paragraphs": [
+        {
+          "en": "Early the next morning, Aang and Katara ran excitedly to the icy training courtyard to meet the greatest waterbending teacher in the world: Master Pakku! Aang couldn't wait to learn beside his best friend—until gray-haired, strict Master Pakku glared coldly at Katara and waved her away. \"I do not teach girls to fight,\" Pakku barked sternly. \"In the Northern Water Tribe, it is our ancient [[w:ep18_01|tradition]] that women learn ONLY healing—never combat!\"",
+          "zh": "第二天一大早，安昂和卡塔拉兴冲冲跑进冰雪练功场，拜见天下第一御水宗师——帕库大师！安昂正盼着和最好的朋友一起学艺，白发苍苍、表情严厉的帕库大师却冷冷摆手赶走了卡塔拉。“我不教女孩子战斗，”帕库语气僵硬地宣告，“在北水族，古老的[[w:ep18_01|传统]]规定女人只能学治愈术——绝不准学实战御水！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Katara's eyes blazed with anger! She had crossed the entire globe, survived pirates, prisons, and fireballs just to learn real waterbending! Stepping boldly forward, Katara shouted: \"[[v:vl_18_01|I don't care if you're a master, that's [[w:ep18_03|unfair]]!]]\" Yet [[w:ep18_02|stubborn]] Master Pakku refused to budge an inch. Even when Aang secretly tried passing his daytime lessons on to Katara at night, Pakku caught them red-handed and kicked Aang out of class too unless Katara apologized!",
+          "zh": "卡塔拉眼中燃起熊熊怒火！她跨越半个地球，闯过海盗船、铁监狱和漫天火海，就是为了学到真正的御水术！她毫不退缩地跨前一步大喊：“[[v:vl_18_01|不管你是不是大师，这都太[[w:ep18_03|不公平]]了！]]”可无比[[w:ep18_02|固执]]的帕库大师寸步不让。就算安昂白天学完晚上偷偷转教给卡塔拉，也被帕库当场抓包——帕库甚至威胁说，除非卡塔拉低头道歉，否则连安昂也不教了！",
+          "voiceLineRefs": [
+            "vl_18_01"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNum": 3,
+      "nightGroup": 1,
+      "titleZh": "第三幕 · 巾帼不让须眉！卡塔拉挑战宗师",
+      "titleEn": "Scene 3 · Katara Challenges the Master to a Duel!",
+      "paragraphs": [
+        {
+          "en": "\"Apologize?! NEVER!\" Katara declared furiously. Marching straight into the frozen arena the next morning, Katara stared right into Master Pakku's startled eyes and issued a bold challenge: \"You think a girl can't fight? Then step out here and face me in a [[w:ep18_08|duel]] right now!\"",
+          "zh": "“道歉？！绝不可能！”卡塔拉气得浑身发抖。第二天一早，她大步踏进冰雪演武场，迎着帕库大师错愕的目光，发出了震撼全场的挑战：“你觉得女生不能战斗吗？那你现在就站出来，跟我堂堂正正来一场[[w:ep18_08|决斗]]！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Dozens of northern students gasped as Master Pakku scoffed and stepped onto the ice, refusing to take her seriously at first—only for Katara to whip up a towering twin-wave water attack that nearly swept the great master off his feet! Shocked, Pakku stopped holding back and unleashed dazzling spirals of water and razor-sharp ice shields! Yet Katara refused to back down! Dodging ice spikes with breathtaking speed, she sliced through Pakku's waves, froze his boots to the floor, and sent a crashing wall of water smashing straight toward him! \"[[v:vl_18_02|You can't [[w:ep18_06|knock me down]]!]]\" she shouted fiercely, leaping back up every single time Pakku struck!",
+          "zh": "周围几十名北极弟子齐声惊呼。帕库大师起初嗤之以鼻，压根没把她当回事——谁知卡塔拉起手就是两道滔天巨浪，差点把大宗师掀翻在地！大惊失色的帕库立刻认真起来，接连放出炫目水龙卷与锋利冰盾！可卡塔拉越战越勇，绝不退缩！她身形敏捷地躲过冰刺，劈开水浪、把大师的靴子冻在冰面上，又掀起一道澎湃水墙迎面拍去！每一次被击退她都立刻翻身跃起，倔强地大喊：“[[v:vl_18_02|你[[w:ep18_06|打不倒]]我！]]”",
+          "voiceLineRefs": [
+            "vl_18_02"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNum": 4,
+      "nightGroup": 2,
+      "titleZh": "第四幕 · 蓝宝石项链揭开尘封六十年的往事",
+      "titleEn": "Scene 4 · The Betrothal Necklace That Unlocked the Past",
+      "paragraphs": [
+        {
+          "en": "In a dazzling final clash, Master Pakku's decades of skill finally trapped Katara inside a ring of towering ice pillars—yet even in defeat, Katara had earned the awed [[w:ep18_05|respect]] of every single student watching! Then, stepping forward to tell her the fight was over, Master Pakku suddenly froze—his eyes locking onto a carved blue stone [[w:ep18_04|necklace]] that had slipped off Katara's neck onto the snow.",
+          "zh": "终极交锋中，浸淫御水数十年的帕库大师终于用一圈高耸冰柱困住了卡塔拉——可哪怕惜败，卡塔拉也赢得了全场每一位弟子由衷的[[w:ep18_05|尊重]]！就在帕库走上前准备宣布比试结束时，他突然浑身一僵——目光死死锁住了卡塔拉滑落在雪地上的那条雕花蓝石[[w:ep18_04|项链]]。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Master Pakku's hands trembled as he gently picked it up. \"Where did you get this?!\" he whispered, his voice suddenly soft and shaken. \"It belonged to my mother—and before her, my grandmother Kanna!\" Katara answered. Pakku stared at the carving in quiet sorrow: sixty years ago, he had carved that exact betrothal [[w:ep18_04|necklace]] with his own hands for the girl he loved—Kanna, Katara's Gran-Gran! Because Pakku had cared more about strict, [[w:ep18_02|stubborn]] customs than about Kanna's freedom, she had fled all the way to the South Pole to build a new life without him! Seeing Kanna's fierce, brave spirit shining right inside Katara's eyes, tears filled the old master's eyes.",
+          "zh": "帕库大师双手微微发抖，小心翼翼地拾起项链：“你从哪儿得来的这个？！”他严厉的声音瞬间变得柔和而颤抖。“这是我妈妈的——再之前是我奶奶康娜的！”卡塔拉回答。帕库凝视着上面的花纹，眼里涌起深深的悔恨与追忆：六十年前，正是年轻的他亲手雕出这条定情[[w:ep18_04|项链]]送给深爱的姑娘——卡塔拉的奶奶康娜！当年正是因为帕库过于[[w:ep18_02|固执]]守旧、不懂尊重康娜的自由，康娜才毅然远走南极！此刻在卡塔拉眼中看见康娜当年那股勇敢无畏的火光，老大师不禁热泪盈眶。",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 5,
+      "nightGroup": 2,
+      "titleZh": "第五幕 · 冰桥上的心事与祖寇船上的大爆炸",
+      "titleEn": "Scene 5 · A Broken Heart on the Ice Bridge & Pirates' Revenge",
+      "paragraphs": [
+        {
+          "en": "Meanwhile, under the glowing stars, Sokka walked happily across an ice bridge with sweet [[w:ep18_07|princess]] Yue—only for Yue to suddenly pull away with tears in her eyes. \"Sokka, I really like you,\" she whispered sadly, \"but I'm already engaged to marry someone else to follow my father's [[w:ep18_01|tradition]]. I'm sorry—we can't see each other again.\" Poor Sokka stood alone on the sparkling bridge, his heart aching.",
+          "zh": "另一边，繁星闪烁的冰桥上，索卡正兴高采烈地陪着温柔的月[[w:ep18_07|公主]]散步——月公主却突然眼含泪光抽回了手。“索卡，我真的很喜欢你，”她伤心地低声说，“可是按照父亲定下的[[w:ep18_01|传统]]，我已经和别人订婚了。对不起……我们不能再见面了。”可怜的索卡孤零零站在闪亮的冰桥上，心里酸楚不已。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "At the very same moment far away in a Fire Nation harbor, treacherous Admiral Zhao was assembling a colossal armada of over a hundred warships to invade the North Pole! To make sure Prince Zuko couldn't interfere, Zhao secretly hired the greedy pirate captain from Episode 9 to sneak blasting jelly onto Zuko's docked iron ship! BOOM! A fiery explosion tore Zuko's ship apart—Uncle Iroh barely pulled a badly bruised Zuko out in time, and together they disguised themselves as Fire Nation guards and stowed away aboard Zhao's own flagship!",
+          "zh": "就在同一时刻，遥远的火烈国港口里，阴险的赵上将正集结超过百艘钢铁战舰，准备大举进攻北极！为了彻底除掉绊脚石，赵上将竟暗中雇来第 9 集那伙贪财海盗，偷偷在祖寇的战舰上埋满炸药！“轰隆——！”惊天爆炸撕裂了祖寇的战舰，幸亏艾洛伯伯千钧一发救出祖寇——随后叔侄俩将计就计，乔装成普通火烈国士兵偷偷潜伏上了赵上将的旗舰！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 6,
+      "nightGroup": 2,
+      "titleZh": "第六幕 · 打破旧规，卡塔拉成为最强弟子",
+      "titleEn": "Scene 6 · A New Beginning Under the Arctic Sky",
+      "paragraphs": [
+        {
+          "en": "The very next sunrise, Aang and Katara trudged sadly back to the training yard, fully expecting Master Pakku to send them packing. Instead, Pakku stood waiting with a warm, humbled smile—and beckoned BOTH Aang AND Katara onto the training ice! \"Old traditions can be broken when they are wrong,\" Pakku declared to all his students. \"From today on, anyone with talent and heart will train right here!\"",
+          "zh": "第二天日出时分，安昂和卡塔拉垂头丧气地回到练功场，以为帕库大师肯定要赶他们走。谁知帕库大师却满面温和地站在冰场上，笑着朝安昂和卡塔拉双双招手！“错了的老规矩就该打破！”帕库当众向所有弟子宣布，“从今天起，只要有天赋、有决心，人人都能在这里学习御水实战！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Cheering with pure joy, Katara threw herself into training day and night—quickly mastering swirling water shields, slicing ice discs, and graceful healing moves faster than any student Master Pakku had ever taught! Yet just as Aang and Katara celebrated their progress, dark soot began drifting silently down over the shining blue ice city—Admiral Zhao's giant invasion armada had arrived on the horizon!",
+          "zh": "喜出望外的卡塔拉日夜刻苦练功，飞快掌握了水盾、冰轮切割与精湛治愈术，进步之神速让帕库大师刮目相看！然而，就在安昂和卡塔拉庆祝技艺大涨之时，一粒粒漆黑的煤灰突然悄悄飘落在晶莹的蓝冰之城上——赵上将庞大的入侵舰队，已经逼近了北极地平线！",
+          "voiceLineRefs": []
+        }
+      ]
+    }
+  ],
+  "parentChats": [
+    "帕库大师原本死守着“不教女生战斗”的老规矩，是什么让他彻底改变了想法？",
+    "卡塔拉明知道大师比自己厉害得多，还是勇敢站上冰场喊出 \"You can't knock me down!\"，你从她身上学到了什么？"
+  ]
+}

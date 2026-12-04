@@ -1,0 +1,147 @@
+{
+  "episodeId": "ep06",
+  "episodeNum": 6,
+  "volume": 2,
+  "element": "earth",
+  "titleZh": "囚徒",
+  "titleEn": "Imprisoned",
+  "wordIds": [
+    "ep06_01",
+    "ep06_02",
+    "ep06_03",
+    "ep06_04",
+    "ep06_05",
+    "ep06_06",
+    "ep06_07",
+    "ep06_08"
+  ],
+  "voiceLineIds": [
+    "vl_06_01",
+    "vl_06_02"
+  ],
+  "gameplay": {
+    "primaryEngine": "duel",
+    "stageTitle": "铁甲监狱煤炭大反攻",
+    "enemyName": "海上铁狱典狱长",
+    "rewardPartner": null,
+    "rewardTitle": "黑煤护盾"
+  },
+  "scenes": [
+    {
+      "sceneNum": 1,
+      "nightGroup": 1,
+      "titleZh": "第一幕 · 树林里偷偷练功的少年",
+      "titleEn": "Scene 1 · A Secret Earthbender in the Forest",
+      "paragraphs": [
+        {
+          "en": "Camping in a quiet wooded valley of the Earth Kingdom, Team Avatar suddenly felt the earth rumble under their boots! Sokka froze with a spoon halfway to his mouth. \"Is that a rockslide?!\" Peeking over a mossy ridge, they spotted a teenage boy throwing crisp martial-arts punches—sending floating boulders spinning smoothly through the air! Katara gasped in admiration. \"An Earthbender!\"",
+          "zh": "在土强国一处静谧的林间山谷露营时，神通小队突然感到靴子底下的大地一阵晃动！索卡端着勺子僵在半空：“山体滑坡了吗？！”三人悄悄探头越过长满青苔的山脊，只见一名少年正挥出刚劲有力的拳脚——几块大圆石竟随着他的招式在半空中凌空飞旋！卡塔拉忍不住赞叹：“是御土师！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "The moment the boy noticed strangers watching, he dropped the rocks in panic and sprinted toward a nearby village! Katara chased after him and found him helping his mother inside a small shop. His name was Haru. His mother quickly shut the wooden blinds and whispered nervously: \"Fire Nation soldiers occupy our town. Here, earthbending is strictly [[w:ep06_06|forbidden]]! If anyone sees Haru practicing, they'll take him away—just like they took his father.\"",
+          "zh": "少年一发现有陌生人在偷看，顿时脸色大变，慌忙放下石头朝附近的村庄跑去！卡塔拉一路追进镇上一家小铺子，发现他正在帮妈妈干活。少年名叫哈鲁，他的妈妈紧张地迅速拉上木窗帘，压低声音说：“火烈国士兵占领了咱们镇子。在这里，御土术是被严厉禁止的！要是有人看见哈鲁练功，就会把他抓走——就像当年抓走他爸爸一样。”",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 2,
+      "nightGroup": 1,
+      "titleZh": "第二幕 · 塌方的煤矿与恩将仇报",
+      "titleEn": "Scene 2 · Collapse at the Old Coal Mine",
+      "paragraphs": [
+        {
+          "en": "Later that afternoon, Katara walked with Haru along a dusty hillside trail as they talked about how much they both missed their parents. Suddenly, a deafening rumble echoed from the mouth of an old [[w:ep06_07|coal]] [[w:ep06_08|mine]]! Clouds of black dust poured out, and a weak cry for help drifted from inside: an elderly villager was pinned tightly beneath a pile of fallen beams and boulders!",
+          "zh": "那天下午，卡塔拉陪着哈鲁走在尘土飞扬的山坡小路上，两人聊起各自思念家人的心情。突然，前方一座老旧煤矿的[[w:ep06_08|矿井]]口传来震耳欲聋的轰隆声！滚滚黑烟扑面而来，洞里传出微弱的呼救声：一位村里的老爷爷被塌方的木梁和大石块死死压在了下面！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Katara and Haru tugged with all their strength, but the rocks were far too heavy to budge. \"Haru, you have to use earthbending!\" Katara urged. Haru hesitated in fear—then heard the old man cough weakly. Setting his fear aside, Haru planted his feet firmly, thrust both arms upward, and lifted the giant boulder cleanly off the man's chest! They pulled the old man safely into the fresh air. Yet that very night, heavy boots marched straight up to Haru's door: the cowardly old man he had just saved had turned him in! Fire Nation troops barged inside shouting, \"[[v:vl_06_01|Earthbending is [[w:ep06_06|forbidden]]!]]\" and came to [[w:ep06_02|arrest]] Haru right in front of his crying mother!",
+          "zh": "卡塔拉和哈鲁拼尽全力去搬，可巨石纹丝不动。“哈鲁，你必须用御土术！”卡塔拉焦急地催促。哈鲁紧张地犹豫了一秒，听见老人痛苦的咳嗽声，立刻把恐惧抛到脑后！他稳稳扎下马步，双臂猛地向上一托，将巨石稳稳举起，两人合力把老人救到了洞外。谁知就在当天夜里，沉重的军靴声直逼哈鲁家门口——那个刚刚获救的胆小老头竟然出卖了他！火烈国士兵破门而入，厉声大喝：“[[v:vl_06_01|御土术是被禁止的！]]”当着哈鲁哭泣的母亲的面，强行将他[[w:ep06_02|逮捕]]抓走了！",
+          "voiceLineRefs": [
+            "vl_06_01"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNum": 3,
+      "nightGroup": 1,
+      "titleZh": "第三幕 · 卡塔拉的胆大计谋",
+      "titleEn": "Scene 3 · Katara's Daring Plan",
+      "paragraphs": [
+        {
+          "en": "Katara couldn't sleep a wink. \"It's my fault Haru got captured—I told him to bend! We have to find out where the Fire Nation takes Earthbenders and break him out!\" Sokka stared at her like she'd lost her mind. \"And how exactly do we find a secret prison?!\" Katara grinned mischievously. \"Easy. They'll take me straight there—if they think I'M an Earthbender!\"",
+          "zh": "那一夜，卡塔拉翻来覆去怎么也睡不着。“都怪我鼓励哈鲁使用御土术才害他被抓！我们一定要查出火烈国把御土师关在哪儿，把他救出来！”索卡瞪大眼睛：“可咱们连秘密监狱在哪儿都不知道，怎么找啊？”卡塔拉狡黠地一笑：“简单。只要士兵以为我也是御土师，他们就会亲自把我送过去！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "The next morning, right outside a Fire Nation patrol camp, Katara staged a loud fake argument with Sokka while Aang hid underneath a tiny air vent in the ground. \"Oh yeah?!\" Katara shouted, stomping her foot dramatically—and at the exact same second, Aang blew a powerful blast of air through the vent, launching a big rock soaring through the sky! The guards gasped, rushed out with spears, and arrested Katara on the spot! Aang and Sokka followed quietly overhead on Appa as the prison ship sailed far out to sea.",
+          "zh": "第二天一早，就在火烈国巡逻营地外，卡塔拉故意跟索卡大吵大闹，而安昂悄悄躲在地底的小通风洞里。“是吗？！”卡塔拉夸张地一跺脚——就在同一瞬间，安昂从地洞里猛吹出一股疾风，把一块大石头高高顶上了半空！守卫们大惊失色，立刻端着长矛冲出来，当场“抓获”了卡塔拉！随后，安昂和索卡骑着阿帕悄悄藏在云层里，一路尾随押送囚船驶向茫茫大海。",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 4,
+      "nightGroup": 2,
+      "titleZh": "第四幕 · 茫茫大海上的全铁监狱",
+      "titleEn": "Scene 4 · The Floating Metal Prison",
+      "paragraphs": [
+        {
+          "en": "Hours later, the dark prison rig loomed out of the ocean mist. Katara's heart sank when she stepped onto the deck: the entire fortress was built completely out of solid iron and steel [[w:ep06_03|metal]]—not a single pebble, grain of dirt, or speck of earth anywhere! Without earth to bend, every Earthbender [[w:ep06_01|prisoner]] on board was completely helpless.",
+          "zh": "几个小时后，一座阴森的海上巨型钻井平台从海雾中显现出来。踏上甲板那一刻，卡塔拉的心沉到了谷底：整座监狱完全由冰冷坚硬的钢铁[[w:ep06_03|金属]]筑成——四处连一颗小石子、一捧泥土都找不到！没有泥土可以操控，船上每一位御土师[[w:ep06_01|囚犯]]都束手无策。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Katara quickly spotted Haru—and right beside him stood his father, Tyro! The two had finally reunited, yet the men on the rig walked with slumped shoulders and downcast eyes. When Katara tried to give a fiery speech telling everyone to rise up, the tired prisoners just shuffled away in silence. Years of captivity had made them [[w:ep06_05|give up]] all hope of ever seeing home again.",
+          "zh": "卡塔拉很快在人群中找到了哈鲁——他身旁站着的，正是他日思夜想的父亲泰罗！父子俩虽然在狱中重逢，可甲板上所有御土师都垂头丧气、目光呆滞。当卡塔拉站在高处大声鼓舞大家站起来反抗时，疲惫的囚犯们只是默默低头走开。长年的囚禁早已让他们彻底[[w:ep06_05|放弃]]了回家的希望。",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 5,
+      "nightGroup": 2,
+      "titleZh": "第五幕 · 锅炉房里的“黑色大地”",
+      "titleEn": "Scene 5 · Black Gold in the Furnace",
+      "paragraphs": [
+        {
+          "en": "That night, Aang and Sokka glided quietly down onto the iron rig to rescue Katara—but Katara refused to leave without freeing every prisoner! Walking past the ship's roaring smoke stacks, Sokka suddenly sniffed the air and froze. \"Wait a second... what are they burning to keep this giant metal ship running?\" Aang's eyes lit up like fireworks. \"[[w:ep06_07|Coal]]! Coal is earth!\"",
+          "zh": "当天深夜，安昂和索卡悄悄滑翔降落到铁甲平台上接应卡塔拉——可卡塔拉坚决不肯丢下其他囚犯独自逃走！路过轰隆作响的大烟囱时，索卡突然抽了抽鼻子，猛地停住脚步：“等等……这艘大铁船靠烧什么才有动力？”安昂的眼睛瞬间像烟花一样亮了起来：“[[w:ep06_07|煤炭]]！煤炭就是地底的石头呀！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Working at top speed before sunrise, Aang and Sokka slipped down into the ship's deep furnace chute. Closing the metal hatch behind him, Aang spun a colossal whirlwind inside the storage bin—WHOOSH! A giant black geyser of shiny [[w:ep06_07|coal]] rocks blasted straight up through the air vents and rained down across the prison courtyard in a massive dark mountain!",
+          "zh": "趁着天亮前，安昂和索卡争分夺秒钻进底舱的煤炭管道。关紧铁门后，安昂在储煤仓里卷起一股惊天动地的龙卷风——“呼——！”一座乌黑发亮的[[w:ep06_07|煤炭]]喷泉冲出通风口，哗啦啦砸落在监狱中央的甲板上，堆成了一座小山！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 6,
+      "nightGroup": 2,
+      "titleZh": "第六幕 · “你的命运掌握在自己手里！”",
+      "titleEn": "Scene 6 · \"Your Fate Is in Your Own Hands!\"",
+      "paragraphs": [
+        {
+          "en": "Sirens wailed as the cruel Warden marched out with fire-bending guards, laughing mockingly at the coal pile. \"Do you really think these broken men will dare lift a finger?\" Katara stepped boldly onto the black mountain and called out to the crowd: \"This is earth! The Fire Nation took your freedom, not your spirit! [[v:vl_06_02|Your fate is in your own hands!]]\"",
+          "zh": "警报凄厉响起，凶狠的典狱长带着御火守卫大步走来，指着煤炭堆放声嘲笑：“你真以为这群软骨头敢动一根手指头吗？”卡塔拉无畏地踏上煤堆，冲着人群放声大喊：“这就是大地！火烈国夺走了你们的自由，却夺不走你们的斗志！[[v:vl_06_02|你的命运掌握在自己手里！]]”",
+          "voiceLineRefs": [
+            "vl_06_02"
+          ]
+        },
+        {
+          "en": "At first, nobody moved. The Warden smirked and aimed a jet of flame straight at Katara—until a single black chunk of coal zipped out of the crowd and smacked the Warden square on the forehead! It was Haru! Stepping forward beside his son, Tyro roared as dozens of Earthbenders finally found their courage to [[w:ep06_04|fight back]]! Together they raised walls of coal to shield themselves from fire, launched spinning whirlwinds of black stones, and sent the terrified Warden splashing straight into the ocean—even though he couldn't swim! Cheering wildly, the freed Earthbenders sailed the Fire Nation ships back home to liberate their towns, while Katara smiled warmly—only suddenly realizing her precious mother's necklace had slipped off during the battle... and was later picked up from the empty deck by Prince Zuko!",
+          "zh": "起初没人敢动。典狱长冷笑着朝卡塔拉喷出一道火柱——就在这时，一块黑煤炭从人群里呼啸飞出，正中典狱长的脑门！是哈鲁！泰罗一步跨到儿子身旁发出震天怒吼，几十名御土师终于重拾勇气，齐心协力[[w:ep06_04|勇敢反抗]]！他们升起煤炭高墙挡住烈焰，卷起漫天黑石旋风，把吓破胆的典狱长直接掀进了大海（虽然他根本不会游泳）！获救的御土师们欢呼着夺下战船返乡解放家园，卡塔拉欣慰地笑了——却没发现妈妈留给她的蓝色项链在激战中遗落在了甲板上，不久后被赶来搜查的祖寇王子捡进了手心！",
+          "voiceLineRefs": []
+        }
+      ]
+    }
+  ],
+  "parentChats": [
+    "铁甲监狱里一粒泥土都没有，安昂和索卡是怎么想出“用煤炭当大地”这个绝妙主意的？",
+    "一开始囚犯们全都低头不敢反抗，为什么哈鲁扔出第一块煤炭之后，大家全都勇敢站起来了？"
+  ]
+}

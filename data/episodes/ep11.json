@@ -1,0 +1,147 @@
+{
+  "episodeId": "ep11",
+  "episodeNum": 11,
+  "volume": 3,
+  "element": "fire",
+  "titleZh": "大峡谷",
+  "titleEn": "The Great Divide",
+  "wordIds": [
+    "ep11_01",
+    "ep11_02",
+    "ep11_03",
+    "ep11_04",
+    "ep11_05",
+    "ep11_06",
+    "ep11_07",
+    "ep11_08"
+  ],
+  "voiceLineIds": [
+    "vl_11_01",
+    "vl_11_02"
+  ],
+  "gameplay": {
+    "primaryEngine": "runner",
+    "stageTitle": "骑巨虫冲出大峡谷",
+    "enemyName": "峡谷爬行虫群",
+    "rewardPartner": null,
+    "rewardTitle": "和平调解使"
+  },
+  "scenes": [
+    {
+      "sceneNum": 1,
+      "nightGroup": 1,
+      "titleZh": "第一幕 · 冤家路窄的两个部落",
+      "titleEn": "Scene 1 · Two Tribes That Can't Stand Each Other",
+      "paragraphs": [
+        {
+          "en": "Standing at the dizzying rim of the largest [[w:ep11_06|canyon]] in the entire Earth Kingdom—the Great Divide—Team Avatar stared straight down into a mile-deep rocky gorge. Beside them waited a sturdy Earthbender named the Canyon [[w:ep11_01|guide]], along with two groups of travelers who looked ready to start a food fight at any second!",
+          "zh": "站在土强国最壮阔的[[w:ep11_06|大峡谷]]“大裂谷”边缘，神通小队低头望向深不见底的险峻绝壁。他们身旁站着一位敦实的御土师峡谷[[w:ep11_01|向导]]，还有两拨一见面就剑拔弩张、恨不得立刻吵起来的赶路人！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "One group was the Zhang [[w:ep11_07|tribe]]: loud, cheerful, mud-splattered folks who loved messy roasted snacks and didn't mind dirt—a little bit [[w:ep11_03|sloppy]], just like Sokka! The other group was the Gan Jin [[w:ep11_07|tribe]]: spotless, silk-robed nobles who hated germs and kept everything super [[w:ep11_02|neat]], just like Katara! For a hundred years, the two tribes had held a bitter [[w:ep11_08|grudge]] against each other, and neither wanted to share the canyon trail. Stepping cheerfully between them, Aang grinned: \"As the Avatar, I'll help you cross together in peace!\"",
+          "zh": "一边是张氏[[w:ep11_07|部落]]：大大咧咧、满身泥点、爱啃油乎乎烤肉的豪爽派，有点[[w:ep11_03|邋遢]]，简直像极了索卡！另一边是甘进[[w:ep11_07|部落]]：身穿丝绸长袍、最怕沾灰、把一切收拾得超级[[w:ep11_02|整洁]]的讲究派，活脱脱像卡塔拉！整整一百年来，两个部落彼此结下深深的[[w:ep11_08|怨恨]]，谁也不肯和对方走同一条路。安昂笑眯眯地跨到中间打圆场：“身为降世神通，我来带大家和和气气一起过峡谷！”",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 2,
+      "nightGroup": 1,
+      "titleZh": "第二幕 · 下谷铁律：严禁带食物！",
+      "titleEn": "Scene 2 · One Strict Rule: No Food!",
+      "paragraphs": [
+        {
+          "en": "Before leading the group down the steep winding trail, the Canyon [[w:ep11_01|guide]] held up a thick stone finger and announced the single most important survival rule: \"[[v:vl_11_01|No food in the [[w:ep11_06|canyon]]!]]\" Everyone blinked. Why no snacks on a long hike? \"Because giant, hungry monsters called Canyon Crawlers live down there,\" the guide warned darkly. \"They have noses ten times sharper than a wolf's. One tiny breadcrumb, and they'll swarm us!\"",
+          "zh": "领队下谷前，峡谷[[w:ep11_01|向导]]举起粗壮的手指，严肃宣布了唯一一条保命铁律：“[[v:vl_11_01|[[w:ep11_06|大峡谷]]里绝对不准带食物！]]”众人面面相觑——走这么远的路为什么不让带干粮？“因为谷底住着贪吃的巨型怪物‘峡谷爬行虫’，”向导压低声音警告，“它们的鼻子比狼还灵十倍，只要掉一粒面包屑，它们就会成群结队扑过来！”",
+          "voiceLineRefs": [
+            "vl_11_01"
+          ]
+        },
+        {
+          "en": "Grumbling loudly, Sokka reluctantly dumped his dried meat—and both tribes swore they had tossed away every last crumb. Using powerful earthbending, the guide lowered the groups down a giant rock elevator into the dusty gorge, then sealed the cliff ramp behind them so Fire Nation troops couldn't follow. Nobody knew that BOTH tribes had secretly stuffed snacks inside their sleeves!",
+          "zh": "索卡心疼得直哼哼，极不情愿地扔掉了肉干——两个部落也信誓旦旦地发誓自己一粒零食都没藏。向导施展浑厚的御土术，用巨大的岩石升降台把众人稳稳送到谷底，再封上身后的岩坡防备火烈国追兵。谁都不知道，其实两个部落都偷偷在袖子里藏了不少好吃的！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 3,
+      "nightGroup": 1,
+      "titleZh": "第三幕 · 截然相反的百年旧账",
+      "titleEn": "Scene 3 · Two Completely Different Stories",
+      "paragraphs": [
+        {
+          "en": "As night fell inside the echoing gorge, the two tribes camped on opposite sides of the valley—glaring across the dirt. Katara sat with the [[w:ep11_02|neat]] Gan Jin to hear why they hated the Zhangs. According to the Gan Jin elder, a hundred years ago their noble hero Jin Wei was carrying a sacred glowing orb when an evil Zhang bandit named Wei Jin ambushed him, stole the treasure, and left him in the mud!",
+          "zh": "夜幕降临在回声阵阵的谷底，两个部落各自扎营在山谷两侧，隔空怒目而视。卡塔拉坐到[[w:ep11_02|整洁]]的甘进部落那边打听缘由。甘进长老愤愤不平地说，一百年前，他们的伟大英雄金威正护送圣洁宝珠，却遭到卑鄙的张氏强盗威金伏击，不仅抢走宝物，还把金威推倒在泥地里！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Meanwhile, Sokka sat roasting twigs with the [[w:ep11_03|sloppy]] Zhangs—and heard the exact OPPOSITE tale! According to the Zhang leader, their kindly hero Wei Jin actually found Jin Wei collapsed in the wilderness and rushed to return the sacred orb to the Gan Jin gate—only for the ungrateful Gan Jin guards to arrest poor Wei Jin and lock him in prison for twenty years! When Katara and Sokka compared notes, both siblings started bickering just like the two tribes!",
+          "zh": "与此同时，索卡坐在[[w:ep11_03|邋遢]]的张氏部落那边——却听到了完全相反的版本！张氏首领气呼呼地说，明明是他们善良的英雄威金在荒野救了晕倒的金威，好心替他把圣球送回甘进城门，结果忘恩负义的甘进守卫竟然把威金抓进大牢关了整整二十年！卡塔拉和索卡一对账，连兄妹俩自己都跟着吵了起来！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 4,
+      "nightGroup": 2,
+      "titleZh": "第四幕 · 深夜来袭的巨型贪吃怪虫",
+      "titleEn": "Scene 4 · Giant Bugs in the Dark!",
+      "paragraphs": [
+        {
+          "en": "SCRATCH! HISS! Suddenly, strange clicking noises echoed off the dark canyon walls! Out of the shadows scuttled a gigantic, six-legged, spider-like Canyon Crawler with snapping pincers—heading straight for the smell of hidden custard tarts and roast duck! The Canyon Guide leaped up to protect the camp and slammed rocks at the monster, but the crawler swung its tail and broke BOTH of the guide's arms!",
+          "zh": "“沙沙……嘶嘶！”漆黑的峡谷峭壁上突然传来诡异的爬行声！阴影里钻出一只六条腿、像大蜘蛛一样的巨型峡谷爬行虫，挥着大钳子直扑空气中飘散的蛋挞和烤鸭香味！峡谷向导立刻跃起丢出石块护住营地，却被怪虫一尾巴甩中，两条胳膊全受了伤，再也无法施展御土术！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Aang swooped in with a sharp gust of airbending to drive the monster back into the darkness, then turned around with his hands on his hips. \"Okay—fess up! Who brought food?!\" Both tribe leaders pointed angrily at each other and dumped out piles of hidden pies, cakes, and meats! Worse yet, without the guide's earthbending to lift them up the sheer cliff, everyone was trapped at the bottom of the gorge—and ten more glowing pairs of bug eyes were crawling out of the rocks!",
+          "zh": "安昂急忙冲上前，用一股凌厉旋风把怪虫吹回黑暗，转身叉着腰严肃追问：“老实交代！到底是谁带了食物？！”两个部落首领互相指着对方鼻子大吵，哗啦啦倒出一堆藏着的馅饼、蛋糕和烤肉！更糟糕的是，没了向导的御土术带大家爬上绝壁，所有人都被困在了谷底——而四周岩缝里，又有十几双发亮的怪虫眼睛正悄然逼近！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 5,
+      "nightGroup": 2,
+      "titleZh": "第五幕 · 合作诱敌，骑着怪虫冲出绝壁",
+      "titleEn": "Scene 5 · Riding Canyon Crawlers Out of the Gorge",
+      "paragraphs": [
+        {
+          "en": "Morning broke over the narrow gorge—and a whole pack of hungry Canyon Crawlers surrounded the terrified crowd! \"We're trapped!\" shouted the Gan Jin elder. \"Wait!\" Aang cried, his eyes sparkling with a brilliant idea. \"The crawlers love food, right? And they can climb straight up vertical cliffs! Grab all the snacks and tie them into big cloth bags!\"",
+          "zh": "清晨的阳光照进狭窄谷底——一大群饥肠辘辘的峡谷爬行虫已经把惊恐的人群团团围住！“我们被困死了！”甘进长老绝望地大喊。“等等！”安昂眼睛一亮，冒出一个绝妙主意，“爬行虫最爱吃东西对吧？而且它们能贴着悬崖垂直往上爬！快把所有零食装进大布袋里！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "For the very first time in a century, the [[w:ep11_02|neat]] Gan Jin and the [[w:ep11_03|sloppy]] Zhangs stopped arguing and worked hand in hand! Using leftover meat and pastries as bait, they tossed the stuffed sacks straight over the crawlers' snapping jaws—muzzling them cleanly—and leaped onto the giant bugs' armored backs! Dangling extra snacks on sticks like carrots in front of donkeys, the two tribes rode the racing Canyon Crawlers straight up the sheer mile-high cliff wall to the sunny rim!",
+          "zh": "一百年来头一回，[[w:ep11_02|整洁]]的甘进部落和[[w:ep11_03|邋遢]]的张氏部落停止了争吵，手拉手并肩合作！他们把剩下的烤肉和糕点装成大袋子，精准套在爬行虫的大钳子上封住嘴巴，再齐心协力翻身骑上大虫子的背甲！大伙儿用木棍吊着零食在虫子眼前晃来晃去，像引诱小毛驴一样，骑着这群飞檐走壁的大怪虫一口气冲上了千米高的悬崖顶！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 6,
+      "nightGroup": 2,
+      "titleZh": "第六幕 · 安昂的善意大谎言化解百年恩怨",
+      "titleEn": "Scene 6 · The Clever Story That Ended a Hundred-Year Grudge",
+      "paragraphs": [
+        {
+          "en": "Safe at the top of the canyon, the exhausted travelers cheered—until the two elders glared at each other again and began arguing over the hundred-year-old [[w:ep11_08|grudge]] all over again! Aang sighed, smiled mischievously, and suddenly called out: \"Hold on! Jin Wei and Wei Jin? I actually KNEW those two guys a hundred years ago!\" Both tribes froze in awe.",
+          "zh": "安全抵达峡谷顶部，精疲力竭的旅人们刚欢呼一声，两位长老竟然又瞪起眼，重新为百年前的[[w:ep11_08|怨恨]]吵了起来！安昂无奈地叹了口气，眼珠一转，突然大声喊道：“等等！你们说的金威和威金？一百年前我其实认识他们俩呀！”两个部落瞬间震惊地安静下来。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "\"They weren't enemies at all!\" Aang announced smoothly, making up the best story on the spot. \"They were eight-year-old twin brothers playing a game called Redemption! The sacred orb was just a ball, and the 'twenty-year prison' was just a two-minute time-out for breaking the rules!\" Hearing this, both tribe elders blinked in shock, then burst out laughing at how silly their feud had been. Turning to shake hands, they agreed: \"[[v:vl_11_02|Let's put the [[w:ep11_05|past]] behind us.]]\" Ready to [[w:ep11_04|forgive]] at last, the two tribes marched off happily together as one big group—while Katara whispered with a giggle, \"Aang, you totally made that up!\" Aang winked: \"Hey, sometimes peace needs a little imagination!\"",
+          "zh": "“他们俩根本不是仇人！”安昂一本正经地现编起绝妙故事，“他俩是一对八岁的双胞胎小兄弟，在玩一场叫‘救赎’的球赛！什么圣球就是个皮球，什么‘坐牢二十年’其实是犯规被罚站两分钟！”听完这番话，两位长老先是一愣，随即忍不住为这百年的糊涂账哈哈大笑起来。两人主动伸手握在一起：“[[v:vl_11_02|让我们放下[[w:ep11_05|过去]]吧。]]”两个部落终于学会了互相[[w:ep11_04|原谅]]，高高兴兴合为一队一起上路——卡塔拉偷笑着戳戳安昂：“你完全是现编的吧！”安昂俏皮地眨眨眼：“嘿，有时候和平就需要一点点想象力嘛！”",
+          "voiceLineRefs": [
+            "vl_11_02"
+          ]
+        }
+      ]
+    }
+  ],
+  "parentChats": [
+    "张氏部落和甘进部落吵了一百年，最后为什么只用骑虫子逃生和听一个故事就和好了？",
+    "安昂为了劝架编了一个“双胞胎玩球赛”的小故事，你觉得这种“善意的想象力”可爱吗？"
+  ]
+}

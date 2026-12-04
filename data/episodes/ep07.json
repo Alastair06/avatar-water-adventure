@@ -1,0 +1,147 @@
+{
+  "episodeId": "ep07",
+  "episodeNum": 7,
+  "volume": 2,
+  "element": "earth",
+  "titleZh": "冬至上：灵界",
+  "titleEn": "Winter Solstice, Part 1: The Spirit World",
+  "wordIds": [
+    "ep07_01",
+    "ep07_02",
+    "ep07_03",
+    "ep07_04",
+    "ep07_05",
+    "ep07_06",
+    "ep07_07",
+    "ep07_08"
+  ],
+  "voiceLineIds": [
+    "vl_07_01",
+    "vl_07_02"
+  ],
+  "gameplay": {
+    "primaryEngine": "breath",
+    "stageTitle": "灵界穿梭与橡果抚灵",
+    "enemyName": "暴走黑百灵",
+    "rewardPartner": null,
+    "rewardTitle": "灵龙飞行尾迹"
+  },
+  "scenes": [
+    {
+      "sceneNum": 1,
+      "nightGroup": 1,
+      "titleZh": "第一幕 · 烧焦的森林与小橡果的希望",
+      "titleEn": "Scene 1 · Ashes of a Burned Forest",
+      "paragraphs": [
+        {
+          "en": "As winter drew near, Team Avatar flew over a wide valley that should have been covered in tall green pines—instead, miles of blackened tree trunks stood in sad silence. Landing gently among the ashes, Aang felt his heart ache. Fire Nation troops had burned the entire [[w:ep07_01|forest]] to the ground.",
+          "zh": "随着寒冬临近，神通小队飞过一片本该绿树成荫的山谷——映入眼帘的，却是绵延数英里焦黑死寂的树桩。轻轻降落在灰烬之中，安昂心痛不已：火烈国军队竟然把整片[[w:ep07_01|森林]]烧成了一片焦土。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Katara knelt beside a charred stump and picked up a tiny, smooth brown [[w:ep07_08|acorn]] tucked safely beneath the soot. Pressing it gently into Aang's palm, she smiled softly. \"Don't lose heart, Aang. Look at this little seed. [[v:vl_07_01|When a [[w:ep07_01|forest]] burns down, it will [[w:ep07_05|grow back]].]] Life always finds a way.\" Aang tucked the little acorn carefully into his sash, feeling a spark of comfort return.",
+          "zh": "卡塔拉蹲在一截焦木旁，从黑灰下拾起一颗圆润完好的棕色[[w:ep07_08|小橡果]]，轻轻放进安昂掌心，温柔地安慰道：“别难过，安昂。你看这颗小种子。[[v:vl_07_01|当一片[[w:ep07_01|森林]]烧毁后，它还会[[w:ep07_05|重新长出来]]的。]]生命总会找到出路。”安昂小心翼翼把小橡果收进腰带里，心里重新亮起一丝暖意。",
+          "voiceLineRefs": [
+            "vl_07_01"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNum": 2,
+      "nightGroup": 1,
+      "titleZh": "第二幕 · 日落后不敢出门的村庄",
+      "titleEn": "Scene 2 · The Village Haunted After Sunset",
+      "paragraphs": [
+        {
+          "en": "Soon they arrived at a nearby Earth Kingdom village where every wooden shutter was nailed tight before sundown. An old village elder hurried out and bowed deeply the moment he recognized Aang's tattoos. \"Avatar! Thank goodness you're here! Every night since the forest burned, an angry [[w:ep07_03|monster]] attacks our village and drags people away!\"",
+          "zh": "很快，他们来到附近一座土强国村庄，太阳还没落山，家家户户就已把木窗钉得严严实实。一位老村长认出安昂额头的箭头纹身，急忙迎上前深深鞠躬：“神通大人！您来得太及时了！自从森林被烧毁后，每天夜里都有一只暴怒的[[w:ep07_03|怪物]]闯进村子，把村民一个个抓走！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "\"A monster?!\" Sokka grabbed his boomerang nervously. \"Not just any beast,\" the elder whispered. \"It is Hei Bai—the guardian [[w:ep07_06|spirit]] of the forest! Because its home was destroyed, it has turned dark and furious. [[v:vl_07_02|The Avatar is the [[w:ep07_02|bridge]] between our world and the Spirit World.]] Only you can calm it down!\" Aang swallowed hard—nobody had ever taught him how to talk to spirits!",
+          "zh": "“怪物？！”索卡紧张地抓紧回旋镖。“不止是野兽，”老村长压低声音，“那是守护森林的[[w:ep07_06|神灵]]——黑百灵！因为家园被毁，它变得黑暗而狂暴。[[v:vl_07_02|神通是人界与灵界之间的[[w:ep07_02|桥梁]]。]]只有您能安抚它的怒火！”安昂紧张地咽了口唾沫——可从来没人教过他怎么跟神灵打交道呀！",
+          "voiceLineRefs": [
+            "vl_07_02"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNum": 3,
+      "nightGroup": 1,
+      "titleZh": "第三幕 · 黑百灵夜袭与索卡被抓",
+      "titleEn": "Scene 3 · Hei Bai Strikes at Night!",
+      "paragraphs": [
+        {
+          "en": "That evening, Aang stood bravely alone in the quiet moonlit square while Katara and Sokka watched from a porch. Suddenly, the ground shook! Out of the shadows lumbered a towering black-and-white beast with six glowing eyes and razor-sharp claws—Hei Bai! Aang held up his hands peacefully. \"Wait! I'm the Avatar! Let's talk!\"",
+          "zh": "当晚，月色清冷，安昂独自勇敢地站在村口广场，卡塔拉和索卡躲在屋檐下紧张观望。突然，大地剧烈震动！一只身躯庞大的黑白巨兽从阴影中迈步走出，六只眼睛发着幽光，利爪寒光闪闪——正是黑百灵！安昂连忙摊开双手示好：“等等！我是降世神通！咱们好好聊聊！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Hei Bai roared—a blast of pure sonic energy that sent Aang tumbling backward! Seeing Aang in trouble, Sokka leaped heroically off the porch waving his boomerang. \"Leave him alone, you overgrown panda!\" In a flash, Hei Bai snatched Sokka tightly in its massive paw and vanished back into the burned trees! Aang sprinted straight after them into the darkness to [[w:ep07_04|rescue]] his friend—and suddenly passed through an invisible shimmering wall!",
+          "zh": "黑百灵仰天咆哮，一道声波震得安昂连连翻滚！见安昂遇险，索卡挥着回旋镖英勇地从屋檐跳下：“放开他，你这只长胖的大熊猫！”电光石火间，黑百灵巨爪一捞，一把抓起索卡转身冲进了焦黑的树林！安昂拼命追进夜色中想去[[w:ep07_04|营救]]朋友——跑着跑着，他突然穿过了一道看不见的闪光水幕！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 4,
+      "nightGroup": 2,
+      "titleZh": "第四幕 · 误入灵界，谁也看不见安昂",
+      "titleEn": "Scene 4 · Trapped in the Spirit World",
+      "paragraphs": [
+        {
+          "en": "When Aang raced back into the village at dawn, everything looked strangely pale blue and glowing. Katara was crying beside Appa, worrying that both Sokka and Aang were gone. \"Katara! I'm right here!\" Aang shouted, waving right in front of her nose—but his hand passed straight through her shoulder like smoke! Katara couldn't see or hear him at all!",
+          "zh": "天亮时安昂跑回村子，却发现眼前的一切都泛着诡异的淡蓝微光。卡塔拉正靠在阿帕身旁伤心落泪，以为索卡和安昂全都失踪了。“卡塔拉！我就在这儿呀！”安昂冲过去在她眼前拼命挥手——可他的手竟然像青烟一样直接穿过了卡塔拉的肩膀！卡塔拉根本看不见也听不到他！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Aang had accidentally crossed over into the mysterious Spirit World—and he couldn't even airbend there! Just as he felt completely lost, a magnificent, glowing red dragon swooped down from the misty sky! It was Fang, Avatar Roku's loyal spirit dragon! Sensing Aang needed guidance, Fang lowered his long scaly neck so Aang could climb aboard, then soared swiftly across the cloudy Spirit sky.",
+          "zh": "安昂竟然误打误撞闯进了神秘的灵界——在这里他甚至连御气术都使不出来！正当他手足无措时，一条威风凛凛、散发着红光的巨龙从雾蒙蒙的天空俯冲而下！那是上一世神通罗库的守护灵龙“范”！巨龙低垂下长长的龙颈示意安昂爬上来，随即腾云驾雾，载着安昂飞向灵界深处。",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 5,
+      "nightGroup": 2,
+      "titleZh": "第五幕 · 巨龙托梦与冬至之约",
+      "titleEn": "Scene 5 · Message of the Winter Solstice",
+      "paragraphs": [
+        {
+          "en": "Fang carried Aang far across the ocean to a jagged volcanic island inside the Fire Nation, landing before a towering crimson pagoda. Inside, a beam of sunlight touched a grand statue of Avatar Roku—and a vision flashed into Aang's mind: on the coming Winter [[w:ep07_07|solstice]], just one day away, the boundary between the human world and Spirit World would grow thin, allowing Aang to speak directly with Avatar Roku before sunset!",
+          "zh": "巨龙范载着安昂飞越重洋，来到火烈国境内一座险峻的火山岛，停在一座高耸的朱红宝塔前。塔内，一束阳光正照在神通罗库的雕像上——一段画面瞬间涌入安昂脑海：就在明天即将到来的[[w:ep07_07|冬至]]日落之时，人界与灵界的界限会变得最薄，安昂必须赶在日落前来到这里，才能与前世神通罗库对话！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Meanwhile, back in the real world, Earth Kingdom soldiers had ambushed Uncle Iroh while he was soaking peacefully in a hot spring, capturing him in heavy chains! Only Iroh's sharp spiritual eyes could actually see Aang's glowing spirit riding Fang overhead! Prince Zuko—forced to choose between chasing the flying Avatar or saving his beloved uncle—turned his rhino straight around without hesitating and charged in to free Uncle Iroh, proving how deeply he cared for his family.",
+          "zh": "与此同时，在现实世界里，正在温泉里悠闲泡澡的艾洛伯伯遭到土强国士兵偷袭，被锁链五花大绑带走！一路上，只有修为深厚的伯伯竟用肉眼看见了天空骑着灵龙飞过的安昂！另一边，祖寇王子面临两难抉择：继续追击神通，还是回头救伯伯？祖寇毫不犹豫掉转巨犀方向冲进敌阵救出伯伯，展露出铁汉柔情的一面。",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 6,
+      "nightGroup": 2,
+      "titleZh": "第六幕 · 一颗小橡果融化黑百灵的怒火",
+      "titleEn": "Scene 6 · The Acorn That Calmed a Spirit",
+      "paragraphs": [
+        {
+          "en": "Guided back to his own body beside the village statue by Fang, Aang gasped awake right in front of an overjoyed Katara! Night fell once more, and the furious Hei Bai returned, smashing wooden roofs as it marched toward the town. This time, Aang didn't run and didn't fight. Stepping calmly into the beast's path, Aang gently touched Hei Bai's forehead—and reached into his sash to pull out the tiny brown [[w:ep07_08|acorn]].",
+          "zh": "在灵龙范的指引下，安昂顺利回到村口雕像旁自己的身体里，猛地苏醒在喜极而泣的卡塔拉面前！夜幕再次降临，暴怒的黑百灵又迈步冲进村庄。这一次，安昂既没有逃跑，也没有动手，而是平静地走到巨兽面前，轻轻伸手抚摸黑百灵的额头——然后从腰带里掏出那颗小小的棕色[[w:ep07_08|小橡果]]。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "\"I know your forest was burned,\" Aang whispered softly, holding the little seed up in the moonlight. \"I'm sorry. But look—the forest isn't gone forever. It will [[w:ep07_05|grow back]].\" Staring at the tiny acorn, Hei Bai's six glowing eyes softened. In a swirl of gentle white light, the terrifying monster shrank down into a peaceful, fuzzy giant panda! Munching happily on the acorn, Hei Bai padded back into the bamboo grove—and from the shimmering mist walked Sokka and every single missing villager, completely unharmed! Sokka groaned, \"Whew, I really need a bathroom!\" As the village cheered, Aang climbed back onto Appa: \"No time to rest—we have to reach Avatar Roku's island before sunset tomorrow!\"",
+          "zh": "“我知道你的森林被烧毁了，”安昂在月光下轻声说，举起掌心的小种子，“我很抱歉。但你看——森林并没有永远消失，它还会[[w:ep07_05|重新长出来]]的。”凝视着那颗小小的橡果，黑百灵六只凶狠的眼睛渐渐柔和下来。一阵圣洁的白光闪过，可怕的怪物竟变回了一只温顺毛茸茸的大熊猫！它开心嚼着橡果慢悠悠踱回竹林——紧接着，一道微光闪过，索卡和所有失踪的村民完好无损地走了出来！索卡捂着肚子喊：“天哪，我快憋死了，厕所在哪儿！”在全村人的欢呼声中，安昂急忙爬上阿帕：“来不及休息了——明天日落前，我们必须赶到罗库神通的火山岛！”",
+          "voiceLineRefs": []
+        }
+      ]
+    }
+  ],
+  "parentChats": [
+    "黑百灵那么凶，安昂没有跟它打架，只拿出一颗小小的橡果就让它变回大熊猫，这是为什么？",
+    "祖寇为了救被抓的艾洛伯伯，主动放弃了抓安昂的机会，你觉得祖寇心里其实是一个怎样的人？"
+  ]
+}

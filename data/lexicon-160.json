@@ -1,0 +1,1952 @@
+[
+  {
+    "wordInstanceId": "ep01_01",
+    "lemmaId": "watch out",
+    "episodeNum": 1,
+    "word": "Watch out!",
+    "meaningZh": "小心",
+    "tier": "star_skill",
+    "phonics": [
+      "Watch out!"
+    ]
+  },
+  {
+    "wordInstanceId": "ep01_02",
+    "lemmaId": "vanish",
+    "episodeNum": 1,
+    "word": "vanish",
+    "meaningZh": "消失",
+    "tier": "star_skill",
+    "phonics": [
+      "va",
+      "nish"
+    ],
+    "crossEpisodeGroup": [
+      "ep01_02",
+      "ep20_02"
+    ]
+  },
+  {
+    "wordInstanceId": "ep01_03",
+    "lemmaId": "lose hope",
+    "episodeNum": 1,
+    "word": "lose hope",
+    "meaningZh": "失去希望",
+    "tier": "star_skill",
+    "phonics": [
+      "lose",
+      "hope"
+    ]
+  },
+  {
+    "wordInstanceId": "ep01_04",
+    "lemmaId": "alive",
+    "episodeNum": 1,
+    "word": "alive",
+    "meaningZh": "活着的",
+    "tier": "star_skill",
+    "phonics": [
+      "a",
+      "live"
+    ],
+    "crossEpisodeGroup": [
+      "ep01_04",
+      "ep17_06"
+    ]
+  },
+  {
+    "wordInstanceId": "ep01_05",
+    "lemmaId": "chore",
+    "episodeNum": 1,
+    "word": "chore",
+    "meaningZh": "家务活",
+    "tier": "star_skill",
+    "phonics": [
+      "chore"
+    ]
+  },
+  {
+    "wordInstanceId": "ep01_06",
+    "lemmaId": "capture",
+    "episodeNum": 1,
+    "word": "capture",
+    "meaningZh": "抓捕",
+    "tier": "star_skill",
+    "phonics": [
+      "cap",
+      "ture"
+    ]
+  },
+  {
+    "wordInstanceId": "ep01_07",
+    "lemmaId": "iceberg",
+    "episodeNum": 1,
+    "word": "iceberg",
+    "meaningZh": "冰山",
+    "tier": "diamond_item",
+    "phonics": [
+      "ice",
+      "berg"
+    ]
+  },
+  {
+    "wordInstanceId": "ep01_08",
+    "lemmaId": "waterbending",
+    "episodeNum": 1,
+    "word": "waterbending",
+    "meaningZh": "御水术",
+    "tier": "diamond_item",
+    "phonics": [
+      "wa",
+      "ter",
+      "bend",
+      "ing"
+    ]
+  },
+  {
+    "wordInstanceId": "ep02_01",
+    "lemmaId": "protect",
+    "episodeNum": 2,
+    "word": "protect",
+    "meaningZh": "保护",
+    "tier": "star_skill",
+    "phonics": [
+      "pro",
+      "tect"
+    ]
+  },
+  {
+    "wordInstanceId": "ep02_02",
+    "lemmaId": "surrender",
+    "episodeNum": 2,
+    "word": "surrender",
+    "meaningZh": "投降",
+    "tier": "star_skill",
+    "phonics": [
+      "sur",
+      "ren",
+      "der"
+    ]
+  },
+  {
+    "wordInstanceId": "ep02_03",
+    "lemmaId": "promise",
+    "episodeNum": 2,
+    "word": "promise",
+    "meaningZh": "答应/承诺",
+    "tier": "star_skill",
+    "phonics": [
+      "pro",
+      "mise"
+    ]
+  },
+  {
+    "wordInstanceId": "ep02_04",
+    "lemmaId": "escape",
+    "episodeNum": 2,
+    "word": "escape",
+    "meaningZh": "逃脱",
+    "tier": "star_skill",
+    "phonics": [
+      "es",
+      "cape"
+    ]
+  },
+  {
+    "wordInstanceId": "ep02_05",
+    "lemmaId": "defeat",
+    "episodeNum": 2,
+    "word": "defeat",
+    "meaningZh": "打败",
+    "tier": "star_skill",
+    "phonics": [
+      "de",
+      "feat"
+    ]
+  },
+  {
+    "wordInstanceId": "ep02_06",
+    "lemmaId": "honor",
+    "episodeNum": 2,
+    "word": "honor",
+    "meaningZh": "荣誉",
+    "tier": "diamond_item",
+    "phonics": [
+      "ho",
+      "nor"
+    ]
+  },
+  {
+    "wordInstanceId": "ep02_07",
+    "lemmaId": "warship",
+    "episodeNum": 2,
+    "word": "warship",
+    "meaningZh": "战舰",
+    "tier": "diamond_item",
+    "phonics": [
+      "war",
+      "ship"
+    ]
+  },
+  {
+    "wordInstanceId": "ep02_08",
+    "lemmaId": "glider",
+    "episodeNum": 2,
+    "word": "glider",
+    "meaningZh": "滑翔翼",
+    "tier": "diamond_item",
+    "phonics": [
+      "gli",
+      "der"
+    ],
+    "crossEpisodeGroup": [
+      "ep02_08",
+      "ep17_07"
+    ]
+  },
+  {
+    "wordInstanceId": "ep03_01",
+    "lemmaId": "alone",
+    "episodeNum": 3,
+    "word": "alone",
+    "meaningZh": "孤单的",
+    "tier": "star_skill",
+    "phonics": [
+      "a",
+      "lone"
+    ]
+  },
+  {
+    "wordInstanceId": "ep03_02",
+    "lemmaId": "believe",
+    "episodeNum": 3,
+    "word": "believe",
+    "meaningZh": "相信",
+    "tier": "star_skill",
+    "phonics": [
+      "be",
+      "lieve"
+    ]
+  },
+  {
+    "wordInstanceId": "ep03_03",
+    "lemmaId": "calm down",
+    "episodeNum": 3,
+    "word": "calm down",
+    "meaningZh": "冷静下来",
+    "tier": "star_skill",
+    "phonics": [
+      "calm",
+      "down"
+    ]
+  },
+  {
+    "wordInstanceId": "ep03_04",
+    "lemmaId": "brave",
+    "episodeNum": 3,
+    "word": "brave",
+    "meaningZh": "勇敢的",
+    "tier": "star_skill",
+    "phonics": [
+      "brave"
+    ]
+  },
+  {
+    "wordInstanceId": "ep03_05",
+    "lemmaId": "family",
+    "episodeNum": 3,
+    "word": "family",
+    "meaningZh": "家人",
+    "tier": "star_skill",
+    "phonics": [
+      "fa",
+      "mi",
+      "ly"
+    ]
+  },
+  {
+    "wordInstanceId": "ep03_06",
+    "lemmaId": "avatar state",
+    "episodeNum": 3,
+    "word": "Avatar State",
+    "meaningZh": "神通状态",
+    "tier": "diamond_item",
+    "phonics": [
+      "A",
+      "va",
+      "tar",
+      "State"
+    ]
+  },
+  {
+    "wordInstanceId": "ep03_07",
+    "lemmaId": "lemur",
+    "episodeNum": 3,
+    "word": "lemur",
+    "meaningZh": "飞天狐猴",
+    "tier": "diamond_item",
+    "phonics": [
+      "le",
+      "mur"
+    ]
+  },
+  {
+    "wordInstanceId": "ep03_08",
+    "lemmaId": "agni kai",
+    "episodeNum": 3,
+    "word": "Agni Kai",
+    "meaningZh": "烈火决斗",
+    "tier": "diamond_item",
+    "phonics": [
+      "Ag",
+      "ni",
+      "Kai"
+    ]
+  },
+  {
+    "wordInstanceId": "ep04_01",
+    "lemmaId": "warrior",
+    "episodeNum": 4,
+    "word": "warrior",
+    "meaningZh": "勇士",
+    "tier": "star_skill",
+    "phonics": [
+      "war",
+      "ri",
+      "or"
+    ]
+  },
+  {
+    "wordInstanceId": "ep04_02",
+    "lemmaId": "proud",
+    "episodeNum": 4,
+    "word": "proud",
+    "meaningZh": "骄傲的",
+    "tier": "star_skill",
+    "phonics": [
+      "proud"
+    ]
+  },
+  {
+    "wordInstanceId": "ep04_03",
+    "lemmaId": "show off",
+    "episodeNum": 4,
+    "word": "show off",
+    "meaningZh": "炫耀",
+    "tier": "star_skill",
+    "phonics": [
+      "show",
+      "off"
+    ]
+  },
+  {
+    "wordInstanceId": "ep04_04",
+    "lemmaId": "respect",
+    "episodeNum": 4,
+    "word": "respect",
+    "meaningZh": "尊重",
+    "tier": "star_skill",
+    "phonics": [
+      "re",
+      "spect"
+    ],
+    "crossEpisodeGroup": [
+      "ep04_04",
+      "ep18_05"
+    ]
+  },
+  {
+    "wordInstanceId": "ep04_05",
+    "lemmaId": "defend",
+    "episodeNum": 4,
+    "word": "defend",
+    "meaningZh": "保卫",
+    "tier": "star_skill",
+    "phonics": [
+      "de",
+      "fend"
+    ]
+  },
+  {
+    "wordInstanceId": "ep04_06",
+    "lemmaId": "apologize",
+    "episodeNum": 4,
+    "word": "apologize",
+    "meaningZh": "道歉",
+    "tier": "star_skill",
+    "phonics": [
+      "a",
+      "po",
+      "lo",
+      "gize"
+    ]
+  },
+  {
+    "wordInstanceId": "ep04_07",
+    "lemmaId": "fan",
+    "episodeNum": 4,
+    "word": "fan",
+    "meaningZh": "铁扇武器",
+    "tier": "diamond_item",
+    "phonics": [
+      "fan"
+    ]
+  },
+  {
+    "wordInstanceId": "ep04_08",
+    "lemmaId": "giant",
+    "episodeNum": 4,
+    "word": "giant",
+    "meaningZh": "巨大的",
+    "tier": "diamond_item",
+    "phonics": [
+      "gi",
+      "ant"
+    ]
+  },
+  {
+    "wordInstanceId": "ep05_01",
+    "lemmaId": "delivery",
+    "episodeNum": 5,
+    "word": "delivery",
+    "meaningZh": "运送/快递",
+    "tier": "star_skill",
+    "phonics": [
+      "de",
+      "li",
+      "ve",
+      "ry"
+    ]
+  },
+  {
+    "wordInstanceId": "ep05_02",
+    "lemmaId": "challenge",
+    "episodeNum": 5,
+    "word": "challenge",
+    "meaningZh": "挑战",
+    "tier": "star_skill",
+    "phonics": [
+      "chal",
+      "lenge"
+    ]
+  },
+  {
+    "wordInstanceId": "ep05_03",
+    "lemmaId": "riddle",
+    "episodeNum": 5,
+    "word": "riddle",
+    "meaningZh": "谜语",
+    "tier": "star_skill",
+    "phonics": [
+      "rid",
+      "dle"
+    ]
+  },
+  {
+    "wordInstanceId": "ep05_04",
+    "lemmaId": "clever",
+    "episodeNum": 5,
+    "word": "clever",
+    "meaningZh": "聪明的",
+    "tier": "star_skill",
+    "phonics": [
+      "cle",
+      "ver"
+    ]
+  },
+  {
+    "wordInstanceId": "ep05_05",
+    "lemmaId": "genius",
+    "episodeNum": 5,
+    "word": "genius",
+    "meaningZh": "天才",
+    "tier": "star_skill",
+    "phonics": [
+      "ge",
+      "nius"
+    ]
+  },
+  {
+    "wordInstanceId": "ep05_06",
+    "lemmaId": "possibility",
+    "episodeNum": 5,
+    "word": "possibility",
+    "meaningZh": "可能性",
+    "tier": "star_skill",
+    "phonics": [
+      "pos",
+      "si",
+      "bi",
+      "li",
+      "ty"
+    ]
+  },
+  {
+    "wordInstanceId": "ep05_07",
+    "lemmaId": "crystal",
+    "episodeNum": 5,
+    "word": "crystal",
+    "meaningZh": "水晶",
+    "tier": "diamond_item",
+    "phonics": [
+      "crys",
+      "tal"
+    ]
+  },
+  {
+    "wordInstanceId": "ep05_08",
+    "lemmaId": "cabbage",
+    "episodeNum": 5,
+    "word": "cabbage",
+    "meaningZh": "卷心菜",
+    "tier": "diamond_item",
+    "phonics": [
+      "cab",
+      "bage"
+    ]
+  },
+  {
+    "wordInstanceId": "ep06_01",
+    "lemmaId": "prisoner",
+    "episodeNum": 6,
+    "word": "prisoner",
+    "meaningZh": "囚犯",
+    "tier": "star_skill",
+    "phonics": [
+      "pri",
+      "son",
+      "er"
+    ]
+  },
+  {
+    "wordInstanceId": "ep06_02",
+    "lemmaId": "arrest",
+    "episodeNum": 6,
+    "word": "arrest",
+    "meaningZh": "逮捕/抓走",
+    "tier": "star_skill",
+    "phonics": [
+      "ar",
+      "rest"
+    ]
+  },
+  {
+    "wordInstanceId": "ep06_03",
+    "lemmaId": "metal",
+    "episodeNum": 6,
+    "word": "metal",
+    "meaningZh": "金属",
+    "tier": "star_skill",
+    "phonics": [
+      "me",
+      "tal"
+    ]
+  },
+  {
+    "wordInstanceId": "ep06_04",
+    "lemmaId": "fight back",
+    "episodeNum": 6,
+    "word": "fight back",
+    "meaningZh": "勇敢反抗",
+    "tier": "star_skill",
+    "phonics": [
+      "fight",
+      "back"
+    ]
+  },
+  {
+    "wordInstanceId": "ep06_05",
+    "lemmaId": "give up",
+    "episodeNum": 6,
+    "word": "give up",
+    "meaningZh": "放弃",
+    "tier": "star_skill",
+    "phonics": [
+      "give",
+      "up"
+    ]
+  },
+  {
+    "wordInstanceId": "ep06_06",
+    "lemmaId": "forbidden",
+    "episodeNum": 6,
+    "word": "forbidden",
+    "meaningZh": "被禁止的",
+    "tier": "star_skill",
+    "phonics": [
+      "for",
+      "bid",
+      "den"
+    ]
+  },
+  {
+    "wordInstanceId": "ep06_07",
+    "lemmaId": "coal",
+    "episodeNum": 6,
+    "word": "coal",
+    "meaningZh": "煤炭",
+    "tier": "diamond_item",
+    "phonics": [
+      "coal"
+    ]
+  },
+  {
+    "wordInstanceId": "ep06_08",
+    "lemmaId": "mine",
+    "episodeNum": 6,
+    "word": "mine",
+    "meaningZh": "矿井",
+    "tier": "diamond_item",
+    "phonics": [
+      "mine"
+    ]
+  },
+  {
+    "wordInstanceId": "ep07_01",
+    "lemmaId": "forest",
+    "episodeNum": 7,
+    "word": "forest",
+    "meaningZh": "森林",
+    "tier": "star_skill",
+    "phonics": [
+      "fo",
+      "rest"
+    ]
+  },
+  {
+    "wordInstanceId": "ep07_02",
+    "lemmaId": "bridge",
+    "episodeNum": 7,
+    "word": "bridge",
+    "meaningZh": "桥梁",
+    "tier": "star_skill",
+    "phonics": [
+      "bridge"
+    ]
+  },
+  {
+    "wordInstanceId": "ep07_03",
+    "lemmaId": "monster",
+    "episodeNum": 7,
+    "word": "monster",
+    "meaningZh": "怪物",
+    "tier": "star_skill",
+    "phonics": [
+      "mon",
+      "ster"
+    ]
+  },
+  {
+    "wordInstanceId": "ep07_04",
+    "lemmaId": "rescue",
+    "episodeNum": 7,
+    "word": "rescue",
+    "meaningZh": "营救",
+    "tier": "star_skill",
+    "phonics": [
+      "res",
+      "cue"
+    ]
+  },
+  {
+    "wordInstanceId": "ep07_05",
+    "lemmaId": "grow back",
+    "episodeNum": 7,
+    "word": "grow back",
+    "meaningZh": "重新长出来",
+    "tier": "star_skill",
+    "phonics": [
+      "grow",
+      "back"
+    ]
+  },
+  {
+    "wordInstanceId": "ep07_06",
+    "lemmaId": "spirit",
+    "episodeNum": 7,
+    "word": "spirit",
+    "meaningZh": "神灵/灵体",
+    "tier": "diamond_item",
+    "phonics": [
+      "spi",
+      "rit"
+    ]
+  },
+  {
+    "wordInstanceId": "ep07_07",
+    "lemmaId": "solstice",
+    "episodeNum": 7,
+    "word": "solstice",
+    "meaningZh": "冬至",
+    "tier": "diamond_item",
+    "phonics": [
+      "sol",
+      "stice"
+    ]
+  },
+  {
+    "wordInstanceId": "ep07_08",
+    "lemmaId": "acorn",
+    "episodeNum": 7,
+    "word": "acorn",
+    "meaningZh": "小橡果",
+    "tier": "diamond_item",
+    "phonics": [
+      "a",
+      "corn"
+    ]
+  },
+  {
+    "wordInstanceId": "ep08_01",
+    "lemmaId": "sunset",
+    "episodeNum": 8,
+    "word": "sunset",
+    "meaningZh": "日落",
+    "tier": "star_skill",
+    "phonics": [
+      "sun",
+      "set"
+    ]
+  },
+  {
+    "wordInstanceId": "ep08_02",
+    "lemmaId": "warn",
+    "episodeNum": 8,
+    "word": "warn",
+    "meaningZh": "警告/提醒",
+    "tier": "star_skill",
+    "phonics": [
+      "warn"
+    ]
+  },
+  {
+    "wordInstanceId": "ep08_03",
+    "lemmaId": "temple",
+    "episodeNum": 8,
+    "word": "temple",
+    "meaningZh": "神庙",
+    "tier": "star_skill",
+    "phonics": [
+      "tem",
+      "ple"
+    ]
+  },
+  {
+    "wordInstanceId": "ep08_04",
+    "lemmaId": "arrive",
+    "episodeNum": 8,
+    "word": "arrive",
+    "meaningZh": "到达",
+    "tier": "star_skill",
+    "phonics": [
+      "ar",
+      "rive"
+    ]
+  },
+  {
+    "wordInstanceId": "ep08_05",
+    "lemmaId": "master",
+    "episodeNum": 8,
+    "word": "master",
+    "meaningZh": "掌握/精通",
+    "tier": "star_skill",
+    "phonics": [
+      "mas",
+      "ter"
+    ]
+  },
+  {
+    "wordInstanceId": "ep08_06",
+    "lemmaId": "comet",
+    "episodeNum": 8,
+    "word": "comet",
+    "meaningZh": "彗星",
+    "tier": "diamond_item",
+    "phonics": [
+      "co",
+      "met"
+    ]
+  },
+  {
+    "wordInstanceId": "ep08_07",
+    "lemmaId": "sage",
+    "episodeNum": 8,
+    "word": "sage",
+    "meaningZh": "火之贤者",
+    "tier": "diamond_item",
+    "phonics": [
+      "sage"
+    ]
+  },
+  {
+    "wordInstanceId": "ep08_08",
+    "lemmaId": "sanctuary",
+    "episodeNum": 8,
+    "word": "sanctuary",
+    "meaningZh": "秘密圣殿",
+    "tier": "diamond_item",
+    "phonics": [
+      "sanc",
+      "tu",
+      "a",
+      "ry"
+    ]
+  },
+  {
+    "wordInstanceId": "ep09_01",
+    "lemmaId": "steal",
+    "episodeNum": 9,
+    "word": "steal",
+    "meaningZh": "偷窃",
+    "tier": "star_skill",
+    "phonics": [
+      "steal"
+    ]
+  },
+  {
+    "wordInstanceId": "ep09_02",
+    "lemmaId": "jealous",
+    "episodeNum": 9,
+    "word": "jealous",
+    "meaningZh": "嫉妒的",
+    "tier": "star_skill",
+    "phonics": [
+      "jea",
+      "lous"
+    ]
+  },
+  {
+    "wordInstanceId": "ep09_03",
+    "lemmaId": "frustrated",
+    "episodeNum": 9,
+    "word": "frustrated",
+    "meaningZh": "挫败/沮丧的",
+    "tier": "star_skill",
+    "phonics": [
+      "frus",
+      "tra",
+      "ted"
+    ]
+  },
+  {
+    "wordInstanceId": "ep09_04",
+    "lemmaId": "deal",
+    "episodeNum": 9,
+    "word": "deal",
+    "meaningZh": "交易",
+    "tier": "star_skill",
+    "phonics": [
+      "deal"
+    ]
+  },
+  {
+    "wordInstanceId": "ep09_05",
+    "lemmaId": "natural",
+    "episodeNum": 9,
+    "word": "natural",
+    "meaningZh": "有天赋的人",
+    "tier": "star_skill",
+    "phonics": [
+      "na",
+      "tu",
+      "ral"
+    ]
+  },
+  {
+    "wordInstanceId": "ep09_06",
+    "lemmaId": "scroll",
+    "episodeNum": 9,
+    "word": "scroll",
+    "meaningZh": "功夫卷轴",
+    "tier": "diamond_item",
+    "phonics": [
+      "scroll"
+    ]
+  },
+  {
+    "wordInstanceId": "ep09_07",
+    "lemmaId": "pirate",
+    "episodeNum": 9,
+    "word": "pirate",
+    "meaningZh": "海盗",
+    "tier": "diamond_item",
+    "phonics": [
+      "pi",
+      "rate"
+    ]
+  },
+  {
+    "wordInstanceId": "ep09_08",
+    "lemmaId": "whip",
+    "episodeNum": 9,
+    "word": "whip",
+    "meaningZh": "鞭子/水鞭",
+    "tier": "diamond_item",
+    "phonics": [
+      "whip"
+    ]
+  },
+  {
+    "wordInstanceId": "ep10_01",
+    "lemmaId": "freedom",
+    "episodeNum": 10,
+    "word": "freedom",
+    "meaningZh": "自由",
+    "tier": "star_skill",
+    "phonics": [
+      "free",
+      "dom"
+    ]
+  },
+  {
+    "wordInstanceId": "ep10_02",
+    "lemmaId": "suspicious",
+    "episodeNum": 10,
+    "word": "suspicious",
+    "meaningZh": "起疑心的",
+    "tier": "star_skill",
+    "phonics": [
+      "sus",
+      "pi",
+      "cious"
+    ]
+  },
+  {
+    "wordInstanceId": "ep10_03",
+    "lemmaId": "flood",
+    "episodeNum": 10,
+    "word": "flood",
+    "meaningZh": "洪水/淹没",
+    "tier": "star_skill",
+    "phonics": [
+      "flood"
+    ]
+  },
+  {
+    "wordInstanceId": "ep10_04",
+    "lemmaId": "innocent",
+    "episodeNum": 10,
+    "word": "innocent",
+    "meaningZh": "无辜的",
+    "tier": "star_skill",
+    "phonics": [
+      "in",
+      "no",
+      "cent"
+    ]
+  },
+  {
+    "wordInstanceId": "ep10_05",
+    "lemmaId": "instinct",
+    "episodeNum": 10,
+    "word": "instinct",
+    "meaningZh": "直觉",
+    "tier": "star_skill",
+    "phonics": [
+      "in",
+      "stinct"
+    ]
+  },
+  {
+    "wordInstanceId": "ep10_06",
+    "lemmaId": "trap",
+    "episodeNum": 10,
+    "word": "trap",
+    "meaningZh": "陷阱/困住",
+    "tier": "star_skill",
+    "phonics": [
+      "trap"
+    ]
+  },
+  {
+    "wordInstanceId": "ep10_07",
+    "lemmaId": "village",
+    "episodeNum": 10,
+    "word": "village",
+    "meaningZh": "村庄",
+    "tier": "star_skill",
+    "phonics": [
+      "vil",
+      "lage"
+    ]
+  },
+  {
+    "wordInstanceId": "ep10_08",
+    "lemmaId": "dam",
+    "episodeNum": 10,
+    "word": "dam",
+    "meaningZh": "水坝",
+    "tier": "diamond_item",
+    "phonics": [
+      "dam"
+    ]
+  },
+  {
+    "wordInstanceId": "ep11_01",
+    "lemmaId": "guide",
+    "episodeNum": 11,
+    "word": "guide",
+    "meaningZh": "向导",
+    "tier": "star_skill",
+    "phonics": [
+      "guide"
+    ]
+  },
+  {
+    "wordInstanceId": "ep11_02",
+    "lemmaId": "neat",
+    "episodeNum": 11,
+    "word": "neat",
+    "meaningZh": "整洁的",
+    "tier": "star_skill",
+    "phonics": [
+      "neat"
+    ]
+  },
+  {
+    "wordInstanceId": "ep11_03",
+    "lemmaId": "sloppy",
+    "episodeNum": 11,
+    "word": "sloppy",
+    "meaningZh": "邋遢的",
+    "tier": "star_skill",
+    "phonics": [
+      "slop",
+      "py"
+    ]
+  },
+  {
+    "wordInstanceId": "ep11_04",
+    "lemmaId": "forgive",
+    "episodeNum": 11,
+    "word": "forgive",
+    "meaningZh": "原谅",
+    "tier": "star_skill",
+    "phonics": [
+      "for",
+      "give"
+    ]
+  },
+  {
+    "wordInstanceId": "ep11_05",
+    "lemmaId": "past",
+    "episodeNum": 11,
+    "word": "past",
+    "meaningZh": "过去",
+    "tier": "star_skill",
+    "phonics": [
+      "past"
+    ]
+  },
+  {
+    "wordInstanceId": "ep11_06",
+    "lemmaId": "canyon",
+    "episodeNum": 11,
+    "word": "canyon",
+    "meaningZh": "大峡谷",
+    "tier": "diamond_item",
+    "phonics": [
+      "can",
+      "yon"
+    ]
+  },
+  {
+    "wordInstanceId": "ep11_07",
+    "lemmaId": "tribe",
+    "episodeNum": 11,
+    "word": "tribe",
+    "meaningZh": "部落",
+    "tier": "diamond_item",
+    "phonics": [
+      "tribe"
+    ]
+  },
+  {
+    "wordInstanceId": "ep11_08",
+    "lemmaId": "grudge",
+    "episodeNum": 11,
+    "word": "grudge",
+    "meaningZh": "怨恨",
+    "tier": "diamond_item",
+    "phonics": [
+      "grudge"
+    ]
+  },
+  {
+    "wordInstanceId": "ep12_01",
+    "lemmaId": "storm",
+    "episodeNum": 12,
+    "word": "storm",
+    "meaningZh": "暴风雨",
+    "tier": "star_skill",
+    "phonics": [
+      "storm"
+    ]
+  },
+  {
+    "wordInstanceId": "ep12_02",
+    "lemmaId": "scar",
+    "episodeNum": 12,
+    "word": "scar",
+    "meaningZh": "伤疤",
+    "tier": "star_skill",
+    "phonics": [
+      "scar"
+    ]
+  },
+  {
+    "wordInstanceId": "ep12_03",
+    "lemmaId": "guilty",
+    "episodeNum": 12,
+    "word": "guilty",
+    "meaningZh": "内疚的",
+    "tier": "star_skill",
+    "phonics": [
+      "guil",
+      "ty"
+    ]
+  },
+  {
+    "wordInstanceId": "ep12_04",
+    "lemmaId": "run away",
+    "episodeNum": 12,
+    "word": "run away",
+    "meaningZh": "逃跑",
+    "tier": "star_skill",
+    "phonics": [
+      "run",
+      "a",
+      "way"
+    ]
+  },
+  {
+    "wordInstanceId": "ep12_05",
+    "lemmaId": "safety",
+    "episodeNum": 12,
+    "word": "safety",
+    "meaningZh": "安全",
+    "tier": "star_skill",
+    "phonics": [
+      "safe",
+      "ty"
+    ]
+  },
+  {
+    "wordInstanceId": "ep12_06",
+    "lemmaId": "crew",
+    "episodeNum": 12,
+    "word": "crew",
+    "meaningZh": "船员",
+    "tier": "star_skill",
+    "phonics": [
+      "crew"
+    ]
+  },
+  {
+    "wordInstanceId": "ep12_07",
+    "lemmaId": "blame",
+    "episodeNum": 12,
+    "word": "blame",
+    "meaningZh": "责怪",
+    "tier": "star_skill",
+    "phonics": [
+      "blame"
+    ]
+  },
+  {
+    "wordInstanceId": "ep12_08",
+    "lemmaId": "banish",
+    "episodeNum": 12,
+    "word": "banish",
+    "meaningZh": "放逐/赶走",
+    "tier": "diamond_item",
+    "phonics": [
+      "ba",
+      "nish"
+    ]
+  },
+  {
+    "wordInstanceId": "ep13_01",
+    "lemmaId": "fever",
+    "episodeNum": 13,
+    "word": "fever",
+    "meaningZh": "发烧",
+    "tier": "star_skill",
+    "phonics": [
+      "fe",
+      "ver"
+    ]
+  },
+  {
+    "wordInstanceId": "ep13_02",
+    "lemmaId": "cure",
+    "episodeNum": 13,
+    "word": "cure",
+    "meaningZh": "治愈/解药",
+    "tier": "star_skill",
+    "phonics": [
+      "cure"
+    ]
+  },
+  {
+    "wordInstanceId": "ep13_03",
+    "lemmaId": "mask",
+    "episodeNum": 13,
+    "word": "mask",
+    "meaningZh": "面具",
+    "tier": "star_skill",
+    "phonics": [
+      "mask"
+    ]
+  },
+  {
+    "wordInstanceId": "ep13_04",
+    "lemmaId": "sneak",
+    "episodeNum": 13,
+    "word": "sneak",
+    "meaningZh": "偷偷潜入",
+    "tier": "star_skill",
+    "phonics": [
+      "sneak"
+    ]
+  },
+  {
+    "wordInstanceId": "ep13_05",
+    "lemmaId": "enemy",
+    "episodeNum": 13,
+    "word": "enemy",
+    "meaningZh": "敌人",
+    "tier": "star_skill",
+    "phonics": [
+      "e",
+      "ne",
+      "my"
+    ]
+  },
+  {
+    "wordInstanceId": "ep13_06",
+    "lemmaId": "friend",
+    "episodeNum": 13,
+    "word": "friend",
+    "meaningZh": "朋友",
+    "tier": "star_skill",
+    "phonics": [
+      "friend"
+    ]
+  },
+  {
+    "wordInstanceId": "ep13_07",
+    "lemmaId": "archer",
+    "episodeNum": 13,
+    "word": "archer",
+    "meaningZh": "弓箭手",
+    "tier": "diamond_item",
+    "phonics": [
+      "ar",
+      "cher"
+    ]
+  },
+  {
+    "wordInstanceId": "ep13_08",
+    "lemmaId": "fortress",
+    "episodeNum": 13,
+    "word": "fortress",
+    "meaningZh": "要塞/堡垒",
+    "tier": "diamond_item",
+    "phonics": [
+      "for",
+      "tress"
+    ]
+  },
+  {
+    "wordInstanceId": "ep14_01",
+    "lemmaId": "predict",
+    "episodeNum": 14,
+    "word": "predict",
+    "meaningZh": "预测",
+    "tier": "star_skill",
+    "phonics": [
+      "pre",
+      "dict"
+    ]
+  },
+  {
+    "wordInstanceId": "ep14_02",
+    "lemmaId": "volcano",
+    "episodeNum": 14,
+    "word": "volcano",
+    "meaningZh": "火山",
+    "tier": "star_skill",
+    "phonics": [
+      "vol",
+      "ca",
+      "no"
+    ]
+  },
+  {
+    "wordInstanceId": "ep14_03",
+    "lemmaId": "cloud",
+    "episodeNum": 14,
+    "word": "cloud",
+    "meaningZh": "云朵",
+    "tier": "star_skill",
+    "phonics": [
+      "cloud"
+    ]
+  },
+  {
+    "wordInstanceId": "ep14_04",
+    "lemmaId": "science",
+    "episodeNum": 14,
+    "word": "science",
+    "meaningZh": "科学",
+    "tier": "star_skill",
+    "phonics": [
+      "sci",
+      "ence"
+    ]
+  },
+  {
+    "wordInstanceId": "ep14_05",
+    "lemmaId": "shape",
+    "episodeNum": 14,
+    "word": "shape",
+    "meaningZh": "塑造/决定",
+    "tier": "star_skill",
+    "phonics": [
+      "shape"
+    ]
+  },
+  {
+    "wordInstanceId": "ep14_06",
+    "lemmaId": "fortuneteller",
+    "episodeNum": 14,
+    "word": "fortuneteller",
+    "meaningZh": "预言家",
+    "tier": "diamond_item",
+    "phonics": [
+      "for",
+      "tune",
+      "tel",
+      "ler"
+    ]
+  },
+  {
+    "wordInstanceId": "ep14_07",
+    "lemmaId": "erupt",
+    "episodeNum": 14,
+    "word": "erupt",
+    "meaningZh": "火山喷发",
+    "tier": "diamond_item",
+    "phonics": [
+      "e",
+      "rupt"
+    ]
+  },
+  {
+    "wordInstanceId": "ep14_08",
+    "lemmaId": "lava",
+    "episodeNum": 14,
+    "word": "lava",
+    "meaningZh": "岩浆",
+    "tier": "diamond_item",
+    "phonics": [
+      "la",
+      "va"
+    ]
+  },
+  {
+    "wordInstanceId": "ep15_01",
+    "lemmaId": "hide",
+    "episodeNum": 15,
+    "word": "hide",
+    "meaningZh": "藏起/躲藏",
+    "tier": "star_skill",
+    "phonics": [
+      "hide"
+    ]
+  },
+  {
+    "wordInstanceId": "ep15_02",
+    "lemmaId": "trust",
+    "episodeNum": 15,
+    "word": "trust",
+    "meaningZh": "信任",
+    "tier": "star_skill",
+    "phonics": [
+      "trust"
+    ]
+  },
+  {
+    "wordInstanceId": "ep15_03",
+    "lemmaId": "track",
+    "episodeNum": 15,
+    "word": "track",
+    "meaningZh": "追踪",
+    "tier": "star_skill",
+    "phonics": [
+      "track"
+    ]
+  },
+  {
+    "wordInstanceId": "ep15_04",
+    "lemmaId": "scent",
+    "episodeNum": 15,
+    "word": "scent",
+    "meaningZh": "气味",
+    "tier": "star_skill",
+    "phonics": [
+      "scent"
+    ]
+  },
+  {
+    "wordInstanceId": "ep15_05",
+    "lemmaId": "left out",
+    "episodeNum": 15,
+    "word": "left out",
+    "meaningZh": "被冷落",
+    "tier": "star_skill",
+    "phonics": [
+      "left",
+      "out"
+    ]
+  },
+  {
+    "wordInstanceId": "ep15_06",
+    "lemmaId": "afraid",
+    "episodeNum": 15,
+    "word": "afraid",
+    "meaningZh": "害怕的",
+    "tier": "star_skill",
+    "phonics": [
+      "a",
+      "fraid"
+    ]
+  },
+  {
+    "wordInstanceId": "ep15_07",
+    "lemmaId": "reunite",
+    "episodeNum": 15,
+    "word": "reunite",
+    "meaningZh": "重逢",
+    "tier": "diamond_item",
+    "phonics": [
+      "re",
+      "u",
+      "nite"
+    ]
+  },
+  {
+    "wordInstanceId": "ep15_08",
+    "lemmaId": "paralyze",
+    "episodeNum": 15,
+    "word": "paralyze",
+    "meaningZh": "使麻痹不动",
+    "tier": "diamond_item",
+    "phonics": [
+      "pa",
+      "ra",
+      "lyze"
+    ]
+  },
+  {
+    "wordInstanceId": "ep16_01",
+    "lemmaId": "discipline",
+    "episodeNum": 16,
+    "word": "discipline",
+    "meaningZh": "自律/纪律",
+    "tier": "star_skill",
+    "phonics": [
+      "dis",
+      "ci",
+      "pline"
+    ]
+  },
+  {
+    "wordInstanceId": "ep16_02",
+    "lemmaId": "breath",
+    "episodeNum": 16,
+    "word": "breath",
+    "meaningZh": "呼吸",
+    "tier": "star_skill",
+    "phonics": [
+      "breath"
+    ]
+  },
+  {
+    "wordInstanceId": "ep16_03",
+    "lemmaId": "impatient",
+    "episodeNum": 16,
+    "word": "impatient",
+    "meaningZh": "急躁的",
+    "tier": "star_skill",
+    "phonics": [
+      "im",
+      "pa",
+      "tient"
+    ]
+  },
+  {
+    "wordInstanceId": "ep16_04",
+    "lemmaId": "burn",
+    "episodeNum": 16,
+    "word": "burn",
+    "meaningZh": "烧伤/燃烧",
+    "tier": "star_skill",
+    "phonics": [
+      "burn"
+    ]
+  },
+  {
+    "wordInstanceId": "ep16_05",
+    "lemmaId": "heal",
+    "episodeNum": 16,
+    "word": "heal",
+    "meaningZh": "治愈",
+    "tier": "star_skill",
+    "phonics": [
+      "heal"
+    ]
+  },
+  {
+    "wordInstanceId": "ep16_06",
+    "lemmaId": "destroy",
+    "episodeNum": 16,
+    "word": "destroy",
+    "meaningZh": "毁灭/破坏",
+    "tier": "star_skill",
+    "phonics": [
+      "des",
+      "troy"
+    ]
+  },
+  {
+    "wordInstanceId": "ep16_07",
+    "lemmaId": "control",
+    "episodeNum": 16,
+    "word": "control",
+    "meaningZh": "控制",
+    "tier": "star_skill",
+    "phonics": [
+      "con",
+      "trol"
+    ]
+  },
+  {
+    "wordInstanceId": "ep16_08",
+    "lemmaId": "deserter",
+    "episodeNum": 16,
+    "word": "deserter",
+    "meaningZh": "逃兵",
+    "tier": "diamond_item",
+    "phonics": [
+      "de",
+      "ser",
+      "ter"
+    ]
+  },
+  {
+    "wordInstanceId": "ep17_01",
+    "lemmaId": "invent",
+    "episodeNum": 17,
+    "word": "invent",
+    "meaningZh": "发明",
+    "tier": "star_skill",
+    "phonics": [
+      "in",
+      "vent"
+    ]
+  },
+  {
+    "wordInstanceId": "ep17_02",
+    "lemmaId": "weapon",
+    "episodeNum": 17,
+    "word": "weapon",
+    "meaningZh": "武器",
+    "tier": "star_skill",
+    "phonics": [
+      "wea",
+      "pon"
+    ]
+  },
+  {
+    "wordInstanceId": "ep17_03",
+    "lemmaId": "balloon",
+    "episodeNum": 17,
+    "word": "balloon",
+    "meaningZh": "热气球",
+    "tier": "star_skill",
+    "phonics": [
+      "bal",
+      "loon"
+    ]
+  },
+  {
+    "wordInstanceId": "ep17_04",
+    "lemmaId": "rotten",
+    "episodeNum": 17,
+    "word": "rotten",
+    "meaningZh": "腐烂的/臭的",
+    "tier": "star_skill",
+    "phonics": [
+      "rot",
+      "ten"
+    ]
+  },
+  {
+    "wordInstanceId": "ep17_05",
+    "lemmaId": "adapt",
+    "episodeNum": 17,
+    "word": "adapt",
+    "meaningZh": "适应",
+    "tier": "star_skill",
+    "phonics": [
+      "a",
+      "dapt"
+    ]
+  },
+  {
+    "wordInstanceId": "ep17_06",
+    "lemmaId": "alive",
+    "episodeNum": 17,
+    "word": "alive",
+    "meaningZh": "充满生机的",
+    "tier": "star_skill",
+    "phonics": [
+      "a",
+      "live"
+    ],
+    "crossEpisodeGroup": [
+      "ep01_04",
+      "ep17_06"
+    ]
+  },
+  {
+    "wordInstanceId": "ep17_07",
+    "lemmaId": "glider",
+    "episodeNum": 17,
+    "word": "glider",
+    "meaningZh": "滑翔翼",
+    "tier": "diamond_item",
+    "phonics": [
+      "gli",
+      "der"
+    ],
+    "crossEpisodeGroup": [
+      "ep02_08",
+      "ep17_07"
+    ]
+  },
+  {
+    "wordInstanceId": "ep17_08",
+    "lemmaId": "refugee",
+    "episodeNum": 17,
+    "word": "refugee",
+    "meaningZh": "难民",
+    "tier": "diamond_item",
+    "phonics": [
+      "re",
+      "fu",
+      "gee"
+    ]
+  },
+  {
+    "wordInstanceId": "ep18_01",
+    "lemmaId": "tradition",
+    "episodeNum": 18,
+    "word": "tradition",
+    "meaningZh": "传统",
+    "tier": "star_skill",
+    "phonics": [
+      "tra",
+      "di",
+      "tion"
+    ]
+  },
+  {
+    "wordInstanceId": "ep18_02",
+    "lemmaId": "stubborn",
+    "episodeNum": 18,
+    "word": "stubborn",
+    "meaningZh": "固执的",
+    "tier": "star_skill",
+    "phonics": [
+      "stub",
+      "born"
+    ]
+  },
+  {
+    "wordInstanceId": "ep18_03",
+    "lemmaId": "unfair",
+    "episodeNum": 18,
+    "word": "unfair",
+    "meaningZh": "不公平的",
+    "tier": "star_skill",
+    "phonics": [
+      "un",
+      "fair"
+    ]
+  },
+  {
+    "wordInstanceId": "ep18_04",
+    "lemmaId": "necklace",
+    "episodeNum": 18,
+    "word": "necklace",
+    "meaningZh": "项链",
+    "tier": "star_skill",
+    "phonics": [
+      "neck",
+      "lace"
+    ]
+  },
+  {
+    "wordInstanceId": "ep18_05",
+    "lemmaId": "respect",
+    "episodeNum": 18,
+    "word": "respect",
+    "meaningZh": "尊重",
+    "tier": "star_skill",
+    "phonics": [
+      "re",
+      "spect"
+    ],
+    "crossEpisodeGroup": [
+      "ep04_04",
+      "ep18_05"
+    ]
+  },
+  {
+    "wordInstanceId": "ep18_06",
+    "lemmaId": "knock down",
+    "episodeNum": 18,
+    "word": "knock down",
+    "meaningZh": "打倒/击倒",
+    "tier": "star_skill",
+    "phonics": [
+      "knock",
+      "down"
+    ]
+  },
+  {
+    "wordInstanceId": "ep18_07",
+    "lemmaId": "princess",
+    "episodeNum": 18,
+    "word": "princess",
+    "meaningZh": "公主",
+    "tier": "diamond_item",
+    "phonics": [
+      "prin",
+      "cess"
+    ]
+  },
+  {
+    "wordInstanceId": "ep18_08",
+    "lemmaId": "duel",
+    "episodeNum": 18,
+    "word": "duel",
+    "meaningZh": "决斗",
+    "tier": "diamond_item",
+    "phonics": [
+      "du",
+      "el"
+    ]
+  },
+  {
+    "wordInstanceId": "ep19_01",
+    "lemmaId": "full moon",
+    "episodeNum": 19,
+    "word": "full moon",
+    "meaningZh": "满月",
+    "tier": "star_skill",
+    "phonics": [
+      "full",
+      "moon"
+    ]
+  },
+  {
+    "wordInstanceId": "ep19_02",
+    "lemmaId": "push and pull",
+    "episodeNum": 19,
+    "word": "push and pull",
+    "meaningZh": "推与拉",
+    "tier": "star_skill",
+    "phonics": [
+      "push",
+      "and",
+      "pull"
+    ]
+  },
+  {
+    "wordInstanceId": "ep19_03",
+    "lemmaId": "kidnap",
+    "episodeNum": 19,
+    "word": "kidnap",
+    "meaningZh": "绑架",
+    "tier": "star_skill",
+    "phonics": [
+      "kid",
+      "nap"
+    ]
+  },
+  {
+    "wordInstanceId": "ep19_04",
+    "lemmaId": "meditate",
+    "episodeNum": 19,
+    "word": "meditate",
+    "meaningZh": "冥想/打坐",
+    "tier": "star_skill",
+    "phonics": [
+      "me",
+      "di",
+      "tate"
+    ]
+  },
+  {
+    "wordInstanceId": "ep19_05",
+    "lemmaId": "ocean",
+    "episodeNum": 19,
+    "word": "ocean",
+    "meaningZh": "海洋",
+    "tier": "star_skill",
+    "phonics": [
+      "o",
+      "cean"
+    ]
+  },
+  {
+    "wordInstanceId": "ep19_06",
+    "lemmaId": "siege",
+    "episodeNum": 19,
+    "word": "siege",
+    "meaningZh": "围城战",
+    "tier": "diamond_item",
+    "phonics": [
+      "siege"
+    ]
+  },
+  {
+    "wordInstanceId": "ep19_07",
+    "lemmaId": "fleet",
+    "episodeNum": 19,
+    "word": "fleet",
+    "meaningZh": "战舰舰队",
+    "tier": "diamond_item",
+    "phonics": [
+      "fleet"
+    ]
+  },
+  {
+    "wordInstanceId": "ep19_08",
+    "lemmaId": "oasis",
+    "episodeNum": 19,
+    "word": "oasis",
+    "meaningZh": "灵泉绿洲",
+    "tier": "diamond_item",
+    "phonics": [
+      "o",
+      "a",
+      "sis"
+    ]
+  },
+  {
+    "wordInstanceId": "ep20_01",
+    "lemmaId": "emotion",
+    "episodeNum": 20,
+    "word": "emotion",
+    "meaningZh": "情绪/表情",
+    "tier": "star_skill",
+    "phonics": [
+      "e",
+      "mo",
+      "tion"
+    ]
+  },
+  {
+    "wordInstanceId": "ep20_02",
+    "lemmaId": "vanish",
+    "episodeNum": 20,
+    "word": "vanish",
+    "meaningZh": "消失",
+    "tier": "star_skill",
+    "phonics": [
+      "va",
+      "nish"
+    ],
+    "crossEpisodeGroup": [
+      "ep01_02",
+      "ep20_02"
+    ]
+  },
+  {
+    "wordInstanceId": "ep20_03",
+    "lemmaId": "sacrifice",
+    "episodeNum": 20,
+    "word": "sacrifice",
+    "meaningZh": "牺牲/奉献",
+    "tier": "star_skill",
+    "phonics": [
+      "sa",
+      "cri",
+      "fice"
+    ]
+  },
+  {
+    "wordInstanceId": "ep20_04",
+    "lemmaId": "balance",
+    "episodeNum": 20,
+    "word": "balance",
+    "meaningZh": "平衡",
+    "tier": "star_skill",
+    "phonics": [
+      "ba",
+      "lance"
+    ]
+  },
+  {
+    "wordInstanceId": "ep20_05",
+    "lemmaId": "victory",
+    "episodeNum": 20,
+    "word": "victory",
+    "meaningZh": "胜利",
+    "tier": "star_skill",
+    "phonics": [
+      "vic",
+      "to",
+      "ry"
+    ]
+  },
+  {
+    "wordInstanceId": "ep20_06",
+    "lemmaId": "tide",
+    "episodeNum": 20,
+    "word": "tide",
+    "meaningZh": "潮汐",
+    "tier": "star_skill",
+    "phonics": [
+      "tide"
+    ]
+  },
+  {
+    "wordInstanceId": "ep20_07",
+    "lemmaId": "mortal",
+    "episodeNum": 20,
+    "word": "mortal",
+    "meaningZh": "凡人的",
+    "tier": "diamond_item",
+    "phonics": [
+      "mor",
+      "tal"
+    ]
+  },
+  {
+    "wordInstanceId": "ep20_08",
+    "lemmaId": "merge",
+    "episodeNum": 20,
+    "word": "merge",
+    "meaningZh": "融合",
+    "tier": "diamond_item",
+    "phonics": [
+      "merge"
+    ]
+  }
+]

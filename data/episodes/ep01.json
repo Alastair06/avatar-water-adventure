@@ -1,0 +1,182 @@
+{
+  "episodeId": "ep01",
+  "episodeNum": 1,
+  "volume": 1,
+  "element": "water",
+  "titleZh": "冰山里的男孩",
+  "titleEn": "The Boy in the Iceberg",
+  "wordIds": [
+    "ep01_01",
+    "ep01_02",
+    "ep01_03",
+    "ep01_04",
+    "ep01_05",
+    "ep01_06",
+    "ep01_07",
+    "ep01_08"
+  ],
+  "voiceLineIds": [
+    "vl_01_01",
+    "vl_01_02"
+  ],
+  "gameplay": {
+    "primaryEngine": "runner",
+    "stageTitle": "企鹅滑雪与冰山破冰",
+    "enemyName": "冰崖浪潮与废舰陷阱",
+    "rewardPartner": "aang,katara,sokka",
+    "rewardTitle": "冰山初醒者"
+  },
+  "scenes": [
+    {
+      "sceneNum": 1,
+      "nightGroup": 1,
+      "titleZh": "第一幕 · 冰海上的搞笑捕鱼",
+      "titleEn": "Scene 1 · Fishing on the Icy Sea",
+      "paragraphs": [
+        {
+          "en": "Far away at the very bottom of the world, snow and ice stretched as far as the eye could see. Across the freezing blue ocean, a small wooden canoe glided quietly between towering blocks of ice. In the front stood a fourteen-year-old boy named Sokka, gripping a bone spear tightly. He narrowed his eyes and whispered, \"It's not getting away from me this time. Watch and learn, Katara. This is how you catch a fish!\"",
+          "zh": "在世界最南端的尽头，白雪与坚冰一眼望不到边。冰冷的蔚蓝海面上，一艘小小的木制独木舟正悄悄滑过一座座高耸的冰块。十四岁的哥哥索卡站在船头，双手紧紧攥着一根骨制长矛。他眯起眼睛，压低声音炫耀道：“这次它休想从我手里溜走！卡塔拉，睁大眼睛看好了，这才是真正的捕鱼绝技！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Behind him sat his younger sister, Katara. She wasn't even holding a spear. Instead, she pulled off her warm mittens, took a slow breath, and gently lifted her hands toward the water. Magic began to happen! A shimmering globe of seawater rose straight out of the ocean—and trapped right inside the floating bubble was a plump, wiggly fish! Katara grinned. That was her secret gift: [[w:ep01_08|waterbending]].",
+          "zh": "坐在他身后的妹妹卡塔拉，手里压根儿没拿长矛。只见她脱下暖和的手套，轻轻吸了口气，双手优雅地朝海面一托——神奇的事情发生了！一团晶莹剔透的海水竟然凭空飘了起来，圆滚滚的水球里面还裹着一条肥嘟嘟、活蹦乱跳的大鱼！卡塔拉得意地笑了。这就是她独一无二的天赋：[[w:ep01_08|御水术]]。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "\"Sokka, look!\" Katara whispered excitedly. \"I caught one!\" Sokka didn't even turn around. \"Shhh, Katara! You're going to scare it away—Mmm, I can already smell it cooking!\" He pulled his spear back to strike—and accidentally poked straight into Katara's floating water bubble! POP! The fish plopped safely back into the ocean, and a whole bucket of icy seawater splashed right over Sokka's head!",
+          "zh": "“索卡，快看！”卡塔拉压低声音激动地喊，“我抓到一条！”索卡头也不回：“嘘，卡塔拉！别把我的鱼吓跑了——嗯，我都闻到烤鱼的香味啦！”说着他猛地把长矛往后一蓄力——不偏不倚，正好捅破了卡塔拉头顶飘着的水球！“啪！”大鱼扑通一声逃回大海，整整一大团冰凉的海水全浇在了索卡脑袋上！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 2,
+      "nightGroup": 1,
+      "titleZh": "第二幕 · 惊险撞冰与裂开的冰山",
+      "titleEn": "Scene 2 · Crashing into the Giant Iceberg",
+      "paragraphs": [
+        {
+          "en": "Sokka sputtered, shaking cold water off his nose. \"Why is it that every time you play with magic water, I get soaked?!\" Before Katara could answer, the canoe suddenly sped up. A wild ocean current had grabbed their little boat and was dragging them straight toward jagged chunks of floating ice! \"[[w:ep01_01|Watch out!]]\" Katara yelled. \"Go left! Go left!\"",
+          "zh": "索卡吐出一口海水，甩着鼻尖上的水珠直跳脚：“为什么每次你一玩魔法水，倒霉落汤鸡总是我？！”卡塔拉还没来得及回嘴，独木舟突然猛地加速——一股湍急的海流卷住了小船，把他们直直冲向一块块尖利如刀的浮冰！“[[w:ep01_01|小心！]]”卡塔拉放声大喊，“往左拐！快往左拐！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Sokka paddled with all his might, steering left and right, dodging one icy wall after another. For a second, it looked like they might make it—until two massive icebergs drifted together like giant jaws! CRUNCH! The wooden canoe snapped in half, tossing both brother and sister onto a wide, slippery slab of ice.",
+          "zh": "索卡使出吃奶的力气左右狂划，惊险躲过一堵又一堵冰墙。眼看就要化险为夷，两块巨型浮冰却像大怪兽的嘴巴一样轰然合拢！“咔嚓！”木船瞬间被挤得粉碎，兄妹俩咕噜噜被甩上了一块宽阔又打滑的冰面。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Sokka groaned and pointed at the broken paddles. \"You call that left?! Leave it to a girl to screw things up!\" Katara's face turned bright red. \"You are the most stubborn, immature, nut-brained boy ever!\" she shouted, waving her arms furiously in the air. Every time she swung her hands, she didn't notice the seawater behind her rising higher and higher—until a giant wave slammed straight into a towering [[w:ep01_07|iceberg]], splitting it right down the middle with a thunderous CRACK!",
+          "zh": "索卡揉着摔疼的屁股，指着断掉的船桨抱怨：“这也叫往左拐？！真是干啥啥不行！”卡塔拉气得脸蛋通红：“你才是全天下最固执、最幼稚、脑袋里装满坚果的笨哥哥！”她气呼呼地在空中猛挥双臂，完全没注意身后的海水正跟着她的怒气越涌越高——轰隆一声巨响，一道滔天巨浪狠狠劈向身后那座高耸的[[w:ep01_07|冰山]]，竟将它从正中间震裂开来！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 3,
+      "nightGroup": 1,
+      "titleZh": "第三幕 · 沉睡百年的发光少年",
+      "titleEn": "Scene 3 · The Boy Who Slept for a Hundred Years",
+      "paragraphs": [
+        {
+          "en": "The ice beneath their feet shook like an earthquake. Huge chunks splashed into the sea—and from the dark ocean depths rose a gigantic, glowing ball of ice! Katara gasped and stepped closer. Inside the shimmering blue globe sat the shadow of a young boy with glowing arrows on his head and hands, curled up next to a massive furry creature.",
+          "zh": "脚下的冰面像地震一样剧烈颤抖起来。巨大的碎冰纷纷砸进海里，紧接着，一颗发光的巨型冰球从漆黑的海底缓缓浮出水面！卡塔拉倒吸一口凉气，忍不住凑近细看。幽蓝色的冰球里面，隐约盘坐着一个少年的身影，他的额头和手背上闪着奇异的箭头光芒，身旁还蜷缩着一只毛茸茸的庞然大物。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Suddenly, the boy's eyes snapped open—glowing blinding white! \"[[v:vl_01_01|He's [[w:ep01_04|alive]]! We have to help!]]\" Katara cried. She snatched Sokka's heavy club and ran straight toward the ice sphere. \"Katara, get back here! We don't know what that thing is!\" Sokka yelled. Ignoring him, Katara swung the club with all her strength. CRACK! A blinding pillar of blue light exploded out of the ice and shot straight up into the polar sky!",
+          "zh": "突然，冰球里的男孩猛地睁开双眼——两道刺眼的白光射了出来！“[[v:vl_01_01|他还[[w:ep01_04|活着]]！我们得帮他！]]”卡塔拉大喊着，一把夺过索卡的木棒朝冰球冲去。“卡塔拉，快回来！我们连里面是什么都不知道！”索卡急得大叫。卡塔拉顾不上那么多，抡起木棒狠狠砸了下去。“咔嚓！”一道耀眼的蓝色光柱冲破冰壳，轰然直刺极地苍穹！",
+          "voiceLineRefs": [
+            "vl_01_01"
+          ]
+        },
+        {
+          "en": "As the freezing mist cleared, a twelve-year-old bald boy with bright blue arrow tattoos tumbled weakly out into the snow. Katara rushed to catch him, while Sokka poked the boy's head nervously with the blunt end of his spear. \"Stop it!\" Katara swatted Sokka's spear away. The boy slowly opened his warm gray eyes, looked up at Katara, and flashed a giant goofy smile. \"[[v:vl_01_02|Will you go penguin sledding with me?]]\" he asked cheerfully.",
+          "zh": "寒冷的冰雾渐渐散去，一个十二岁左右的光头男孩跌跌撞撞地摔进雪地里，额头上印着醒目的蓝色箭头纹身。卡塔拉连忙冲上前扶住他，索卡却紧张兮兮地拿长矛尾端戳了戳男孩的脑袋。“别戳他！”卡塔拉拍开哥哥的手。男孩缓缓睁开清澈的眼睛，抬头望着卡塔拉，突然咧嘴露出一个憨憨的大笑，兴高采烈地问：“[[v:vl_01_02|你愿意陪我去骑企鹅滑雪吗？]]”",
+          "voiceLineRefs": [
+            "vl_01_02"
+          ]
+        },
+        {
+          "en": "Just then, a deep, rumbling groan echoed from the broken iceberg. Out lumbered a gigantic six-legged white beast with horns, a flat beaver tail, and a brown arrow along its back. Sokka jumped back in terror, waving his spear. \"What is that monster?!\" The boy hopped right up and hugged the creature's big fuzzy nose. \"This is Appa, my flying bison! And I'm Aang!\" Before Sokka could say another word, Appa inhaled deeply and let out a colossal AH-CHOO!—covering Sokka from head to toe in sticky wet snow!",
+          "zh": "就在这时，裂开的冰山里传出一声低沉浑厚的闷哼。一只六条腿的白色巨兽慢吞吞地爬了出来，长着牛角、扁扁的海狸大尾巴，背上还有一道棕色大箭头。索卡吓得连退三步，举起长矛大叫：“那是什么怪物？！”男孩却一蹦而起，开心地抱住大家伙毛茸茸的大鼻子：“这是阿帕，我的飞天蛮牛！我叫安昂！”索卡还没来得及说话，阿帕就深深吸了口气，打了个惊天动地的“阿——嚏！”，把索卡从头到脚糊成了一个湿漉漉的大雪人！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 4,
+      "nightGroup": 2,
+      "titleZh": "第四幕 · 追光的王子与爱喝茶的伯伯",
+      "titleEn": "Scene 4 · A Fire Prince and His Tea-Loving Uncle",
+      "paragraphs": [
+        {
+          "en": "Miles away across the icy ocean, a dark iron warship sliced through the waves, pouring black smoke into the sky. On the metal deck stood sixteen-year-old Prince Zuko of the Fire Nation, wearing dark red armor and a burn scar over his left eye. When the blinding blue beam pierced the clouds on the horizon, Zuko's eyes widened with fierce excitement. \"Finally!\" he whispered. \"Uncle, do you realize what this means?!\"",
+          "zh": "数英里外的冰海上，一艘漆黑的钢铁战舰正破浪前行，烟囱里冒着滚滚黑烟。十六岁的火烈国王子祖寇身穿暗红铠甲站在甲板上，左眼覆盖着一道醒目的伤疤。当天边突然升起那道刺破云层的蓝光时，祖寇的眼睛瞬间亮起炽热的光芒。“终于找到了！”他低声说，“伯伯，你知道那道光意味着什么吗？！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Sitting calmly at a wooden table behind him was Uncle Iroh, a cheerful older man holding a steaming teacup. \"I won't get to finish my game of Pai Sho?\" Iroh guessed with a gentle smile. Zuko spun around impatiently. \"It means my search is about to end! That light came from an incredibly powerful source—it has to be him!\"",
+          "zh": "在他身后的木桌旁，胖乎乎、笑眯眯的艾洛伯伯正悠闲地端着一杯热气腾腾的茶。“难道意味着我这盘百肖棋又下不完了？”伯伯温和地开玩笑。祖寇不耐烦地转过身：“这意味着我的漫长搜寻就要结束了！那道光蕴含着不可思议的能量——一定是他！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "A hundred years ago, the Avatar—the only hero who could master all four elements and stop the Fire Nation—had seemed to [[w:ep01_02|vanish]] without a trace. Most people believed he was gone forever, but Prince Zuko refused to [[w:ep01_03|lose hope]]. \"After all these years,\" Zuko vowed, clenching his fist, \"I am going to [[w:ep01_06|capture]] the Avatar and win back my honor! Set a course straight for the light!\" Uncle Iroh sighed, took another peaceful sip of jasmine tea, and muttered, \"Right after I finish my roast duck.\"",
+          "zh": "一百年前，唯一能掌握四大元素、阻止火烈国扩张的英雄“降世神通”从世间突然[[w:ep01_02|消失]]了，杳无音信。几乎所有人都以为他再也不会出现，唯有祖寇王子从未[[w:ep01_03|失去希望]]。“这么多年了，”祖寇握紧拳头暗暗发誓，“我一定要[[w:ep01_06|抓捕]]到神通，赢回属于我的荣誉！全速朝光柱的方向前进！”艾洛伯伯叹了口气，淡定地抿了一口茉莉花茶，小声嘀咕：“好吧，等我吃完这口烤鸭就出发。”",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 5,
+      "nightGroup": 2,
+      "titleZh": "第五幕 · 骑企鹅滑雪与部落里的欢声笑语",
+      "titleEn": "Scene 5 · Penguin Sledding and Village Life",
+      "paragraphs": [
+        {
+          "en": "Back at the Southern Water Tribe, life hadn't been this lively in years! Aang amazed the village children by zipping around on a spinning ball of air and making his tongue stick to his wooden staff just to make them giggle. Katara's grandmother—Gran-Gran—watched closely when Aang revealed he was an Airbender. Her eyes grew wide and quiet. \"No one has seen an Airbender in a hundred years,\" she whispered softly. \"We thought they were extinct.\"",
+          "zh": "回到南水族部落，小村子好多年没这么热闹过了！安昂踩着一颗旋转的气球在雪地里飞快兜圈，还故意做鬼脸逗得村里的孩子们咯咯直笑。当安昂说出自己是气和御术师时，卡塔拉的奶奶神情猛地一震，轻声呢喃：“整整一百年没人见过御气师了……大家都以为他们早就灭绝了。”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Aang didn't even realize a whole century had passed! All he wanted was to have fun with his new friends. Early the next morning, Aang and Katara snuck down to the snowy cliffs where dozens of tuxedo-black penguins waddled around. \"Here's the secret,\" Aang laughed, pulling out a shiny fish. Before Katara knew it, they were both lying belly-down on happy penguins, zooming down icy hills and weaving through sparkling snow tunnels!",
+          "zh": "天真的安昂还完全不知道已经过去了整整一百年，他满脑子只想着带新朋友一起玩个痛快。第二天一大早，安昂和卡塔拉溜到海边的雪崖下，那里有几十只穿着“黑燕尾服”的小企鹅摇摇摆摆地走着。“秘诀在这儿！”安昂笑着掏出一条亮晶晶的小鱼。还没等卡塔拉反应过来，两人已经趴在欢快的企鹅背上，呼啸着冲下雪坡，穿过闪闪发亮的冰洞！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Katara laughed harder than she had in months. Usually, her days were filled with mending coats, fetching water, and finishing every [[w:ep01_05|chore]] in the village while Sokka tried to train the little boys to be warriors. Now, for the first time, she had a real friend who understood bending! \"I want to learn real waterbending at the North Pole,\" Katara told Aang as their penguins skidded to a stop. \"Come with me! You're a bender too—we could travel together!\"",
+          "zh": "卡塔拉笑得比过去好几个月加起来都要开心。平时她的生活总是围着缝补棉衣、打水做饭和做不完的[[w:ep01_05|家务活]]打转，而索卡则忙着拿木头长矛训练小不点们当勇士。可现在，她终于有了一个同样懂御术的好伙伴！两只企鹅在雪地里刹住脚时，卡塔拉满眼期待地说：“我一直想去北极找大师学真正的御水术。安昂，跟我一起去吧，你也会御术，我们可以结伴去冒险！”",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 6,
+      "nightGroup": 2,
+      "titleZh": "第六幕 · 冰封废舰与划破天空的信号弹",
+      "titleEn": "Scene 6 · The Frozen Warship and the Red Flare",
+      "paragraphs": [
+        {
+          "en": "At the bottom of the snowy hill, their smiles slowly faded. Rising out of the frozen cliff stood a huge, jagged shadow—an old, rusted Fire Nation warship trapped tightly in the ice. \"What is that?\" Aang asked, staring up at the dark steel hull. \"That's a Fire Nation ship,\" Katara said quietly. \"It's been here since before I was born. Sokka says it's off-limits because it's full of booby traps.\"",
+          "zh": "滑到雪坡底部时，两人的笑容渐渐凝固了。冰崖之中赫然耸立着一个巨大而阴森的黑影——一艘锈迹斑斑的老旧火烈国战舰，被厚厚的寒冰死死冻在里面。“那是什么呀？”安昂仰起头盯着漆黑的船身。“那是火烈国的战舰，”卡塔拉轻声说，“在我出生前它就搁浅在这儿了。索卡说里面全是机关陷阱，严禁任何人靠近。”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Curious and eager to explore, Aang grinned. \"If you want to be a bender, you have to let go of fear!\" He leaped straight onto the frozen deck, and Katara hurried after him. Inside the dark, silent hallway, Katara finally told Aang about the terrible war that had raged for a hundred years—and how the Fire Nation had attacked the world. Aang stared down at his feet, stunned. \"A hundred years? I really have been asleep that long...\"",
+          "zh": "爱探险的安昂却笑着说：“想成为真正的御术师，就得先放下害怕！”他纵身跃上冰封的甲板，卡塔拉只好赶紧跟进去。在昏暗寂静的船舱走廊里，卡塔拉终于向安昂说出了那场持续了整整百年的残酷战争，以及火烈国如何向世界发动进攻。安昂低头看着脚尖，震惊得说不出话：“一百年……我真的睡了那么久吗……”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Deep in thought, Aang took one careless step forward. CLICK! His foot brushed against a thin metal tripwire stretched across the floor! Heavy iron doors slammed shut behind them, and a sharp whistle echoed upward. BOOM! A blazing red flare burst out of the ship's roof and exploded brightly against the gray clouds! Miles away on the ocean, Prince Zuko stared at the red flash through his spyglass and smiled a cold, triumphant smile. \"Wake my uncle,\" Zuko ordered. \"Tell him I found the Avatar.\"",
+          "zh": "出神的安昂一不留神往前迈了一步。“咔嗒！”他的脚尖绊到了横在地板上的一根细铁丝！厚重的铁门在他们身后轰然锁死，紧接着头顶响起一声尖锐的呼啸。“砰！”一颗炽热的红色信号弹冲破船顶，在灰白的天幕下炸开耀眼的红光！数英里外的海面上，祖寇王子举起望远镜盯着那团红芒，嘴角扬起一抹冷峻而得意的笑：“去叫醒伯伯——告诉他，我找到神通了。”",
+          "voiceLineRefs": []
+        }
+      ]
+    }
+  ],
+  "parentChats": [
+    "索卡不小心捅破水球被淋成落汤鸡，又被阿帕打喷嚏糊了一脸雪，你觉得哪一幕最好笑？",
+    "如果像安昂一样一觉醒来已经过了 100 年，世界全都变了样，你会先觉得兴奋还是害怕？"
+  ]
+}

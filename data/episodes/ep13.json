@@ -1,0 +1,147 @@
+{
+  "episodeId": "ep13",
+  "episodeNum": 13,
+  "volume": 3,
+  "element": "fire",
+  "titleZh": "蓝面恶灵",
+  "titleEn": "The Blue Spirit",
+  "wordIds": [
+    "ep13_01",
+    "ep13_02",
+    "ep13_03",
+    "ep13_04",
+    "ep13_05",
+    "ep13_06",
+    "ep13_07",
+    "ep13_08"
+  ],
+  "voiceLineIds": [
+    "vl_13_01",
+    "vl_13_02"
+  ],
+  "gameplay": {
+    "primaryEngine": "puzzle",
+    "stageTitle": "蓝面恶灵夜闯要塞",
+    "enemyName": "羽燕弓箭手军团",
+    "rewardPartner": null,
+    "rewardTitle": "蓝面双刀皮肤"
+  },
+  "scenes": [
+    {
+      "sceneNum": 1,
+      "nightGroup": 1,
+      "titleZh": "第一幕 · 兄妹发高烧与神奇的“冻青蛙偏方”",
+      "titleEn": "Scene 1 · A Bad Fever and a Funny Medicine",
+      "paragraphs": [
+        {
+          "en": "After getting soaked in the giant storm, poor Sokka woke up shivering under three blankets with a burning [[w:ep13_01|fever]]—and within hours, Katara caught the exact same bug! Both siblings lay groaning and hallucinating by the campfire while poor Aang fluttered around trying to play nurse. \"Don't worry, I'll fly to the herbalist over the mountain and bring back a [[w:ep13_02|cure]]!\" Aang promised.",
+          "zh": "淋完那场大暴雨，可怜的索卡裹着三层毯子抖个不停，发起了高[[w:ep13_01|烧]]——没过几个小时，卡塔拉也被传染了！兄妹俩躺在篝火旁迷迷糊糊直哼哼，安昂急得团团转，连忙当起小护士：“别怕，我翻过山头去找草药师，一定带回[[w:ep13_02|解药]]！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Flying over the misty valley, Aang found a quirky, giggle-prone old herbalist living with a cranky cat named Miyuki. After chatting endlessly about random herbs, the old lady finally revealed the real secret remedy: \"Go to the swamp and catch frozen wood frogs! Tell your sick friends: [[v:vl_13_01|Suck on these frogs, it'll [[w:ep13_02|cure]] you!]]\" Aang blinked in disbelief, scooped up two sleepy frozen frogs into his shirt, and headed straight back—never seeing the silent shadows watching him from the trees!",
+          "zh": "翻过云雾山谷，安昂找到了一位爱傻笑的古怪老草药师，她养着一只坏脾气的小猫“美雪”。东拉西扯聊了半天草药后，老奶奶终于说出了真正的奇效秘方：“去沼泽里抓几只冬眠的冻木蛙！告诉生病的朋友：[[v:vl_13_01|含着这些冻青蛙，能治好你们！]]”安昂听得一脸懵，还是赶紧抓了两只圆鼓鼓的冻青蛙揣进怀里往回赶——完全没发觉树梢上正有几双冰冷的眼睛盯住了他！",
+          "voiceLineRefs": [
+            "vl_13_01"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNum": 2,
+      "nightGroup": 1,
+      "titleZh": "第二幕 · 绝世神箭手伏击，安昂被关进要塞",
+      "titleEn": "Scene 2 · Ambushed by the Elite Yuyan Archers",
+      "paragraphs": [
+        {
+          "en": "TWANG! WHOOSH! Out of nowhere, whistling arrows pinned Aang's sleeves straight to a pine tree! Newly promoted Admiral Zhao had recruited the legendary Yuyan [[w:ep13_07|archer]]s—sharpshooters so accurate they could pin a fly to a tree from a hundred yards away without even hurting it! Dodging wildly through a forest of flying arrows, Aang leaped from branch to branch until a clever net arrow caught him midair and brought him down!",
+          "zh": "“嗖——嗖——！”冷不丁几支利箭破空飞来，精准无比地把安昂的衣袖钉在了松树干上！原来刚刚升官的赵海军上将调来了传说中的羽燕[[w:ep13_07|弓箭手]]——这群神射手百步穿杨，连苍蝇都能活钉在树上不伤性命！安昂在漫天箭雨中飞檐走壁，可最终还是被一支机关网箭凌空套住，束手就擒！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Locked inside a massive, heavily guarded stone [[w:ep13_08|fortress]] ringed by tall watchtowers and steel gates, Aang hung suspended by heavy chains in a dark underground dungeon. Admiral Zhao paced smugly in front of him. \"I won't destroy you, Avatar,\" Zhao sneered. \"If I did, you'd just be reborn! Instead, I'll keep you locked right here—alive, and helpless—forever!\"",
+          "zh": "安昂被押进了一座守卫森严、高墙林立的巨型石头[[w:ep13_08|要塞]]，沉重的铁链把他锁在昏暗的地下牢房里。赵上将在他面前得意洋洋地踱着步：“我不会消灭你的，神通，否则你很快又会转世重生！我就把你永远活生生锁在这里，让你什么也做不了！”",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 3,
+      "nightGroup": 1,
+      "titleZh": "第三幕 · 神秘的“蓝面恶灵”夜闯要塞",
+      "titleEn": "Scene 3 · Enter the Mysterious Blue Spirit!",
+      "paragraphs": [
+        {
+          "en": "That very midnight, as searchlights swept across the towering stone [[w:ep13_08|fortress]], a silent figure dressed head-to-toe in dark ninja clothes slipped out of the shadows! Covering the intruder's face was a fierce, horned, bright blue wooden opera [[w:ep13_03|mask]]—and strapped across the stranger's back gleamed twin broadswords! Nobody knew who this mysterious warrior was, only that he moved like a ghost.",
+          "zh": "就在当天午夜，探照灯扫过高耸的石头[[w:ep13_08|要塞]]墙头，一道浑身黑衣、悄无声息的神秘身影从阴影里闪现！他脸上戴着一张凶悍威武的蓝色戏剧木[[w:ep13_03|面具]]，背后交叉背着两把寒光闪闪的双刀！没人知道这位神秘大侠究竟是谁，只见他行动起来宛如幽灵一般敏捷。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Using grappling hooks, rope bridges, and breathtaking acrobatics, the Blue Spirit managed to [[w:ep13_04|sneak]] right past dozens of patrolling guards, scale the towering outer wall, drop through an air vent, and silently knock out the dungeon sentries! Stepping into Aang's dark cell, the masked stranger drew his twin swords—Aang flinched!—and with two dazzling flashes of steel, sliced cleanly through Aang's heavy chains!",
+          "zh": "借着飞爪、绳索和令人惊叹的轻功，蓝面恶灵巧妙地[[w:ep13_04|偷偷潜入]]重重防线，翻过巍峨的外墙，顺着通风口悄然滑落，三下五除二放倒地牢守卫！走进漆黑的牢房，蓝面大侠“刷”地拔出双刀——安昂吓得一缩脖子——只见两道雪亮刀光一闪，锁住安昂的沉重铁链竟被干脆利落地斩断！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 4,
+      "nightGroup": 2,
+      "titleZh": "第四幕 · 默契无双！联手杀出重围",
+      "titleEn": "Scene 4 · Fighting Side by Side Through the Fortress",
+      "paragraphs": [
+        {
+          "en": "\"Who are you?\" Aang whispered excitedly. The Blue Spirit didn't utter a single sound—he just nodded toward the door and beckoned Aang to follow! Suddenly, an iron alarm bell clanged loudly across the courtyard! Hundreds of Fire Nation soldiers poured out with spears, ladders, and blazing fireballs, blocking the giant front gates!",
+          "zh": "“你是谁呀？”安昂激动地小声追问。蓝面恶灵一言不发，只是朝门外一点头，示意安昂赶紧跟上！突然，凄厉的铁警钟响彻整座大院！成百上千名火烈国士兵举着长矛、梯子和火球蜂拥而出，死死封住了要塞大门！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "What followed was one of the coolest team-ups in the whole adventure! Without speaking a single word, Aang and the silent masked swordsman fought in breathtaking harmony: Aang vaulted off the Blue Spirit's shoulders to kick ladders down, whipped up gusts of wind to scatter fiery blasts, and sent bamboo poles flying—while the Blue Spirit spun his twin swords like shimmering shields, blocking every strike and clearing a path toward the outer wall!",
+          "zh": "接下来上演了全剧最帅气的双人配合！全程不用说一句话，安昂与神秘双刀侠却默契得如同心有灵犀：安昂踩着蓝面恶灵的肩膀腾空而起踢翻云梯，卷起旋风吹散火球，顺手挥舞竹竿横扫千军；蓝面恶灵则把双刀舞得密不透风，挡下四面八方的攻击，硬生生杀出一条通往外墙的血路！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 5,
+      "nightGroup": 2,
+      "titleZh": "第五幕 · 箭矢袭来，蓝色面具掉落的惊天反转",
+      "titleEn": "Scene 5 · The Mask Falls Off!",
+      "paragraphs": [
+        {
+          "en": "Trapped in the final outer courtyard surrounded by spears, the Blue Spirit made a daring bluff—holding his crossed swords gently near Aang's neck and shouting silently with his stance, forcing furious Admiral Zhao to order the front gates raised so his priceless prisoner wouldn't be harmed! Backing slowly out toward the misty forest, they were just ten steps from freedom—when a hidden Yuyan [[w:ep13_07|archer]] on the tower let fly a single arrow!",
+          "zh": "在外院最后一道大门前被长矛团团围住，蓝面恶灵灵机一动使出险招——双刀轻轻架在安昂颈边，逼得暴跳如雷的赵上将生怕宝贝俘虏受伤，只得咬牙下令升起城门放行！两人一步步缓缓退向雾气缭绕的树林，眼看离自由只剩十步之遥——高塔上一名埋伏的羽燕[[w:ep13_07|弓箭手]]突然冷箭齐发！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "THWACK! The arrow struck the Blue Spirit's blue wooden [[w:ep13_03|mask]] dead center, knocking the mysterious warrior unconscious onto the forest grass! Aang gasped, blasted a thick cloud of dust to blind the chasing soldiers, and rushed to help his fallen rescuer. Gently lifting the cracked blue mask off the stranger's face, Aang froze in utter shock: lying unconscious before him was his sworn [[w:ep13_05|enemy]]—Prince Zuko!",
+          "zh": "“啪！”一支利箭正中蓝色木[[w:ep13_03|面具]]的眉心，神秘大侠顿时昏倒在林间草地上！安昂大吃一惊，连忙掀起一阵遮天蔽日的漫天烟尘挡住追兵，转身冲向倒地的恩人。他小心翼翼揭开裂成两半的蓝色面具，瞬间惊得僵在原地——躺在眼前的救命恩人，竟然是他一路上的死对头[[w:ep13_05|敌人]]：祖寇王子！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 6,
+      "nightGroup": 2,
+      "titleZh": "第六幕 · “你觉得我们本来能成为朋友吗？”",
+      "titleEn": "Scene 6 · \"Do You Think We Could Have Been Friends?\"",
+      "paragraphs": [
+        {
+          "en": "Aang could easily have left his enemy behind in the woods—Zuko had only freed him so Admiral Zhao wouldn't get the credit first! Yet remembering how bravely they had fought side by side, Aang couldn't leave him to be captured. Lifting Zuko onto his back, Aang carried the Fire Prince safely to a hidden clearing and waited until morning.",
+          "zh": "安昂本来完全可以把这个宿敌丢在树林里——祖寇救他，也只是不想让赵上将抢先立功罢了！可一想起刚才两人背靠背杀出重围的惊险时刻，安昂怎么也狠不下心丢下他被抓。他咬牙背起祖寇，把这位火烈国王子安置在一处隐蔽的林间空地，一直默默守到天明。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "When Zuko blinked awake at sunrise, Aang sat peacefully nearby, remembering his old Fire Nation best [[w:ep13_06|friend]] Kuzon from a hundred years ago. Looking quietly at Zuko, Aang asked softly: \"[[v:vl_13_02|Do you think we could have been [[w:ep13_06|friends]]?]]\" For one heartbeat, Zuko froze—then scowled and fired a sharp burst of flame toward Aang! Leaping effortlessly into the treetops, Aang zoomed back to his feverish friends with the two thawed wood frogs in hand! Moments later, Sokka and Katara woke up completely cured—and nearly fainted when they realized what they'd been sucking on in their sleep! \"Wait—you put FROGS in our mouths?!\" Sokka yelled, while Aang laughed, quietly wondering if even an enemy might one day become a friend.",
+          "zh": "日出时分，祖寇睁眼醒来，看见安昂正安静地坐在不远处。安昂想起一百年前他在火烈国最好的[[w:ep13_06|朋友]]库宗，轻声问道：“[[v:vl_13_02|你觉得，如果没有这场战争，我们本来能成为[[w:ep13_06|朋友]]吗？]]”有那么一瞬间，祖寇愣住了——随即皱起眉头，朝安昂挥出一团火焰！安昂轻巧跃上树梢，带着怀里早已解冻的两只小青蛙飞速赶回营地！没过多久，索卡和卡塔拉的高烧奇迹般全退了——可一听说自己睡梦中一直含着两只青蛙，兄妹俩差点直接晕过去！“什么——你往我们嘴里塞了青蛙？！”索卡大呼小叫，安昂哈哈大笑，心里却悄悄留着一个疑问：也许有一天，敌人真的能变成朋友呢？",
+          "voiceLineRefs": [
+            "vl_13_02"
+          ]
+        }
+      ]
+    }
+  ],
+  "parentChats": [
+    "祖寇为什么要偷偷戴上“蓝面恶灵”的面具去救安昂？安昂揭开面具发现是死对头后，为什么还要背着他躲开追兵？",
+    "如果你发烧了，有人递给你一只冰冰凉凉的“治病青蛙”让你含在嘴里，你敢试吗？"
+  ]
+}

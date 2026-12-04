@@ -1,0 +1,13 @@
+{
+  "name": "降世神通 · 水之书：御术寻宝大冒险",
+  "short_name": "水之书神通",
+  "description": "白昼冒险寻宝 × 睡前双语剧场，专为少儿与亲子打造的《降世神通·水之书》全20集离线英语冒险游戏",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0F3554",
+  "theme_color": "#1E78B4",
+  "lang": "zh-CN",
+  "categories": ["education", "games"]
+}

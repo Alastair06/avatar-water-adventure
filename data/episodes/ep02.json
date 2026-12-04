@@ -1,0 +1,177 @@
+{
+  "episodeId": "ep02",
+  "episodeNum": 2,
+  "volume": 1,
+  "element": "water",
+  "titleZh": "神通归来",
+  "titleEn": "The Avatar Returns",
+  "wordIds": [
+    "ep02_01",
+    "ep02_02",
+    "ep02_03",
+    "ep02_04",
+    "ep02_05",
+    "ep02_06",
+    "ep02_07",
+    "ep02_08"
+  ],
+  "voiceLineIds": [
+    "vl_02_01",
+    "vl_02_02"
+  ],
+  "gameplay": {
+    "primaryEngine": "duel",
+    "stageTitle": "黑舰脱逃与海底觉醒",
+    "enemyName": "祖寇王子",
+    "rewardPartner": "appa_fly",
+    "rewardTitle": "滑翔翼起飞"
+  },
+  "scenes": [
+    {
+      "sceneNum": 1,
+      "nightGroup": 1,
+      "titleZh": "第一幕 · 村口的争吵与黯然离别",
+      "titleEn": "Scene 1 · Trouble at the Village Gate",
+      "paragraphs": [
+        {
+          "en": "Aang and Katara raced back across the snow as fast as their legs could carry them, but Sokka was already waiting at the village gate with his arms crossed and thunder on his face. \"I knew it!\" Sokka shouted. \"You set off a Fire Nation flare! You've led their soldiers straight to our home!\"",
+          "zh": "安昂和卡塔拉拼命往回跑，可索卡早就双臂抱胸、满脸怒气地堵在村口了。“我就知道！”索卡大声吼道，“你们触发了火烈国的信号弹！你把敌军直接引到我们家门口来了！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "\"It was an accident, Sokka!\" Katara pleaded, stepping in front of Aang. \"He didn't mean to do it!\" Sokka shook his head stubbornly. As the oldest boy left in the tribe, he felt it was his duty to [[w:ep02_01|protect]] every woman and child in the village. \"I don't care! He's bad luck, and he has to leave—now!\" Even Gran-Gran looked worried. \"Aang, I'm sorry, but Sokka is right. You must go before they find you here.\"",
+          "zh": "“那只是个意外，索卡！”卡塔拉挡在安昂身前替他求情，“他不是故意的！”索卡固执地摇摇头。作为村里留下的年纪最大的男孩，他觉得自己必须[[w:ep02_01|保护]]好部落里的每一个老人和孩子。“我不管！他会给村子招来灾难，必须立刻离开！”连奶奶也满脸忧虑：“安昂，很抱歉，但索卡说得对，在他们追来之前你得赶紧走。”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Katara's eyes filled with tears. \"Then I'm going with him!\" she declared, grabbing her pack. \"Katara, you can't abandon your family,\" Gran-Gran said gently. Aang lowered his head and smiled a sad little smile. \"It's okay, Katara. I don't want to cause any trouble.\" Climbing onto Appa's saddle, Aang waved goodbye to the children and rode slowly over the snowy hill—though deep down, he stayed nearby just in case his new friends needed help.",
+          "zh": "卡塔拉眼眶一红：“那我跟他一起走！”她抓起行囊就要出发。“卡塔拉，你不能丢下家人啊。”奶奶柔声劝住她。安昂低下头，挤出一个难过的微笑：“没关系的，卡塔拉，我不想连累大家。”他爬上阿帕的鞍座，向村里的小朋友们挥挥手，慢吞吞地骑着阿帕翻过雪坡——可其实他并没有走远，而是悄悄守在不远处，生怕新朋友们遇到危险。",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 2,
+      "nightGroup": 1,
+      "titleZh": "第二幕 · 黑色战舰撞破冰墙",
+      "titleEn": "Scene 2 · The Black Warship Breaks the Ice",
+      "paragraphs": [
+        {
+          "en": "Later that afternoon, strange gray flakes began drifting down from the sky. Katara caught one on her mitten and froze. It wasn't snow—it was soot! \"Black snow...\" Gran-Gran whispered in dread. \"Fire Nation!\"",
+          "zh": "那天下午，天空中突然飘起了奇怪的灰色雪花。卡塔拉伸出毛手套接住一片，瞬间僵住了。那根本不是雪——而是烧焦的煤灰！“黑雪……”奶奶面露惊恐地低语，“火烈国来了！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Suddenly, the frozen ground rumbled violently! Rising over the horizon like a towering metal mountain came Prince Zuko's giant black [[w:ep02_07|warship]]. CRASH! Its iron bow smashed straight through the village's ice wall, sending giant blocks of snow flying everywhere! Villagers screamed and ran for cover, but Sokka didn't run. Quickly smearing black and white warrior paint across his cheeks, he gripped his spear and boomerang and stood alone in front of his people.",
+          "zh": "轰隆隆——脚下的冻土猛烈震颤起来！地平线上，祖寇王子庞大的黑色[[w:ep02_07|战舰]]宛如一座钢铁巨山碾压而来。“哗啦——！”铁甲船头毫不留情地撞碎了村口的冰墙，巨大的雪块四处飞溅！村民们惊叫着四散躲避，唯有索卡一步不退。他飞快地在脸上涂好黑白相间的勇士战纹，握紧长矛和回旋镖，孤身一人挺立在全村人面前。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "With a loud metallic screech, the ship's giant ramp slammed onto the snow. Out marched Prince Zuko, flanked by helmeted Fire Nation soldiers. \"Where are you hiding him?!\" Zuko barked, glaring at the crowd. Only by bringing the Avatar home in chains could Zuko restore his lost [[w:ep02_06|honor]] and win back his father's approval. When nobody answered, Zuko stepped forward and grabbed Gran-Gran's sleeve. \"He'd be about this age—master of all elements!\"",
+          "zh": "伴着刺耳的金属摩擦声，战舰沉重的铁跳板重重砸在雪地上。祖寇王子带着全副武装的火烈国士兵大步走了出来。“你们把他藏哪儿了？！”祖寇冲着人群厉声喝问。只有把降世神通戴上镣铐带回国，祖寇才能赢回他失去的[[w:ep02_06|荣誉]]、重新获得父王的认可。见没人吭声，祖寇一把揪住奶奶的衣袖：“算算年纪他应该这么老了——掌握全部元素的老头在哪儿？！”",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 3,
+      "nightGroup": 1,
+      "titleZh": "第三幕 · 企鹅救场与勇敢的承诺",
+      "titleEn": "Scene 3 · Penguin Rescue and a Brave Promise",
+      "paragraphs": [
+        {
+          "en": "\"Let go of her!\" Sokka roared, charging headlong at the armored prince. Zuko easily sidestepped and kicked Sokka sprawling into a snowbank. Not giving up, Sokka leaped up and hurled his trusty boomerang! It zipped past Zuko's ear—missed—and curved smoothly around behind him. Zuko smirked and raised fiery fists toward the villagers. Suddenly—BONK! The boomerang flew right back and smacked Zuko square on the back of his helmet!",
+          "zh": "“放开奶奶！”索卡怒吼一声，端着长矛朝全副武装的王子猛冲过去。祖寇轻松侧身一脚，把索卡踹进了雪堆里。不服输的索卡一骨碌爬起来，甩手掷出心爱的回旋镖！回旋镖擦着祖寇耳边飞偏了，祖寇正冷笑着举起燃火的双拳准备对付村民——突然“咚！”的一声脆响，回旋镖在空中划出完美弧线飞回来，结结实实砸在了祖寇后脑勺的头盔上！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Furious, Zuko whirled around and prepared to launch a blazing blast at Sokka—when a cheerful shout echoed from the ridge: \"Hey, Katara! Hey, Sokka!\" WHOOSH! Aang zoomed straight into the village riding an otter penguin at top speed, crashing neatly into Zuko's legs and knocking the proud prince flat on his back!",
+          "zh": "恼羞成怒的祖寇猛地转身，正要朝索卡喷出烈焰——山坡上突然传来一声欢快的呼喊：“嘿，卡塔拉！嘿，索卡！”呼的一声，安昂骑着一只圆滚滚的企鹅像箭一样冲进村子，不偏不倚正好撞在祖寇腿弯上，把威风凛凛的王子撞了个四脚朝天！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "\"You're the Avatar?!\" Zuko gasped in disbelief. \"You're just a child!\" Aang spun his wooden staff effortlessly, whipping up a swirling shield of wind that blew Zuko's fireballs high into the air. The little kids cheered—until Zuko aimed his blazing hands straight at the frightened families. Aang lowered his staff immediately. He couldn't let innocent people get hurt because of him. \"Stop!\" Aang called out bravely. \"If I [[w:ep02_02|surrender]] and go with you, will you [[w:ep02_03|promise]] to leave everyone alone?\" Zuko lowered his flames and nodded coldly. Moments later, soldiers chained Aang's wrists and marched him onto the black ship.",
+          "zh": "“你就是降世神通？！”祖寇难以置信地瞪大眼睛，“你不过是个小屁孩！”安昂轻松旋转木杖，卷起一道气盾将祖寇的火球全数吹散到半空。孩子们刚欢呼起来，祖寇却把燃火的双手猛地对准了手无寸铁的村民。安昂立刻垂下木杖——他绝不能让无辜的人因自己受伤。“住手！”安昂勇敢地喊道，“如果我[[w:ep02_02|投降]]跟你走，你[[w:ep02_03|承诺]]不伤害村里的任何一个人吗？”祖寇收起火焰，冷冷地点了点头。片刻后，士兵们给安昂戴上手铐，将他押上了黑色战舰。",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 4,
+      "nightGroup": 2,
+      "titleZh": "第四幕 · 兄妹出征，阿帕下海营救",
+      "titleEn": "Scene 4 · Appa Takes to the Sea",
+      "paragraphs": [
+        {
+          "en": "As the iron ship backed away from the icy shore, Katara couldn't stand watching Aang sacrifice himself for them. She ran back to her tent and stuffed warm coats and food into a bag. \"We have to go after that ship!\" she told Sokka. To her surprise, Sokka was already grabbing his club and spear. \"Aang saved our tribe,\" Sokka said firmly. \"Now we have to save him. Besides, you're going to need a real warrior watching your back!\"",
+          "zh": "看着铁甲舰缓缓驶离冰岸，卡塔拉无论如何也无法眼睁睁看安昂替大家去送死。她冲回帐篷，飞快往包里塞满棉衣和干粮：“我们必须去追那艘战舰！”出乎意料的是，索卡早已抄起了木棒和长矛。“安昂救了我们部落，”索卡坚定地说，“现在轮到我们去救他了！再说，你身边也少不了一个真正的勇士掩护！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Gran-Gran met them outside with sleeping bags and a proud, tearful smile. \"Your destiny is intertwined with the Avatar's, Katara,\" she whispered, hugging them both tight. Brother and sister raced over the hill to where Appa was waiting patiently. Climbing into the giant furry saddle, Katara thought hard about the secret word Aang had mentioned. \"Come on, Appa!\" she shouted, snapping the reins. \"[[v:vl_02_01|Yip yip!]]\"",
+          "zh": "奶奶拿着睡袋迎了出来，眼含泪花却满怀骄傲：“卡塔拉，你的命运已经和神通紧紧连在一起了。”她紧紧抱了抱兄妹俩。两人翻过雪坡，找到正乖乖等候的阿帕，一前一后爬上毛茸茸的大鞍座。卡塔拉努力回想安昂提过的神奇口令，抓起缰绳大喊一声：“加油，阿帕！[[v:vl_02_01|驾！]]（Yip yip!）”",
+          "voiceLineRefs": [
+            "vl_02_01"
+          ]
+        },
+        {
+          "en": "Appa grunted, took three heavy running steps, leaped off the snowbank—and Belly-Flopped with a gigantic SPLASH straight into the ocean! Sokka wiped seawater out of his eyes. \"Great! We've got a flying bison who forgot how to fly!\" Yet Appa wasn't giving up: flapping his huge flat tail like a paddle, the giant bison began swimming furiously across the icy sea, chasing the black smoke of Zuko's warship.",
+          "zh": "阿帕低吼一声，迈开六条大粗腿助跑三步，纵身跃出雪坡——紧接着“扑通”一声巨响，肚皮朝下狠狠拍进了海里！索卡抹掉眼睛上的海水大叫：“好极了！我们骑着一头忘了怎么飞的飞天蛮牛！”可阿帕绝不服输：他像大船桨一样奋力拍打着扁尾巴，在冰冷的海面破浪游去，紧追着祖寇战舰冒出的滚滚黑烟。",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 5,
+      "nightGroup": 2,
+      "titleZh": "第五幕 · 走廊大逃脱与滑翔翼起飞",
+      "titleEn": "Scene 5 · A Clever Escape and the Glider",
+      "paragraphs": [
+        {
+          "en": "Aboard the iron ship, Prince Zuko ordered his guards to lock Aang in the prison hold and tossed Aang's wooden staff to Uncle Iroh. \"Put this in my quarters,\" Zuko commanded. \"Wait—let's not underestimate this boy,\" Iroh warned, but Zuko had already walked away. Down in the narrow steel hallway, Aang glanced at the two armored guards marching beside him and thought, Time to get out of here!",
+          "zh": "铁甲舰上，祖寇下令把安昂关进底舱牢房，顺手把安昂的木杖扔给艾洛伯伯：“帮我放到房间里去。”“等等，可别小看了这孩子……”伯伯刚想提醒，祖寇已经大步走远。昏暗狭窄的钢铁走廊里，安昂瞟了一眼押送自己的两名全副武装的士兵，心里暗想：该溜啦！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Taking a gigantic breath, Aang puffed out his cheeks and blew a roaring hurricane right out of his mouth! WHOOSH! Both soldiers flew backward and crashed into the metal wall! Spinning like a tornado to snap off his ropes, Aang began a dazzling [[w:ep02_04|escape]] through the maze of hallways, darting over guards' heads and bouncing off metal pipes like a pinball until he slid right into Zuko's cabin and snatched back his staff!",
+          "zh": "安昂深深吸足一口气，鼓起腮帮子猛地吹出一阵狂风！“呼——！”两名士兵瞬间被吹飞出去，啪叽撞在铁墙上！安昂像小陀螺一样凌空旋转震断绳索，在迷宫般的钢铁走廊里展开了一场眼花缭乱的大[[w:ep02_04|逃脱]]——他一会儿从守卫头顶翻跟头跃过，一会儿像弹珠一样踩着铁管弹跳，最后帅气地滑进祖寇舱室，一把夺回了自己的木杖！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Aang burst out onto the sunny upper deck just as Zuko blocked his path with blazing fists! Aang swung his staff in a smooth circle, dodging every fireball, then pressed a hidden latch. SNAP! The wooden staff unfolded into a bright red-and-orange [[w:ep02_08|glider]]! Catching a strong ocean gust, Aang soared high into the air—only for Prince Zuko to make a wild, desperate leap and grab tightly onto Aang's ankle! Together, they tumbled crashing back onto the hard steel deck.",
+          "zh": "安昂一口气冲上阳光照耀的甲板，正撞上双拳燃火堵在路口的祖寇！安昂挥舞木杖灵活闪过一团团火球，手指悄悄按下隐藏机关。“啪！”木杖瞬间展开，变成一架红橙相间的[[w:ep02_08|滑翔翼]]！借着强劲的海风，安昂呼地腾空而起——谁知祖寇竟然纵身一跃，死死抓住了安昂的脚踝！两人失去平衡，轰隆一声双双摔回了坚硬的铁甲板上。",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 6,
+      "nightGroup": 2,
+      "titleZh": "第六幕 · 神通觉醒与飞向北极",
+      "titleEn": "Scene 6 · The Avatar State and Flying Free",
+      "paragraphs": [
+        {
+          "en": "Before Aang could catch his breath, Zuko unleashed three rapid blasts of fire! BOOM! BOOM! BOOM! The final strike knocked Aang straight over the railing and deep into the freezing dark ocean. Bubbles floated upward as Aang began to sink. Everything went quiet and still underwater—until, in a flash of awesome power, Aang's eyes and arrow tattoos blazed blinding white!",
+          "zh": "安昂还没来得及喘口气，祖寇便连发三记凌厉的烈焰重击！“砰！砰！砰！”最后一击将安昂狠狠打飞出船舷，直直坠入冰冷漆黑的海底。一串气泡缓缓浮起，安昂渐渐下沉，水下一片寂静——就在千钧一发之际，一股惊天动地的力量苏醒了，安昂的双眼与箭头纹身骤然绽放出炽烈的白光！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "A swirling tower of ocean water erupted out of the sea, lifting the glowing Avatar high back onto the warship's deck! With one sweeping motion of his arms, Aang sent a mighty ring of churning water crashing across the ship—washing Zuko and every guard off their feet to [[w:ep02_05|defeat]] them in an instant! As the white light faded, an exhausted Aang collapsed just as Appa swam alongside the hull. Sokka and Katara climbed aboard, fought off the dizzy guards, and helped Aang onto Appa's saddle.",
+          "zh": "一道旋转的擎天水柱轰然破海而出，将浑身发光的神通稳稳托回战舰甲板！安昂双臂一展，一圈排山倒海的巨浪横扫全船，瞬间将祖寇和所有士兵冲得人仰马翻，一举[[w:ep02_05|打败]]了他们！白光褪去，精疲力竭的安昂倒在甲板上，恰好此时阿帕游到了船边。索卡和卡塔拉翻上甲板，击退晕头转向的守卫，合力把安昂扶上了阿帕的鞍座。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Zuko scrambled up alongside Uncle Iroh, and together they launched a colossal fireball straight at the fleeing bison! Aang weakly spun his staff, deflecting the fire straight into an overhanging cliff of ice—sending an avalanche crashing onto the front of Zuko's ship! With a mighty roar, Appa finally lifted off the waves and soared high into the bright blue clouds. Down on the snow-buried deck, Zuko glared at the shrinking dot in the sky. \"[[v:vl_02_02|I will never give up!]]\" he vowed. Up in the clouds, Katara beamed at Aang. \"Now let's fly to the North Pole—we've got waterbending to learn!\" Their grand journey had truly begun.",
+          "zh": "祖寇和艾洛伯伯迅速起身，叔侄联手朝正在逃离的蛮牛轰出一颗巨大的火球！虚弱的安昂强撑着旋转木杖，巧妙把火球弹向旁边的冰崖——轰隆一声雪崩倾泻而下，把祖寇的船头埋了个严严实实！阿帕仰天长啸，终于腾空跃离海面，载着三人飞上了湛蓝的云端。被雪埋住的甲板上，祖寇死死盯着天空中越来越小的黑点，咬牙立誓：“[[v:vl_02_02|我绝不放弃！]]”云端之上，卡塔拉对着安昂灿烂地笑了：“现在我们出发去北极——还有真正的御水术等着我们去学呢！”属于神通小队的伟大旅程，正式拉开了帷幕。",
+          "voiceLineRefs": [
+            "vl_02_02"
+          ]
+        }
+      ]
+    }
+  ],
+  "parentChats": [
+    "索卡明明打不过全副武装的火烈国士兵，为什么还是画上战纹、一个人站在村口挡着大家？",
+    "你最喜欢这一集里的哪一招：索卡拐弯砸中祖寇的回旋镖、安昂的滑翔翼，还是海底升起的大水柱？"
+  ]
+}

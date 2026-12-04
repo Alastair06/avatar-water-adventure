@@ -1,0 +1,147 @@
+{
+  "episodeId": "ep14",
+  "episodeNum": 14,
+  "volume": 3,
+  "element": "fire",
+  "titleZh": "预言家",
+  "titleEn": "The Fortuneteller",
+  "wordIds": [
+    "ep14_01",
+    "ep14_02",
+    "ep14_03",
+    "ep14_04",
+    "ep14_05",
+    "ep14_06",
+    "ep14_07",
+    "ep14_08"
+  ],
+  "voiceLineIds": [
+    "vl_14_01",
+    "vl_14_02"
+  ],
+  "gameplay": {
+    "primaryEngine": "puzzle",
+    "stageTitle": "天空画云与寒风凝熔岩",
+    "enemyName": "马卡普火山喷发",
+    "rewardPartner": null,
+    "rewardTitle": "命运塑造者"
+  },
+  "scenes": [
+    {
+      "sceneNum": 1,
+      "nightGroup": 1,
+      "titleZh": "第一幕 · 事事都要算一卦的神奇云村",
+      "titleEn": "Scene 1 · The Village That Believes Every Fortune",
+      "paragraphs": [
+        {
+          "en": "Walking down a sunny trail, Team Avatar saved a cheerful villager from a grumpy platypus bear—only to find the man wasn't even scared! \"Why worry?\" the man laughed. \"Aunt Wu told me I'd have a safe trip!\" Curious, they followed him into Makapu Village, a cozy town nestled right at the foot of a giant, sleeping [[w:ep14_02|volcano]] called Mount Makapu.",
+          "zh": "走在阳光明媚的山路上，神通小队顺手从一头暴脾气的鸭嘴兽熊爪下救了一位乐呵呵的村民——谁知那位大叔压根儿没害怕！“怕啥呀？”大叔笑着说，“吴婆婆早就给我算过啦，今天一路平安！”满腹好奇的三人跟着他走进马卡普村——一座依偎在沉睡巨型[[w:ep14_02|火山]]脚下的安逸小镇。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "In this town, nobody wore red shoes, carried umbrellas, or even chose lunch without asking Aunt Wu—a calm, tea-sipping elderly [[w:ep14_06|fortuneteller]] who claimed she could [[w:ep14_01|predict]] the future by reading bones, palms, and the shapes of clouds! Katara was fascinated right away, while logical Sokka crossed his arms and scoffed: \"Fortunetelling is total nonsense! I only believe in facts and [[w:ep14_04|science]]!\"",
+          "zh": "在这座村子里，大家穿不穿红鞋、带不带伞，甚至中午吃什么，全都要先问问吴婆婆——一位慢悠悠喝茶、据说能靠看骨头、看手相和看云彩[[w:ep14_01|预测]]未来的神秘[[w:ep14_06|预言家]]！卡塔拉立刻被迷住了，崇尚逻辑的索卡却抱着胳膊直撇嘴：“算命全是胡扯！我只相信事实和[[w:ep14_04|科学]]！”",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 2,
+      "nightGroup": 1,
+      "titleZh": "第二幕 · 鸡飞狗跳的预言与经典“科学”反问",
+      "titleEn": "Scene 2 · Funny Predictions and \"Why Does It Rain?\"",
+      "paragraphs": [
+        {
+          "en": "Inside Aunt Wu's cozy parlor, Katara got a dreamy fortune predicting she would marry a \"very powerful bender,\" which made Aang blush bright red and try every hilarious trick to impress her—from climbing steep cliffs for a rare panda lily to casually flexing his airbending! Meanwhile, Aunt Wu glanced at Sokka's palm and sighed dramatically: \"Your future is full of struggle and anguish... mostly self-inflicted!\"",
+          "zh": "走进吴婆婆温馨的小屋，卡塔拉抽到一支浪漫的签，预言她将来会嫁给一位“超级强大的御术师”——听得一旁的安昂瞬间红透了脸，绞尽脑汁想出各种搞笑招数在卡塔拉面前耍帅，甚至爬上绝壁去摘稀有的熊猫百合！轮到索卡时，吴婆婆瞟了一眼他的手心，夸张地叹了口气：“你的未来充满痛苦与磨难……而且多半是自己找的！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Furious, Sokka marched outside to prove Aunt Wu was a fraud—and spotted a villager wearing funny red slippers just because Aunt Wu said so. \"That's ridiculous! Use [[w:ep14_04|science]]!\" Sokka lectured. The villager squinted calmly at the sky and asked Sokka the funniest question of the day: \"[[v:vl_14_01|Can your [[w:ep14_04|science]] explain why it rains?]]\" Sokka yelled back, \"YES! YES, IT CAN!\"—then marched straight into a bucket, bonked his own forehead, and proved Aunt Wu's \"self-inflicted anguish\" prediction right on the spot!",
+          "zh": "气鼓鼓的索卡冲出屋子想揭穿吴婆婆是骗子，正好碰上一位因为听信预言而穿着滑稽红拖鞋的村民。“太荒谬了！你们要相信[[w:ep14_04|科学]]！”索卡滔滔不绝地讲起道理。那位村民淡定地抬头瞅了瞅天，抛出了一句全剧最搞笑的灵魂反问：“[[v:vl_14_01|你的[[w:ep14_04|科学]]能解释为什么会下雨吗？]]”索卡大吼：“当然能！绝对能！”——结果话音刚落，他一脚踩进水桶，狠狠磕了自己的脑门，当场印证了吴婆婆“自己找苦吃”的神预言！",
+          "voiceLineRefs": [
+            "vl_14_01"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNum": 3,
+      "nightGroup": 1,
+      "titleZh": "第三幕 · 火山口冒烟，灾难迫在眉睫",
+      "titleEn": "Scene 3 · Smoke on the Mountain Peak!",
+      "paragraphs": [
+        {
+          "en": "That afternoon, Aunt Wu led the whole village to the town square to read the yearly [[w:ep14_03|cloud]]s drifting above Mount Makapu. Studying the fluffy shapes, Aunt Wu smiled peacefully: \"Rejoice! The clouds say the [[w:ep14_02|volcano]] will NOT [[w:ep14_07|erupt]] this year!\" Everyone cheered and went back to their picnics—everyone except Aang and Sokka, who climbed right up to the crater rim to look for a panda lily.",
+          "zh": "那天下午，吴婆婆带着全村人聚在广场上，抬头观察马卡普山上飘过的年度云象。端详着软绵绵的[[w:ep14_03|云朵]]，吴婆婆安详地笑了：“欢呼吧！云彩告诉我，今年[[w:ep14_02|火山]]绝不会[[w:ep14_07|喷发]]！”全村人欢天喜地继续野餐——唯有爬上山顶帮卡塔拉采熊猫百合的安昂和索卡，看到了令人毛骨悚然的一幕！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Peering over the rocky ridge, both boys froze in terror! Deep inside the steaming crater, a bubbling red lake of molten [[w:ep14_08|lava]] was churning violently and rising toward the edge! \"Mount Makapu is about to blow!\" Sokka shouted. They raced back down to warn the villagers, but nobody believed a word they said! \"Aunt Wu read the clouds!\" the crowd laughed. \"If the clouds didn't warn us, we're completely safe!\"",
+          "zh": "探头望进滚滚冒烟的火山口，两个男孩吓得僵在原地！深坑底部，一整片沸腾翻滚的赤红[[w:ep14_08|岩浆]]正剧烈上涨，眼看就要冲出山口！“马卡普山马上要爆发了！”索卡大喊。两人一路狂奔回村报信，可村民们压根儿不信！“吴婆婆看过云彩啦！”大家哈哈大笑，“只要云彩没发出警告，咱们绝对安全！”",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 4,
+      "nightGroup": 2,
+      "titleZh": "第四幕 · 巧借云朵：在天空画出警示骷髅",
+      "titleEn": "Scene 4 · Painting a Warning in the Sky",
+      "paragraphs": [
+        {
+          "en": "Sokka tugged his hair in frustration. \"They won't listen to us—they'll ONLY listen to the clouds!\" Katara's eyes suddenly lit up with a brilliant idea. \"Wait a minute! What are clouds made of?\" Aang gasped: \"Water and air! If we bend them together, we can draw our OWN warning right in the sky!\"",
+          "zh": "索卡急得直抓头发：“他们根本不听我们的——他们只听云彩的话！”卡塔拉灵机一动，眼睛瞬间亮了起来：“等等！云彩是由什么组成的？”安昂脱口而出：“水汽和空气！只要咱们联手施展御水术和御气术，就能亲手在天上画出警告！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Soaring high into the bright blue sky on Appa, Aang and Katara combined swirling gusts of airbending with graceful waves of waterbending to sculpt a gigantic, unmistakable floating [[w:ep14_03|cloud]] shaped like a spooky skull right above the town! Down below, Aunt Wu stepped outside, glanced up at the giant skull cloud, and dropped her teacup in shock! \"Volcanic doom!\" she gasped. Within minutes, the whole town grabbed shovels and rushed to listen to Sokka's emergency rescue plan!",
+          "zh": "骑着阿帕冲上湛蓝高空，安昂和卡塔拉默契联手，用旋转的气流与柔韧的水流，在小镇上空亲手雕出一朵巨大无比、栩栩如生的骷髅头[[w:ep14_03|云朵]]！地面上的吴婆婆走出门一抬头，看见天上那颗吓人的大骷髅云，手里的茶杯啪嗒掉在地上！“火山大难临头啦！”她惊呼一声。几分钟内，全村人齐刷刷扛起铁锹，乖乖跑来听从索卡的紧急救援指挥！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 5,
+      "nightGroup": 2,
+      "titleZh": "第五幕 · 全村挖沟渠，安昂单挑滚烫岩浆",
+      "titleEn": "Scene 5 · Digging Trenches Against the River of Lava",
+      "paragraphs": [
+        {
+          "en": "BOOM! Just as Sokka predicted, Mount Makapu began to [[w:ep14_07|erupt]] with a deafening thunderclap! Thick ash darkened the sky, and a glowing orange river of deadly [[w:ep14_08|lava]] poured roaring down the mountainside straight toward the village rooftops! Under Sokka's quick command, earthbenders and villagers dug a deep, curved trench around the town to steer the molten rock safely into the valley.",
+          "zh": "“轰隆——！”果不出索卡所料，马卡普山伴着惊天巨响猛烈[[w:ep14_07|喷发]]！滚滚火山灰遮天蔽日，一条赤红滚烫的[[w:ep14_08|岩浆]]大河咆哮着冲下山坡，直扑村里的房屋！在索卡有条不紊的指挥下，御土师和村民们齐心协力在村口挖出一道深深的弧形导流沟，想把熔岩安全引向山谷。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Suddenly, the surging wave of red-hot lava swelled higher than the trench wall—about to spill right over and swallow the village! Without hesitating, Aang vaulted straight onto the rocky rim alone! Planting his feet against the searing heat, Aang spun his staff and took the deepest breath of his life—WHOOSH! Unleashing an unbelievable hurricane of freezing wind, Aang blasted the glowing river of [[w:ep14_08|lava]] straight across the ridge, cooling its roaring front into a solid wall of black rock just inches from the town!",
+          "zh": "谁知汹涌而来的赤红岩浆竟然越涨越高，眼看就要漫过土堤吞没村庄！千钧一发之际，安昂独自纵身跃上滚烫的土堤！他迎着灼人的热浪稳稳扎下马步，旋转木杖深深吸足一口气——“呼——！”一股不可思议的强劲寒风飓浪破口而出，横扫奔腾的[[w:ep14_08|岩浆]]洪流！就在离村庄仅几步之遥的刹那，滚烫的熔岩前锋竟被活生生吹冷凝固，化作一道坚不可摧的黑色玄武岩高墙！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 6,
+      "nightGroup": 2,
+      "titleZh": "第六幕 · “你可以自己塑造命运”",
+      "titleEn": "Scene 6 · \"You Can Shape Your Own Destiny\"",
+      "paragraphs": [
+        {
+          "en": "As the rumbling quieted and the glowing black rock cooled, the entire village erupted in wild cheers! Sokka watched Aang standing heroically on the rocky ridge and muttered in awe, \"Man, sometimes I forget what a powerful bender that kid is!\" Hearing Sokka's exact words—*powerful bender*—Katara suddenly blinked, remembering Aunt Wu's fortune, and looked up at smiling twelve-year-old Aang in a brand-new light!",
+          "zh": "大地重归平静，赤红的岩墙渐渐冷却，全村爆发出震天欢呼！索卡仰望着英姿飒爽站在岩壁上的安昂，忍不住嘀咕：“天哪，我差点忘了这小子其实是个超级强大的御术师！”听到“超级强大的御术师”这几个字，卡塔拉猛地一怔，瞬间想起吴婆婆的预言，忍不住用全新的目光望向笑眯眯的安昂！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Before Team Avatar flew off, Sokka marched over to Aunt Wu with a proud grin. \"Aha! You said the village wouldn't be destroyed, and if we hadn't dug that trench and cooled the lava, it WOULD have been!\" Aunt Wu just chuckled wisely and shook her head. \"My dear boy, the village WASN'T destroyed, was it? Just as you reshaped those clouds in the sky, [[v:vl_14_02|you can [[w:ep14_05|shape]] your own destiny.]]\" Climbing onto Appa, everyone laughed—learning that luck and prophecies are fun, but courage and action are what truly save the day!",
+          "zh": "临行前，索卡得意地走到吴婆婆面前：“哈！您说村子不会毁灭，可要不是我们带大家挖沟挡住岩浆，村子早没了！”吴婆婆却充满智慧地呵呵一笑：“傻孩子，村子最后确实平安无事，不是吗？就像你们亲手改变了天上的云彩一样，[[v:vl_14_02|你可以自己[[w:ep14_05|塑造]]命运。]]”爬上阿帕的后背，大家一路欢笑——这一天他们明白了：听听预言图个乐子没错，可真正能守护未来的，永远是自己的智慧与行动！",
+          "voiceLineRefs": [
+            "vl_14_02"
+          ]
+        }
+      ]
+    }
+  ],
+  "parentChats": [
+    "村民们只信天上的云彩、不听劝告，卡塔拉和安昂想出了什么绝妙办法才让大家立刻行动起来？",
+    "吴婆婆最后说“你可以自己塑造命运”，你觉得这句话是什么意思？"
+  ]
+}

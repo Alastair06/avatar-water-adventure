@@ -1,0 +1,147 @@
+{
+  "episodeId": "ep20",
+  "episodeNum": 20,
+  "volume": 4,
+  "element": "air",
+  "titleZh": "北极围城战下",
+  "titleEn": "The Siege of the North, Part 2",
+  "wordIds": [
+    "ep20_01",
+    "ep20_02",
+    "ep20_03",
+    "ep20_04",
+    "ep20_05",
+    "ep20_06",
+    "ep20_07",
+    "ep20_08"
+  ],
+  "voiceLineIds": [
+    "vl_20_01",
+    "vl_20_02"
+  ],
+  "gameplay": {
+    "primaryEngine": "duel",
+    "stageTitle": "盗脸灵扑克脸与海洋巨人",
+    "enemyName": "赵上将与百艘舰队",
+    "rewardPartner": null,
+    "rewardTitle": "平衡大宗师"
+  },
+  "scenes": [
+    {
+      "sceneNum": 1,
+      "nightGroup": 1,
+      "titleZh": "第一幕 · 灵界惊魂：面对盗脸灵的“扑克脸”考验",
+      "titleEn": "Scene 1 · Meeting Koh the Face Stealer",
+      "paragraphs": [
+        {
+          "en": "Deep inside the mysterious glowing Spirit World, Aang met Avatar Roku once again! Roku revealed that only one ancient spirit knew the true forms of the Moon and Ocean Spirits—a terrifying giant centipede spirit named Koh, the Face Stealer! \"Listen carefully, Aang!\" Roku warned urgently. \"If you smile, frown, or gasp in fear, Koh will steal your face right off your head! [[v:vl_20_01|Show no [[w:ep20_01|emotion]] at all!]]\"",
+          "zh": "在神秘发光的灵界深处，安昂再次见到了神通罗库！罗库告诉他，只有一位古老的神灵知道月亮与海洋之灵的真身——可怕的巨型蜈蚣神灵“盗脸灵科”！“安昂，千万听好了！”罗库郑重警告，“只要你笑一下、皱一下眉、或者吓得倒吸一口气，科就会把你的脸偷走！[[v:vl_20_01|绝对不能露出任何[[w:ep20_01|情绪]]！]]”",
+          "voiceLineRefs": [
+            "vl_20_01"
+          ]
+        },
+        {
+          "en": "Crawling into the hollow roots of a giant shadowy tree, Aang froze his face into a completely blank stone statue! Slithering silently out of the dark crept colossal Koh—switching smoothly between eerie owl, monkey, and human faces as it circled right beside Aang's nose, trying to startle him with sudden hisses! Keeping his eyes steady and calm without even blinking, Aang passed the chilling test—and Koh revealed the crucial secret: Tui and La, the Moon and Ocean Spirits, had chosen to become [[w:ep20_07|mortal]] fish living right inside the oasis pond—and their lives were in terrible danger!",
+          "zh": "钻进一棵阴森巨树的空心树根，安昂立刻把脸绷成一块毫无波澜的石头！庞大的蜈蚣神灵科从黑暗里悄无声息滑出，在安昂鼻尖前飞快切换着猫头鹰、猴子和人类的怪脸，还故意发出吓人的嘶嘶声想吓唬他！安昂屏住呼吸、目光平稳，连眼皮都没眨一下，硬生生熬过了这场毛骨悚然的考验！科终于吐露了惊天秘密：月亮与海洋之灵“推与拉”早已化作两条[[w:ep20_07|凡人的]]小鱼住在灵泉池里——此刻正面临灭顶之灾！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 2,
+      "nightGroup": 1,
+      "titleZh": "第二幕 · 暴风雪大营救，重返冰城",
+      "titleEn": "Scene 2 · Rescue in the Blinding Blizzard",
+      "paragraphs": [
+        {
+          "en": "Racing back out of the Spirit World, Aang's glowing spirit followed a bright beam straight into a frozen cave in the middle of the howling Arctic blizzard—where shivering Prince Zuko was sheltering with Aang's sleeping body! The instant Aang woke up in his own body, Appa roared through the snowstorm overhead—Katara, Sokka, and Princess Yue had spotted Aang's glowing spiritual beacon!",
+          "zh": "火速冲出灵界，安昂的灵魂顺着一道微光飞进北极暴风雪中的一处冰洞——瑟瑟发抖的祖寇正守着安昂的肉身避风！就在安昂猛然苏醒回到自己身体里的那一瞬间，风雪上方传来阿帕响亮的吼声——卡塔拉、索卡和月公主顺着安昂发出的灵光找到了这里！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Katara swiftly blasted Zuko into a snowbank with a graceful sweep of ice—yet Aang refused to leave even his enemy to freeze in the lethal blizzard! Pulling unconscious Zuko onto Appa's saddle alongside them, Team Avatar raced back toward the burning city—only to stop in horror as the giant silver full moon suddenly turned a terrifying, eerie blood-red!",
+          "zh": "卡塔拉一记利落的冰雪横扫把祖寇震倒在雪堆里——可善良的安昂绝不肯丢下任何人在致命暴风雪中冻死！大家把昏迷的祖寇一起拉上阿帕的后背，火速冲回战火纷飞的冰城——突然间，所有人惊恐地停住了呼吸：夜空中皎洁的银色满月，竟然瞬间变成了一轮诡异骇人的血红月亮！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 3,
+      "nightGroup": 1,
+      "titleZh": "第三幕 · 满月骤灭，世间失去平衡",
+      "titleEn": "Scene 3 · The Moon Vanishes from the Sky!",
+      "paragraphs": [
+        {
+          "en": "Inside the Spirit Oasis, cruel Admiral Zhao had fought past the northern guards and scooped the tiny white Moon fish straight out of the pond into a cloth bag! Instantly, the moon overhead turned crimson! Aang, Katara, Sokka, Princess Yue—and even Uncle Iroh—rushed into the garden begging Zhao to stop! \"Put it back!\" Uncle Iroh warned sternly, his eyes blazing like a true Firebending Grandmaster. \"Whatever you do to that spirit, I will unleash on you tenfold! Even the Fire Nation needs the moon to keep the world in [[w:ep20_04|balance]]!\"",
+          "zh": "灵泉绿洲里，狠毒的赵上将闯过守卫，竟然用布袋把池里那条纯白的月亮小鱼捞了出来！天空的满月瞬间染成血红！安昂、卡塔拉、索卡、月公主——甚至连艾洛伯伯——全都冲进绿洲高声阻止！“放它回去！”艾洛伯伯罕见地怒目圆睁，浑身散发出绝世宗师的威严，“你敢伤害神灵一根毫毛，我就十倍奉还给你！就连火烈国也需要月亮来维系世界的[[w:ep20_04|平衡]]！”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "For one heartbeat, Zhao lowered the white fish gently back into the pool—everyone gasped in relief! Then, blinded by mad ambition to go down in history as \"Zhao the Moon Slayer,\" he suddenly spun around and struck the tiny white fish with a lethal blast of fire! NO! High above the icy city, the entire moon went pitch black and seemed to [[w:ep20_02|vanish]] from the sky! Instantly, every waterbender in the Northern Water Tribe lost all their power—unable to lift even a single drop of water!",
+          "zh": "有那么一瞬间，赵上将似乎被震慑住了，把小白鱼放回了池水——众人齐声松了口气！可紧接着，被狂妄野心冲昏头脑的赵上将竟然突然反手挥出一道致命烈焰，击中了脆弱的小白鱼！“不要——！”高空之上，整轮明月骤然熄灭，从夜空中彻底[[w:ep20_02|消失]]了！刹那间，北水族所有御水师全部失去了力量，连一滴水都再也掀不起来！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 4,
+      "nightGroup": 2,
+      "titleZh": "第四幕 · 怒海巨人苏醒：安昂与海洋之灵融合",
+      "titleEn": "Scene 4 · The Giant Spirit of the Ocean Rises!",
+      "paragraphs": [
+        {
+          "en": "Uncle Iroh roared like a dragon and single-handedly drove Zhao and his guards fleeing out of the oasis—while Princess Yue sank weakly to her knees as the moonlight faded from the world. Staring at the heartbroken black Ocean fish circling lonely and wild inside the pool, Aang's eyes and tattoos blazed blinding white! \"No! It's not over!\" Aang's voice echoed with the power of a thousand past Avatars.",
+          "zh": "艾洛伯伯如怒龙般爆发，凭一己之力将赵上将和守卫全部轰出绿洲——而随着月光熄灭，月公主也虚弱地跪倒在地。凝视着池塘里失去伴侣、狂躁打转的黑色海洋小鱼，安昂的双眼与箭头猛然迸发出耀眼白光！“不！还没有结束！”安昂的声音回荡着千百位历代神通的浩瀚威严。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Stepping calmly into the glowing pond, Aang reached out to the grieving Ocean Spirit—and allowed his own body to [[w:ep20_08|merge]] completely with La, the mighty Spirit of the Ocean! WHOOSH! Rising up out of the pitch-black canals soared a breathtaking, hundred-foot-tall glowing blue water giant shaped like an ancient spirit warrior! Every northern citizen dropped to their knees in awe as the colossal Ocean Spirit strode straight down the icy waterways toward the invading Fire Nation ships!",
+          "zh": "安昂平静地步入闪光的灵泉，向悲痛的海洋之灵伸出双手——将自己的身体与浩瀚的海洋之灵彻底[[w:ep20_08|融合]]！“轰隆——！”一尊高达三十多米、通体散发湛蓝神光的巨型海浪神将拔地而起！满城北极百姓震撼得齐齐跪拜，只见这位伟岸的海洋巨人迈开大步，顺着冰雪运河径直杀向入侵的火烈国舰队！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 5,
+      "nightGroup": 2,
+      "titleZh": "第五幕 · 月公主的伟大牺牲：银月重回夜空",
+      "titleEn": "Scene 5 · Princess Yue's Shining Sacrifice",
+      "paragraphs": [
+        {
+          "en": "Back inside the quiet dark oasis, Katara tried desperately to heal the lifeless white fish with glowing water, but nothing happened. Suddenly, Uncle Iroh looked gently at Princess Yue's glowing silver hair and whispered softly: \"You have been touched by the Moon Spirit. Some of its life is inside you.\" Yue's blue eyes widened with quiet courage. Standing up slowly, she touched Sokka's cheek tenderly. \"[[v:vl_20_02|She gave me life; maybe I can give it back.]]\"",
+          "zh": "寂静漆黑的绿洲里，卡塔拉拼命施展治愈水光想救活小白鱼，却毫无反应。突然，艾洛伯伯温和地望向月公主微微发亮的银发，轻声说：“你曾得到月亮之灵的赐福，它的生命力有一部分正流淌在你体内。”月公主清澈的蓝眼睛亮起了平静的勇气。她缓缓起身，温柔地轻抚索卡的脸颊：“[[v:vl_20_02|月亮灵给了我生命，或许我能把生命还给它。]]”",
+          "voiceLineRefs": [
+            "vl_20_02"
+          ]
+        },
+        {
+          "en": "\"No, Yue! Please don't!\" Sokka pleaded with tears streaming down his cheeks. \"It's my duty, Sokka,\" she whispered bravely, kissing him goodbye one last time before placing her hands gently over the still white fish. In a radiant shower of shimmering silver light, Yue made the bravest [[w:ep20_03|sacrifice]] of all—giving her own spirit to restore the Moon! Up in the pitch-black sky, the glorious silver moon flared brilliantly back to life, shining bright over the entire Arctic! Instantly, the Ocean Spirit sensed its partner return: releasing Aang safely back onto the ice wall, the mighty Ocean swept away the remaining enemy fleet in a colossal [[w:ep20_06|tide]], while arrogant Admiral Zhao refused Zuko's helping hand on a bridge and was pulled down into the glowing depths by the Ocean Spirit!",
+          "zh": "“不，月！求你别去！”索卡泪流满面地苦苦挽留。“这是我的使命，索卡。”她勇敢地轻声告别，最后一次轻吻了索卡的脸颊，随即俯身将双手轻轻覆在静止的小白鱼身上。一片璀璨圣洁的银光如星雨洒下，月公主做出了最伟大的[[w:ep20_03|牺牲]]——献出自己的灵魂唤醒了明月！漆黑的夜空中，皎洁的银月瞬间重绽光芒，照亮整个北极！海洋之灵立刻感应到了伴侣归来：它温柔地将安昂放回冰墙，卷起排山倒海的[[w:ep20_06|潮汐]]巨浪彻底击溃残余敌舰，而狂妄的赵上将宁死也不肯握住祖寇伸出的援手，最终被海洋之灵拖进了深海！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 6,
+      "nightGroup": 2,
+      "titleZh": "第六幕 · 守护平衡的胜利，迈向新的征程",
+      "titleEn": "Scene 6 · Victory, Balance, and New Horizons",
+      "paragraphs": [
+        {
+          "en": "Out on the shimmering ocean, the giant Fire Nation armada retreated in complete defeat! The Northern Water Tribe had won an unforgettable [[w:ep20_05|victory]], and harmony and [[w:ep20_04|balance]] had been restored between the moon, the sea, and the sky! In the quiet oasis, a gentle, glowing figure of Princess Yue—now the graceful new Spirit of the Moon—appeared before weeping Sokka one final time, smiling warmly like starlight before drifting up to watch over him every night from the sky.",
+          "zh": "波光粼粼的海面上，庞大的火烈国舰队彻底溃败撤退！北水族赢下了一场永载史册的辉煌[[w:ep20_05|胜利]]，明月、大海与苍穹之间终于重归和谐与[[w:ep20_04|平衡]]！宁静的灵泉边，化作全新月亮之灵的月公主在柔和圣光中最后一次现身，如星光般温柔地对流泪的索卡微笑告别，随后飘上夜空，从此每晚都在天际静静守护着他。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "A few days later, Master Pakku bowed proudly to his two greatest pupils: \"Katara, you are now a true Waterbending Master—I trust you to finish teaching Aang everything you've learned!\" As Team Avatar stood together overlooking the sparkling city of ice, Aang smiled warmly at his best friends—his waterbending journey complete. \"We did it, guys!\" Aang beamed. \"Now we just need to find an Earthbending teacher!\" Far across the ocean in the Fire Nation palace, Fire Lord Ozai summoned a fierce, smiling girl with blazing blue eyes—Prince Zuko's sister, Princess Azula—and handed her a chilling new mission. Book One: Water had reached a grand finale... and an even bigger adventure in Book Two: Earth was just about to begin!",
+          "zh": "几天后，帕库大师满怀自豪地向他最出色的两位徒弟鞠躬：“卡塔拉，你现在已经是名副其实的御水大师了——接下来，我放心把安昂交给你继续教导！”神通小队并肩立在闪闪发光的冰雪城头，安昂微笑着望向最好的伙伴们——他的御水之旅已经圆满收官。“我们做到了！”安昂灿烂地笑起来，“接下来，咱们该去找一位御土大师啦！”而在重洋之外的火烈国王宫，傲赛火烈王召见了一位眼神犀利、嘴角含笑的神秘少女——祖寇的妹妹阿祖拉公主，交给了她一项令人不寒而栗的新任务。第一季《水之书》圆满落幕……而更加波澜壮阔的第二季《土之书》，正等待着小小神通开启！",
+          "voiceLineRefs": []
+        }
+      ]
+    }
+  ],
+  "parentChats": [
+    "面对可怕的盗脸灵时，安昂一动不动憋住表情过关了——你觉得如果换成你，能坚持 10 秒不笑不皱眉吗？",
+    "整季《水之书》20 集全部读完啦！从第 1 集刚睡醒的贪玩小男孩，到第 20 集守护北极的英雄，你觉得安昂、卡塔拉和索卡谁的成长最大？"
+  ]
+}

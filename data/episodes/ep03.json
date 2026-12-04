@@ -1,0 +1,162 @@
+{
+  "episodeId": "ep03",
+  "episodeNum": 3,
+  "volume": 1,
+  "element": "water",
+  "titleZh": "南气和寺",
+  "titleEn": "The Southern Air Temple",
+  "wordIds": [
+    "ep03_01",
+    "ep03_02",
+    "ep03_03",
+    "ep03_04",
+    "ep03_05",
+    "ep03_06",
+    "ep03_07",
+    "ep03_08"
+  ],
+  "voiceLineIds": [
+    "vl_03_01",
+    "vl_03_02"
+  ],
+  "gameplay": {
+    "primaryEngine": "puzzle",
+    "stageTitle": "风管石门与烈火决斗",
+    "enemyName": "失控旋风 & 赵将军",
+    "rewardPartner": "momo",
+    "rewardTitle": "莫莫入队"
+  },
+  "scenes": [
+    {
+      "sceneNum": 1,
+      "nightGroup": 1,
+      "titleZh": "第一幕 · 重返云端故乡的清晨",
+      "titleEn": "Scene 1 · Flying Back to the Clouds",
+      "paragraphs": [
+        {
+          "en": "Before the sun had even finished rising, Aang was already bouncing up and down at their campsite, tugging on Sokka's sleeping bag. \"Wake up, Sokka! Air Temple! Air Temple!\" Sokka groaned and pulled his blanket over his head. \"Aang, it's sunrise! Can't we at least eat breakfast first?\" But Aang was too thrilled to sit still—today he was finally taking his new friends home to the Southern Air Temple!",
+          "zh": "太阳还没完全升起，安昂就已经在营地里蹦来蹦去，使劲拽着索卡的睡袋：“快醒醒，索卡！气和寺！要去气和寺啦！”索卡嘟囔着把毯子蒙过头顶：“安昂，天才刚亮！至少先让我吃顿早饭吧？”可安昂兴奋得一刻也坐不住——今天他终于要带新朋友回自己的老家“南气和寺”了！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "As Appa soared up through misty mountain peaks, Katara watched Aang's beaming face with a gentle ache in her heart. \"Aang,\" she said softly, \"remember that a hundred years have passed. The Fire Nation is ruthless. Things might not be the way you remember them.\" Aang looked out at the snowy ridges and smiled brightly. \"I know, Katara. But the Air Temples are way up in the mountains—only a flying bison can reach them! I still [[w:ep03_02|believe]] some Airbenders might be hiding up there!\"",
+          "zh": "阿帕载着大家穿过云雾缭绕的雪山群峰，卡塔拉望着安昂满脸灿烂的笑，心里隐隐替他揪着。“安昂，”她轻声提醒，“别忘了已经过去整整一百年了，火烈国非常残忍，那里可能已经不是你记忆中的样子了。”安昂望向洁白的雪岭，依然充满期待地笑了：“我知道，卡塔拉。可是气和寺建在云端绝壁上，只有飞天蛮牛才能飞上去！我依然[[w:ep03_02|相信]]，说不定还有御气师藏在上面呢！”",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 2,
+      "nightGroup": 1,
+      "titleZh": "第二幕 · 寂静庭院与温暖回忆",
+      "titleEn": "Scene 2 · Quiet Halls and Warm Memories",
+      "paragraphs": [
+        {
+          "en": "When Appa landed on the grand stone courtyard high above the clouds, not a single monk came out to greet them. Tall green grass sprouted between the cracked tiles, and only the lonely mountain wind whistled through the towers. Aang's smile flickered, yet he hurried forward to show his friends around.",
+          "zh": "阿帕降落在云海之上的宽阔石院里，却没有一位僧侣走出来迎接。破裂的石板缝里长满了青草，只有孤寂的山风穿过高塔呼呼作响。安昂脸上的笑容暗了一下，却还是打起精神，兴致勃勃地带着朋友们四处参观。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "He led them to the Airball court—a ring of tall wooden poles—and challenged Sokka to a match, grinning as he remembered how his beloved teacher, Monk Gyatso, used to joke around with him. \"Gyatso was the greatest Airbender in the world,\" Aang said warmly. \"And the funniest! We used to bake sweet fruit pies and airbend them right onto the grumpy old monks' heads!\" Hearing Aang's happy laughter, Katara quietly stepped behind a thick bush—and gasped. Lying rusted in the dirt were Fire Nation helmets. Quickly using waterbending, she swept a blanket of snow over them so Aang wouldn't see the terrible proof just yet.",
+          "zh": "他领着大家来到立满高木桩的气球赛场，拉着索卡比试了一场，还笑着讲起恩师嘉措大师平时是怎么逗他开心的。“嘉措大师是全世界最厉害的御气师，”安昂满眼温暖，“也是最爱开玩笑的！我们以前常烤甜甜的水果派，然后用御气术把派吹到那些古板老僧侣的脑袋上！”听着安昂开心的笑声，卡塔拉悄悄绕到一丛厚厚的灌木后——顿时倒吸一口凉气。泥土里散落着生锈的火烈国头盔！她赶紧施展御水术掀来一层厚雪盖住头盔，不忍心这么快让安昂看到残酷的真相。",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 3,
+      "nightGroup": 1,
+      "titleZh": "第三幕 · 神通圣殿与偷零食的小狐猴",
+      "titleEn": "Scene 3 · The Statue Sanctuary and a Sneaky Lemur",
+      "paragraphs": [
+        {
+          "en": "Next, Aang brought them to the grand Air Temple Sanctuary—two massive stone doors locked not with a key, but with winding curved tubes. \"Only an Airbender can open this!\" Aang beamed. He sent two swift gusts of wind spiraling through the pipes. WHOOSH! Gears clicked, and the towering doors swung slowly open!",
+          "zh": "接着，安昂带他们来到宏伟的气和寺圣殿前。两扇巨大的石门上没有锁孔，而是雕着盘旋弯曲的通风管。“只有御气师才能打开这扇门！”安昂自豪地说。他双掌推出两股疾风钻进管道，呼的一声，机关咔咔作响，高耸的石门缓缓向内敞开！",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Inside stood hundreds upon hundreds of stone statues arranged in an enormous spiral reaching all the way to the sunlit roof—every single Avatar who had ever lived! Aang walked to the very end and stopped before a wise old Fire Nation man with a long white beard. \"That's Avatar Roku,\" Aang murmured, feeling a strange pull in his heart. \"He was the Avatar right before me.\"",
+          "zh": "大殿里静静矗立着成百上千尊石像，沿着巨大的螺旋一路盘旋到透着阳光的穹顶——那是自古以来每一位降世神通的雕像！安昂走到螺旋尽头，停在一位留着长白胡子的火烈国老者面前。“那是神通罗库，”安昂轻声呢喃，心里涌起一种奇妙的熟悉感，“他就是我上一世的神通。”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Suddenly, a quick shadow darted behind a stone pillar! \"Someone's here!\" Katara whispered. \"An Airbender!\" Aang gasped, sprinting around the statue. Out hopped—not a monk, but an adorable fuzzy winged [[w:ep03_07|lemur]] with huge bright green eyes and giant striped ears! Sokka's stomach growled loudly. \"Meat! Dinner!\" Sokka lunged forward, while Aang yelled, \"No! I want him as a pet!\" In a hilarious blur, both boys chased the squeaking little lemur out of the sanctuary and across the temple roofs.",
+          "zh": "突然，一道敏捷的小黑影从石柱后一闪而过！“有人！”卡塔拉低声惊呼。“是御气师！”安昂激动得飞奔过去，绕到石像背后一看——蹦出来的根本不是僧侣，而是一只毛茸茸、长着翅膀、大绿眼睛和条纹大耳朵的可爱[[w:ep03_07|飞天狐猴]]！饿扁了的索卡肚子咕噜大叫：“是肉！晚饭有着落啦！”他猛扑过去，安昂急忙大喊：“不许吃！我要养它当宠物！”两个男孩叽里呱啦地追着吱吱乱叫的小狐猴，一路闹哄哄地冲出了圣殿。",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 4,
+      "nightGroup": 2,
+      "titleZh": "第四幕 · 残酷真相与失控的神通状态",
+      "titleEn": "Scene 4 · The Heartbreaking Truth and the Avatar State",
+      "paragraphs": [
+        {
+          "en": "Chasing the playful lemur through a broken archway, Aang skidded to a sudden halt inside a torn wooden tent. His cheerful smile vanished in a heartbeat. Scattered across the cold stone floor lay dozens of rusted Fire Nation helmets—and right in the center rested Monk Gyatso's familiar wooden medallion necklace.",
+          "zh": "追着调皮的小狐猴钻过一道残破的拱门，安昂在一顶破损的木帐篷里猛地刹住了脚步。他脸上的笑容瞬间消失得无影无踪。冰冷的石地上散落着几十顶锈迹斑斑的火烈国头盔，正中央静静躺着嘉措大师那串他再熟悉不过的木质徽章项链。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "The truth hit Aang like a bolt of lightning: the Fire Nation had climbed the mountains, Monk Gyatso had fought to the very end, and all the Air Nomads were gone. Aang was the very last Airbender on Earth. Overwhelmed by grief and fury, Aang rose slowly off the floor! His eyes and blue arrow tattoos blazed fierce white as he entered the awesome, unstoppable [[w:ep03_06|Avatar State]]! A roaring sphere of howling wind exploded around him, shaking the entire mountaintop—and thousands of miles away, every Avatar statue in every temple across the four nations suddenly began to glow bright white!",
+          "zh": "残酷的真相如一道惊雷击中了安昂：火烈国曾攻上过雪山，嘉措大师战斗到了最后一刻，整个气和牧民族人全都不在了，安昂是世上最后一位御气师。铺天盖地的悲痛与愤怒瞬间淹没了少年，安昂双脚离地缓缓浮向半空，双眼和蓝色箭头纹身迸发出刺目的白光，陷入了无人能挡的[[w:ep03_06|神通状态]]！一团狂暴的旋风骤然炸开，震得整座山峰都在摇晃——与此同时，远在万里之外，四国各地神庙里的神通雕像竟然齐刷刷亮起了耀眼的白光！",
+          "voiceLineRefs": []
+        }
+      ]
+    },
+    {
+      "sceneNum": 5,
+      "nightGroup": 2,
+      "titleZh": "第五幕 · “你并不孤单”",
+      "titleEn": "Scene 5 · \"You're Not Alone\"",
+      "paragraphs": [
+        {
+          "en": "Outside the tent, the raging whirlwind ripped pebbles off the ground and nearly blew Sokka straight off the cliff! Grabbing onto a pillar, Sokka shouted over the roar: \"Katara, get back! He's too powerful!\" But Katara refused to leave her friend hurting all by himself. Taking a deep breath, she stayed [[w:ep03_04|brave]] and pushed step by painful step straight into the howling storm.",
+          "zh": "帐篷外，失控的狂风卷起满地碎石，差点把索卡直接吹下悬崖！索卡死死抱住一根石柱大喊：“卡塔拉，快退后！他的力量太可怕了！”可卡塔拉绝不肯丢下痛苦的安昂不管。她深深吸了口气，无比[[w:ep03_04|勇敢]]地迎着呼啸的飓风，顶着风压艰难地一步步往前挪动。",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "\"Aang! I know you're upset, and I know how hard it is to lose the people you love!\" Katara called out with all the warmth in her heart. \"Please [[w:ep03_03|calm down]]! [[v:vl_03_01|You're not [[w:ep03_01|alone]]. We're your [[w:ep03_05|family]] now.]]\" Reaching out through the wind, she gently took hold of Aang's glowing hand.",
+          "zh": "“安昂！我知道你很难过，我也知道失去最爱的人有多痛！”卡塔拉用尽全部的温柔大声呼唤，“请你[[w:ep03_03|冷静下来]]！[[v:vl_03_01|你并不[[w:ep03_01|孤单]]，我们现在就是你的[[w:ep03_05|家人]]。]]”她伸出双手穿过狂风，轻轻握住了安昂发光的手掌。",
+          "voiceLineRefs": [
+            "vl_03_01"
+          ]
+        },
+        {
+          "en": "Katara's gentle voice reached straight through the storm into Aang's aching heart. Slowly, the fierce wind softened into a breeze, the blinding glow faded from his eyes, and Aang floated softly back down to the ground, burying his face in Katara's shoulder as Sokka put a comforting arm around him. Just then, the little winged lemur glided down and dropped a pile of sweet, fuzzy peaches right into Sokka's lap! Sokka grinned as he took a giant bite, and Aang wiped away his tears with a warm smile. \"I think I'll name him Momo! [[v:vl_03_02|Let's go, Momo!]]\"",
+          "zh": "卡塔拉温暖的声音穿透风暴，直抵安昂受伤的心底。渐渐地，狂风化作轻柔的微风，耀眼的白光从他眼中褪去，安昂轻轻落回地面，扑进卡塔拉怀里痛痛快快地哭了出来，索卡也默默伸出手臂搂住了他。就在这时，那只小飞天狐猴滑翔回来，把一抱香甜毛绒绒的桃子稳稳丢进了索卡怀里！索卡乐得抓起桃子大咬一口，安昂也擦干眼泪露出温暖的微笑：“我就给他取名叫莫莫吧！[[v:vl_03_02|走吧，莫莫！]]”",
+          "voiceLineRefs": [
+            "vl_03_02"
+          ]
+        }
+      ]
+    },
+    {
+      "sceneNum": 6,
+      "nightGroup": 2,
+      "titleZh": "第六幕 · 夕阳下的烈火决斗",
+      "titleEn": "Scene 6 · Fire, Honor, and the Agni Kai",
+      "paragraphs": [
+        {
+          "en": "Meanwhile, at a busy Fire Nation shipyard, Prince Zuko's damaged warship had docked for repairs. Ambitious Commander Zhao invited Zuko and Uncle Iroh into his tent for spiced tea—and quickly figured out that Zuko had actually seen the Avatar! Zhao laughed mockingly. \"A banished prince couldn't even hold onto a twelve-year-old child! Stand aside, Zuko. My soldiers will capture the Avatar for the Fire Lord.\"",
+          "zh": "与此同时，在一座繁忙的火烈国船厂里，祖寇破损的战舰正靠岸修理。野心勃勃的赵将军邀请祖寇和艾洛伯伯进帐喝茶，三言两语就套出了祖寇见过降世神通的秘密！赵将军毫不留情地嘲笑道：“一个被放逐的王子，连个十二岁小孩都看不住！靠边站吧，祖寇，还是让我的军队替火烈王抓捕神通吧。”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "Zuko slammed his fist down, refusing to be humiliated. \"Then I challenge you to an [[w:ep03_08|Agni Kai]]!\" he declared—a traditional fire-bending duel at sunset. As the orange sun dipped low over the arena, Uncle Iroh whispered one crucial lesson to his nephew: \"Remember your basics, Prince Zuko. Fire comes from the breath—break his root, and stay balanced.\"",
+          "zh": "祖寇猛地拍案而起，绝不容忍这种羞辱：“那我向你发起[[w:ep03_08|烈火决斗]]！”——这是火烈国最庄严的日落单挑仪式。夕阳将决斗场染成一片橘红，上场前，艾洛伯伯轻声叮嘱侄子：“记住最基础的功夫，祖寇王子。火源于呼吸——稳住你的重心，再破掉他的下盘。”",
+          "voiceLineRefs": []
+        },
+        {
+          "en": "GONG! Commander Zhao struck first with roaring walls of wild flame, trying to overwhelm Zuko by sheer force. At first Zuko stumbled backward—but then he steadied his breathing, planted his feet firmly, and sliced right through Zhao's fiery blasts! With two crisp low sweeps, Zuko knocked the arrogant commander flat onto the dust! Even when Zhao tried a cowardly fireball from behind after losing, Uncle Iroh stepped in effortlessly, caught Zhao's ankle with one hand, and tossed him aside. Zuko walked back toward his ship with his head held high, more determined than ever to find Aang.",
+          "zh": "“铛！”锣声响起，赵将军率先发起猛攻，挥出排山倒海的狂暴火墙，企图以蛮力压垮祖寇。祖寇一开始被逼得连连后退，可很快他稳住了呼吸，扎紧马步，利落地劈开对手的烈焰！紧接着两记干脆利落的下盘扫腿，竟把傲慢的赵将军狠狠掀翻在地！输掉比试的赵将军不甘心，竟想从背后偷袭放火，艾洛伯伯一步跨出，单手稳稳接住赵将军踢来的脚踝，轻松将他甩到一旁。祖寇昂首大步走回战舰，抓捕安昂的决心比以往更加坚定。",
+          "voiceLineRefs": []
+        }
+      ]
+    }
+  ],
+  "parentChats": [
+    "艾洛伯伯告诉祖寇“火源于呼吸，稳住重心才能赢”，你觉得平时运动或者遇到急事时，深呼吸稳住自己管用吗？",
+    "神通小队现在有了大块头阿帕，又加入了新萌宠莫莫！你最喜欢莫莫在哪一幕的表现？"
+  ]
+}
